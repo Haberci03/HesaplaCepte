@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { TAX_YEAR } from "@/lib/constants";
 import Link from "next/link";
 import NoticePayCalculator from "@/app/components/NoticePayCalculator";
 import AboutSection from "@/app/components/AboutSection";
@@ -12,7 +13,7 @@ import { getRelatedCalculatorItems } from "@/lib/relatedContent";
 import { NOTICE_PAY_FAQ_ITEMS } from "@/app/data/faq";
 
 export const metadata: Metadata = {
-  title: "İhbar Tazminatı Hesaplama - 2026 Güncel Hesaplayıcı",
+  title: `İhbar Tazminatı Hesaplama - ${TAX_YEAR} Güncel Hesaplayıcı`,
   description:
     "Brüt maaşınız ve çalışma sürenize göre İş Kanunu Madde 17'ye göre ihbar süresi ve ihbar tazminatı tutarınızı ücretsiz hesaplayın.",
   alternates: { canonical: "/ihbar-tazminati-hesaplama" },

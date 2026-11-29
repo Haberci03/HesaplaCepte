@@ -1,4 +1,4 @@
-import { SEVERANCE_CEILING_2026, STAMP_TAX_RATE } from "./constants";
+import { SEVERANCE_CEILING, STAMP_TAX_RATE } from "./constants";
 
 export interface SeveranceResult {
   brutMaas: number;
@@ -15,7 +15,7 @@ export function calculateSeverance(
   yil: number,
   ay: number
 ): SeveranceResult {
-  const esasAlinanMaas = Math.min(brutMaas, SEVERANCE_CEILING_2026);
+  const esasAlinanMaas = Math.min(brutMaas, SEVERANCE_CEILING);
   const kidemYili = yil + ay / 12;
   const kidemTazminatiBrut = esasAlinanMaas * kidemYili;
   const damgaVergisi = kidemTazminatiBrut * STAMP_TAX_RATE;
@@ -23,7 +23,7 @@ export function calculateSeverance(
 
   return {
     brutMaas,
-    tavanUygulanan: brutMaas > SEVERANCE_CEILING_2026,
+    tavanUygulanan: brutMaas > SEVERANCE_CEILING,
     esasAlinanMaas,
     kidemYili,
     kidemTazminatiBrut,

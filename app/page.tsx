@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { TAX_YEAR } from "@/lib/constants";
 import Link from "next/link";
 import Disclaimer from "@/app/components/Disclaimer";
 import JsonLd from "@/app/components/JsonLd";
@@ -19,7 +20,7 @@ const TOOLS = [
     href: "/maas-hesaplama",
     title: "Maaş Hesaplama",
     description:
-      "2026 vergi dilimleri, SGK ve asgari ücret istisnasına göre net-brüt maaş hesaplayın.",
+      `${TAX_YEAR} vergi dilimleri, SGK ve asgari ücret istisnasına göre net-brüt maaş hesaplayın.`,
   },
   {
     href: "/kdv-hesaplama",

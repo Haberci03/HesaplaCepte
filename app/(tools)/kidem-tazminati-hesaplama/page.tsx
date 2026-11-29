@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { TAX_YEAR } from "@/lib/constants";
 import SeveranceCalculator from "@/app/components/SeveranceCalculator";
 import AboutSection from "@/app/components/AboutSection";
 import PageHeading from "@/app/components/PageHeading";
@@ -11,9 +12,9 @@ import { getRelatedCalculatorItems } from "@/lib/relatedContent";
 import { SEVERANCE_FAQ_ITEMS } from "@/app/data/faq";
 
 export const metadata: Metadata = {
-  title: "Kıdem Tazminatı Hesaplama - 2026 Güncel Tavan ile Hesaplayıcı",
+  title: `Kıdem Tazminatı Hesaplama - ${TAX_YEAR} Güncel Tavan ile Hesaplayıcı`,
   description:
-    "Brüt maaşınız ve çalışma sürenize göre 2026 kıdem tazminatı tavanı ve damga vergisi dahil net kıdem tazminatınızı ücretsiz hesaplayın.",
+    `Brüt maaşınız ve çalışma sürenize göre ${TAX_YEAR} kıdem tazminatı tavanı ve damga vergisi dahil net kıdem tazminatınızı ücretsiz hesaplayın.`,
   alternates: { canonical: "/kidem-tazminati-hesaplama" },
 };
 

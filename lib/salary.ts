@@ -1,20 +1,20 @@
 import {
-  TAX_BRACKETS_2026,
+  TAX_BRACKETS,
   SGK_RATE,
   UNEMPLOYMENT_RATE,
   STAMP_TAX_RATE,
-  MIN_GROSS_WAGE_2026,
+  MIN_GROSS_WAGE,
 } from "./constants";
 
 const MIN_WAGE_TAX_BASE =
-  MIN_GROSS_WAGE_2026 * (1 - SGK_RATE - UNEMPLOYMENT_RATE);
+  MIN_GROSS_WAGE * (1 - SGK_RATE - UNEMPLOYMENT_RATE);
 
 // Kümülatif matrah üzerinden dilim usulüyle toplam vergiyi hesaplar.
 function progressiveTax(matrah: number): number {
   if (matrah <= 0) return 0;
   let tax = 0;
   let prevLimit = 0;
-  for (const bracket of TAX_BRACKETS_2026) {
+  for (const bracket of TAX_BRACKETS) {
     if (matrah <= prevLimit) break;
     const taxableInBracket = Math.min(matrah, bracket.limit) - prevLimit;
     tax += taxableInBracket * bracket.rate;
@@ -30,10 +30,10 @@ function taxOnSlice(prevCum: number, delta: number): number {
 
 // Verilen kümülatif matrahın içinde bulunduğu dilimin oranını döner.
 export function getBracketRate(kumulatifMatrah: number): number {
-  for (const bracket of TAX_BRACKETS_2026) {
+  for (const bracket of TAX_BRACKETS) {
     if (kumulatifMatrah <= bracket.limit) return bracket.rate;
   }
-  return TAX_BRACKETS_2026[TAX_BRACKETS_2026.length - 1].rate;
+  return TAX_BRACKETS[TAX_BRACKETS.length - 1].rate;
 }
 
 export interface SalaryResult {
@@ -76,7 +76,7 @@ export function calculateFromGross(
 
   const damgaVergisiBrut = brut * STAMP_TAX_RATE;
   const damgaVergisiIstisnasi =
-    Math.min(brut, MIN_GROSS_WAGE_2026) * STAMP_TAX_RATE;
+    Math.min(brut, MIN_GROSS_WAGE) * STAMP_TAX_RATE;
   const damgaVergisi = Math.max(0, damgaVergisiBrut - damgaVergisiIstisnasi);
 
   const toplamKesinti =

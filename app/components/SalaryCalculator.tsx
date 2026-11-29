@@ -2,7 +2,7 @@
 
 import { useMemo, useState } from "react";
 import { calculateFromGross, type SalaryResult } from "@/lib/salary";
-import { MIN_GROSS_WAGE_2026 } from "@/lib/constants";
+import { MIN_GROSS_WAGE } from "@/lib/constants";
 import { formatTL, parseAmount } from "@/lib/format";
 
 const AYLAR = [
@@ -123,7 +123,7 @@ export default function SalaryCalculator() {
             işlediği varsayımına dayanır. Vergi dilimi değiştiğinde net maaş
             düşer; bu satırlar tabloda &quot;Dilim atladı&quot; etiketiyle
             işaretlenmiştir. Asgari ücret istisnası, brüt{" "}
-            {formatTL(MIN_GROSS_WAGE_2026)} üzerinden hesaplanmıştır.
+            {formatTL(MIN_GROSS_WAGE)} üzerinden hesaplanmıştır.
           </p>
         </div>
       )}

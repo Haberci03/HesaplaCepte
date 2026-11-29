@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { TAX_YEAR } from "@/lib/constants";
 import SalaryCalculator from "@/app/components/SalaryCalculator";
 import AboutSection from "@/app/components/AboutSection";
 import PageHeading from "@/app/components/PageHeading";
@@ -11,9 +12,9 @@ import { getRelatedCalculatorItems } from "@/lib/relatedContent";
 import { SALARY_FAQ_ITEMS } from "@/app/data/faq";
 
 export const metadata: Metadata = {
-  title: "2026 Maaş Hesaplama - Net Brüt Maaş Hesaplayıcı",
+  title: `${TAX_YEAR} Maaş Hesaplama - Net Brüt Maaş Hesaplayıcı`,
   description:
-    "2026 gelir vergisi dilimleri, SGK, işsizlik sigortası, damga vergisi ve asgari ücret istisnasına göre net-brüt maaş hesaplayın. 12 aylık kümülatif vergi tablosuyla ücretsiz maaş hesaplama.",
+    `${TAX_YEAR} gelir vergisi dilimleri, SGK, işsizlik sigortası, damga vergisi ve asgari ücret istisnasına göre net-brüt maaş hesaplayın. 12 aylık kümülatif vergi tablosuyla ücretsiz maaş hesaplama.`,
   alternates: { canonical: "/maas-hesaplama" },
 };
 

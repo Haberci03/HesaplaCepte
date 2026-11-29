@@ -9,9 +9,13 @@ export const LAST_UPDATED = "13 Kasım 2026";
 // Oran/tutar güncellemelerinde değil, yalnızca bu metinler değiştiğinde güncellenir.
 export const LEGAL_LAST_UPDATED = "13 Kasım 2026";
 
+// Vergi ve asgari ücret sabitlerinin geçerli olduğu yıl. Sayfa title/description metinleri bu değerden üretilir.
+// Yıl değiştiğinde TAX_BRACKETS, MIN_GROSS_WAGE ve SEVERANCE_CEILING ile birlikte güncelleyin.
+export const TAX_YEAR = 2026;
+
 // Gelir vergisi dilimleri, ücret gelirleri tarifesi (yıllık kümülatif matrah üzerinden)
 // Dönem: 2026 tam yılı, 01.01.2026 - 31.12.2026
-export const TAX_BRACKETS_2026 = [
+export const TAX_BRACKETS = [
   { limit: 190_000, rate: 0.15 },
   { limit: 400_000, rate: 0.2 },
   { limit: 1_500_000, rate: 0.27 },
@@ -33,11 +37,11 @@ export const STAMP_TAX_RATE = 0.00759;
 
 // Brüt asgari ücret
 // Dönem: 2026 tüm yıl geçerli (Temmuz'da ara zam yapılmadı), 01.01.2026 - 31.12.2026
-export const MIN_GROSS_WAGE_2026 = 33_030;
+export const MIN_GROSS_WAGE = 33_030;
 
 // Kıdem tazminatı tavanı (brüt)
 // Dönem: 2026 2. dönem, 01.07.2026 - 31.12.2026
-export const SEVERANCE_CEILING_2026 = 73_729.87;
+export const SEVERANCE_CEILING = 73_729.87;
 
 // KDV oranları
 // Dönem: 2026 tam yılı, 01.01.2026 - 31.12.2026
@@ -115,7 +119,7 @@ export const TITLE_DEED_FEE_RATE_SELLER = 0.02; // Satıcı payı
 // Kaynak: TKGM 2026 gösterge tutarı; işlem yapılan tapu müdürlüğünün yöresel katsayısıyla çarpılır
 // Dönem: 2026 yılı - müdürlüğe göre yaklaşık 2.200 - 6.700 TL arasında değişir, büyük şehirlerde üst uca yakındır.
 // Kesin tutar için işlemin yapılacağı tapu müdürlüğüne bakılmalı.
-export const TITLE_DEED_REVOLVING_FUND_BASE_FEE_2026 = 2_227; // TL, yöresel katsayı uygulanmadan önce
+export const TITLE_DEED_REVOLVING_FUND_BASE_FEE = 2_227; // TL, yöresel katsayı uygulanmadan önce
 export const TITLE_DEED_REVOLVING_FUND_FEE_MIN = 2_200; // TL, tahmini alt uç
 export const TITLE_DEED_REVOLVING_FUND_FEE_MAX = 6_700; // TL, tahmini üst uç
 

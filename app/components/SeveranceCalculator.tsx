@@ -2,7 +2,7 @@
 
 import { useMemo, useState } from "react";
 import { calculateSeverance } from "@/lib/severance";
-import { SEVERANCE_CEILING_2026, STAMP_TAX_RATE } from "@/lib/constants";
+import { SEVERANCE_CEILING, STAMP_TAX_RATE } from "@/lib/constants";
 import { formatTL, parseAmount } from "@/lib/format";
 
 const stampRatePercentLabel = new Intl.NumberFormat("tr-TR", {
@@ -110,10 +110,10 @@ export default function SeveranceCalculator() {
           <p className="text-xs leading-relaxed text-black/50 dark:text-white/50">
             {result.tavanUygulanan
               ? `Brüt maaşınız kıdem tazminatı tavanı olan ${formatTL(
-                  SEVERANCE_CEILING_2026
+                  SEVERANCE_CEILING
                 )}'yi aştığı için hesaplamada tavan tutar esas alınmıştır.`
               : `Hesaplamada kıdem tazminatı tavanı olan ${formatTL(
-                  SEVERANCE_CEILING_2026
+                  SEVERANCE_CEILING
                 )} dikkate alınmıştır.`}{" "}
             Tutardan yalnızca %{stampRatePercentLabel} damga vergisi kesilir;
             kıdem tazminatı gelir vergisinden istisnadır.
