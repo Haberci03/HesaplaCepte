@@ -1,1 +1,24 @@
 @AGENTS.md
+
+# HesaplaCepte çalışma kuralları
+
+## 1. Takvim hatırlatması (her oturumun başında)
+Oturumun ilk mesajında `date` komutuyla bugünün tarihine bak. Aşağıdaki takvime göre yapılması gereken bir güncelleme yaklaşmış veya geçmişse, cevabın en başında "Takvim hatırlatması:" başlığıyla 1-3 satırda söyle. Rakam bilmiyorsan uydurma, sadece hatırlat ve hangi dosyaların değişeceğini yaz; yeni rakamı kullanıcı verene kadar değerleri değiştirme.
+- Her ayın 3'ünden sonra (TÜİK TÜFE açıklaması; hafta sonuna denk gelirse sonraki iş günü): kira artışı oranı. Değişecek yerler: lib/constants.ts varsayılan oran, kira hesaplayıcı metni ve SSS, content/blog/kira-artis-orani-ev-sahibi-kiraci.md tablosu, /guncelleme-gunlugu.
+- Aralık sonu: 2027 asgari ücret, gelir vergisi tarifesi (ücret), asgari ücret gelir ve damga vergisi istisnaları, tapu döner sermaye gösterge tutarı; "2026" geçen sayfa title/description/H1 metinleri, blog başlıkları, content/blog/2026-asgari-ucret.md ve 2027 yazıları.
+- Ocak başı: kıdem tazminatı tavanı (yeni dönem), yıl bağlı diğer sabitler.
+- Temmuz başı: kıdem tazminatı tavanı (ikinci dönem); asgari ücrette ara zam olup olmadığını kontrol et.
+- Olay bazlı: BDDK asgari ödeme kararları, gecikme zammı oranı, KDV oranları (değiştiğini kullanıcı bildirirse).
+
+## 2. Değişiklik yaparken
+- Tüm oranların tek kaynağı lib/constants.ts. Değiştirince LAST_UPDATED'ı güncelle ve /guncelleme-gunlugu sayfasına tarihli bir kayıt ekle.
+- Eski değeri lib/, app/ ve content/ içinde grep ile ara, geçtiği her yeri tutarlı güncelle (hesaplayıcı metni, "Bu Hesaplayıcı Hakkında", SSS, blog).
+- Blog yazılarındaki sayısal örnekleri sitenin kendi hesaplama fonksiyonundan hesapla, elle yazma.
+- Kaynak göstermediğin yasal veya finansal iddia yazma; "bilgilendirme amaçlıdır" notunu koru.
+- Her işin sonunda npm run lint ve npm run build çalıştır, değişen dosyaları özetle, GitHub'a push et.
+
+## 3. Yapısal istikrar
+Kullanıcı açıkça istemedikçe sayfa URL'lerini, menüyü (CalculatorNav) ve sayfa yapısını değiştirme. Google'ın değerlendirmesi için yapı sabit kalmalı.
+
+## 4. Siteyi tanıyan bilgiler
+Hesaplayıcılar, blog (content/blog/*.md, frontmatter: title, description, date, slug, relatedCalculator) ve oran sabitleri bu yapıdadır. Yeni yazıda relatedCalculator değerinin lib/calculators.ts'deki gerçek href ile eşleştiğini kontrol et.
