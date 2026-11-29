@@ -10,6 +10,12 @@ Oturumun ilk mesajında `date` komutuyla bugünün tarihine bak. Aşağıdaki ta
 - Temmuz başı: kıdem tazminatı tavanı (ikinci dönem); asgari ücrette ara zam olup olmadığını kontrol et.
 - Olay bazlı: BDDK asgari ödeme kararları, gecikme zammı oranı, KDV oranları (değiştiğini kullanıcı bildirirse).
 
+Hatırlatma vermeden önce lib/constants.ts'deki ilgili sabitin dönem yorumuna bak ve güncel olanı tekrar hatırlatma.
+- Kira oranı: RENT_INCREASE_TUFE_RATE_DEFAULT yorumundaki yenileme ayı bugünün ayıyla aynıysa (ör. bugün Aralık ve yorum "Aralık 2026 yenilemeleri" diyorsa) hatırlatma verme. Yorumdaki ay geçmişteyse ve bugün ayın 3'ünü geçtiyse "kira oranı güncellemesi bekliyor" diye hatırlat.
+- Kıdem tavanı: SEVERANCE_CEILING yorumundaki dönem bugünün dönemini (Ocak-Haziran veya Temmuz-Aralık) kapsıyorsa hatırlatma verme.
+- Yıllık sabitler (asgari ücret, vergi dilimleri): yorumundaki yıl bugünün yılından küçükse ve tarih Aralık 20'den sonra veya Ocak ayındaysa hatırlat.
+Hiçbir güncelleme gerekmiyorsa hatırlatma bölümünü hiç yazma, cevabı doğrudan ver.
+
 ## 2. Değişiklik yaparken
 - Tüm oranların tek kaynağı lib/constants.ts. Değiştirince LAST_UPDATED'ı güncelle ve /guncelleme-gunlugu sayfasına tarihli bir kayıt ekle.
 - Eski değeri lib/, app/ ve content/ içinde grep ile ara, geçtiği her yeri tutarlı güncelle (hesaplayıcı metni, "Bu Hesaplayıcı Hakkında", SSS, blog).
