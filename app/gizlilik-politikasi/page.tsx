@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import StaticPage from "@/app/components/StaticPage";
-import { LAST_UPDATED } from "@/lib/constants";
+import { LEGAL_LAST_UPDATED } from "@/lib/constants";
 
 export const metadata: Metadata = {
   title: "Gizlilik Politikası",
@@ -83,7 +83,7 @@ export default function GizlilikPolitikasiPage() {
       </p>
 
       <p className="pt-4 text-xs text-black/40 dark:text-white/40">
-        Son güncelleme: {LAST_UPDATED}
+        Son güncelleme: {LEGAL_LAST_UPDATED}
       </p>
     </StaticPage>
   );

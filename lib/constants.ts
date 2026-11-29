@@ -2,8 +2,12 @@
 // Tüm hesaplayıcılar (maaş, KDV, kıdem tazminatı) değerlerini bu dosyadan alır.
 // Bir değer güncellendiğinde ilgili yorum satırındaki dönemi ve LAST_UPDATED'ı da güncelleyin.
 
-// Bu sabitlerin en son kontrol edildiği/güncellendiği tarih.
+// Bu sabitlerin en son kontrol edildiği/güncellendiği tarih (hesaplayıcı sayfalarındaki "Son kontrol" satırları).
 export const LAST_UPDATED = "13 Kasım 2026";
+
+// Gizlilik Politikası, KVKK Aydınlatma Metni ve Kullanım Şartları sayfalarının son güncelleme tarihi.
+// Oran/tutar güncellemelerinde değil, yalnızca bu metinler değiştiğinde güncellenir.
+export const LEGAL_LAST_UPDATED = "13 Kasım 2026";
 
 // Gelir vergisi dilimleri, ücret gelirleri tarifesi (yıllık kümülatif matrah üzerinden)
 // Dönem: 2026 tam yılı, 01.01.2026 - 31.12.2026
