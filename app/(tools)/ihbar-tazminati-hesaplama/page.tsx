@@ -29,6 +29,8 @@ export default function IhbarTazminatiHesaplamaPage() {
         )}
       />
       <PageHeading>İhbar Tazminatı Hesaplama</PageHeading>
+      <NoticePayCalculator />
+      <Disclaimer />
       <AboutSection
         sources={["4857 sayılı İş Kanunu m.17"]}
       >
@@ -60,8 +62,6 @@ export default function IhbarTazminatiHesaplamaPage() {
         </Link>{" "}
         yazımızı okuyabilirsiniz.
       </AboutSection>
-      <NoticePayCalculator />
-      <Disclaimer />
       <Faq items={NOTICE_PAY_FAQ_ITEMS} />
       <RelatedContent
         title="İlgili Hesaplayıcılar"

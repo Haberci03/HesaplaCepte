@@ -27,6 +27,8 @@ export default function GecikmeZammiHesaplamaPage() {
         )}
       />
       <PageHeading>Gecikme Zammı Hesaplama</PageHeading>
+      <LatePaymentSurchargeCalculator />
+      <Disclaimer />
       <AboutSection
         sources={["6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun m.51"]}
       >
@@ -50,8 +52,6 @@ export default function GecikmeZammiHesaplamaPage() {
         değildir. Kesin ve resmi tutar için ilgili kurumun tebligatını
         veya sistemini esas almanız gerekir.
       </AboutSection>
-      <LatePaymentSurchargeCalculator />
-      <Disclaimer />
       <Faq items={LATE_PAYMENT_SURCHARGE_FAQ_ITEMS} />
       <RelatedContent
         title="İlgili Hesaplayıcılar"

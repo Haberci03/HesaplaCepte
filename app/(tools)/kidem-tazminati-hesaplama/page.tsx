@@ -28,6 +28,8 @@ export default function KidemTazminatiHesaplamaPage() {
         )}
       />
       <PageHeading>Kıdem Tazminatı Hesaplama</PageHeading>
+      <SeveranceCalculator />
+      <Disclaimer />
       <AboutSection
         sources={["1475 sayılı İş Kanunu m.14"]}
       >
@@ -52,8 +54,6 @@ export default function KidemTazminatiHesaplamaPage() {
         hesaplayıcıdaki tavan tutarının döneme uygun olduğunu sayfa
         altındaki güncelleme tarihinden kontrol etmenizi öneririz.
       </AboutSection>
-      <SeveranceCalculator />
-      <Disclaimer />
       <Faq items={SEVERANCE_FAQ_ITEMS} />
       <RelatedContent
         title="İlgili Hesaplayıcılar"

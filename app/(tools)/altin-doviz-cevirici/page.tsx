@@ -27,6 +27,8 @@ export default function AltinDovizCeviriciPage() {
         )}
       />
       <PageHeading>Gram Altın / Döviz Çevirici</PageHeading>
+      <CurrencyConverterCalculator />
+      <Disclaimer />
       <AboutSection>
         Elinizdeki dövizin veya gram altının bugünkü TL karşılığını, ya
         da elinizdeki bir TL tutarıyla kaç birim döviz veya altın
@@ -49,8 +51,6 @@ export default function AltinDovizCeviriciPage() {
         kararınızı vermeden önce, işlem yapacağınız kurum veya
         platformun güncel alış-satış fiyatını teyit etmenizi öneririz.
       </AboutSection>
-      <CurrencyConverterCalculator />
-      <Disclaimer />
       <Faq items={CURRENCY_CONVERTER_FAQ_ITEMS} />
       <RelatedContent
         title="İlgili Hesaplayıcılar"

@@ -25,6 +25,8 @@ export default function MaasHesaplamaPage() {
         data={buildCalculatorPageSchemas("/maas-hesaplama", SALARY_FAQ_ITEMS)}
       />
       <PageHeading>Maaş Hesaplama</PageHeading>
+      <SalaryCalculator />
+      <Disclaimer />
       <AboutSection
         sources={["193 sayılı Gelir Vergisi Kanunu m.103", "Gelir Vergisi Genel Tebliği (Seri No: 332, 31.12.2025 tarihli Resmî Gazete, 33124 (5. Mükerrer))"]}
       >
@@ -48,8 +50,6 @@ export default function MaasHesaplamaPage() {
         çalışan için geçerlidir; icra kesintisi, BES gibi özel kesintiler
         hesaba dahil değildir.
       </AboutSection>
-      <SalaryCalculator />
-      <Disclaimer />
       <Faq items={SALARY_FAQ_ITEMS} />
       <RelatedContent
         title="İlgili Hesaplayıcılar"

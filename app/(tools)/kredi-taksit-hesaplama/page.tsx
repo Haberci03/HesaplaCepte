@@ -27,6 +27,8 @@ export default function KrediTaksitHesaplamaPage() {
         )}
       />
       <PageHeading>Kredi Taksit Hesaplama</PageHeading>
+      <LoanCalculator />
+      <Disclaimer />
       <AboutSection>
         Bir kredi çekmeyi planlarken aylık ne kadar taksit ödeyeceğinizi
         ve toplamda ne kadar faiz maliyetine katlanacağınızı önceden
@@ -50,8 +52,6 @@ export default function KrediTaksitHesaplamaPage() {
         bir ön değerlendirme aracı olarak kullanmanızı, kesin rakamlar
         için bankanızın resmi teklifini esas almanızı öneririz.
       </AboutSection>
-      <LoanCalculator />
-      <Disclaimer />
       <Faq items={LOAN_FAQ_ITEMS} />
       <RelatedContent
         title="İlgili Hesaplayıcılar"

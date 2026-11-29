@@ -27,6 +27,8 @@ export default function YuzdeHesaplamaPage() {
         )}
       />
       <PageHeading>Yüzde Hesaplama</PageHeading>
+      <PercentageCalculator />
+      <Disclaimer />
       <AboutSection>
         Yüzde hesaplama, günlük hayatın en sık karşılaşılan matematik
         işlemlerinden biridir: bir indirim tutarını bulmak, zam sonrası yeni
@@ -48,8 +50,6 @@ export default function YuzdeHesaplamaPage() {
         çarpıp bölme zahmetine girmeden, girdiğiniz değerlere göre anında ve
         doğru sonuca ulaşırsınız.
       </AboutSection>
-      <PercentageCalculator />
-      <Disclaimer />
       <Faq items={PERCENTAGE_FAQ_ITEMS} />
       <RelatedContent
         title="İlgili Hesaplayıcılar"

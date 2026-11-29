@@ -30,6 +30,8 @@ export default function YillikIzinUcretiHesaplamaPage() {
         )}
       />
       <PageHeading>Yıllık İzin Ücreti Hesaplama</PageHeading>
+      <AnnualLeavePayCalculator />
+      <Disclaimer text="Bu hesaplayıcı yalnızca bilgilendirme amaçlıdır, resmi veya hukuki tavsiye niteliği taşımaz. Gösterilen tutar brüttür; SGK primi, gelir vergisi ve damga vergisi kesintileri bordronuza göre değiştiği için elinize geçecek net tutar farklı olacaktır. Kesin sonuçlar için iş yerinizin insan kaynakları birimine, bir mali müşavire veya muhasebeciye danışmanızı öneririz." />
       <AboutSection
         sources={["4857 sayılı İş Kanunu m.59"]}
       >
@@ -76,8 +78,6 @@ export default function YillikIzinUcretiHesaplamaPage() {
         </Link>{" "}
         yazımızda ayrıntılı olarak anlattık.
       </AboutSection>
-      <AnnualLeavePayCalculator />
-      <Disclaimer text="Bu hesaplayıcı yalnızca bilgilendirme amaçlıdır, resmi veya hukuki tavsiye niteliği taşımaz. Gösterilen tutar brüttür; SGK primi, gelir vergisi ve damga vergisi kesintileri bordronuza göre değiştiği için elinize geçecek net tutar farklı olacaktır. Kesin sonuçlar için iş yerinizin insan kaynakları birimine, bir mali müşavire veya muhasebeciye danışmanızı öneririz." />
       <Faq items={ANNUAL_LEAVE_PAY_FAQ_ITEMS} />
       <RelatedContent
         title="İlgili Hesaplayıcılar"

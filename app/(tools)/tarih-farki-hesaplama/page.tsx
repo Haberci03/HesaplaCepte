@@ -27,6 +27,8 @@ export default function TarihFarkiHesaplamaPage() {
         )}
       />
       <PageHeading>Tarih Farkı Hesaplama</PageHeading>
+      <DateDiffCalculator />
+      <Disclaimer />
       <AboutSection>
         İki tarih arasındaki süreyi gün, ay ve yıl olarak doğru şekilde
         hesaplamak, ayların farklı gün sayılarına sahip olması ve artık
@@ -48,8 +50,6 @@ export default function TarihFarkiHesaplamaPage() {
         bağlı değildir, bu nedenle sonuçlar her zaman geçerlidir ve
         zamanla güncellenmesi gerekmez.
       </AboutSection>
-      <DateDiffCalculator />
-      <Disclaimer />
       <Faq items={DATE_DIFF_FAQ_ITEMS} />
       <RelatedContent
         title="İlgili Hesaplayıcılar"

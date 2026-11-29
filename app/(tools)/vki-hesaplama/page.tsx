@@ -24,6 +24,8 @@ export default function VkiHesaplamaPage() {
         data={buildCalculatorPageSchemas("/vki-hesaplama", BMI_FAQ_ITEMS)}
       />
       <PageHeading>VKİ Hesaplama</PageHeading>
+      <BmiCalculator />
+      <Disclaimer text="Bu hesaplayıcı yalnızca bilgilendirme amaçlıdır ve tıbbi tavsiye niteliği taşımaz. Sağlığınızla ilgili değerlendirmeler için bir doktor veya diyetisyene danışmanızı öneririz." />
       <AboutSection>
         Vücut kitle indeksi (VKİ/BMI), kilonuzun boy uzunluğunuza
         oranlanmasıyla elde edilen ve Dünya Sağlık Örgütü&apos;nün
@@ -46,8 +48,6 @@ export default function VkiHesaplamaPage() {
         taşımaz. Sağlığınızla ilgili değerlendirmeler için sonuçları
         bir doktor veya diyetisyene danışarak yorumlamanızı öneririz.
       </AboutSection>
-      <BmiCalculator />
-      <Disclaimer text="Bu hesaplayıcı yalnızca bilgilendirme amaçlıdır ve tıbbi tavsiye niteliği taşımaz. Sağlığınızla ilgili değerlendirmeler için bir doktor veya diyetisyene danışmanızı öneririz." />
       <Faq items={BMI_FAQ_ITEMS} />
       <RelatedContent
         title="İlgili Hesaplayıcılar"

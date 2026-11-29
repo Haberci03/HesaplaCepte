@@ -27,6 +27,8 @@ export default function KiraArtisHesaplamaPage() {
         )}
       />
       <PageHeading>Kira Artış Oranı Hesaplama</PageHeading>
+      <RentIncreaseCalculator />
+      <Disclaimer />
       <AboutSection
         sources={["6098 sayılı Türk Borçlar Kanunu m.344", "TÜİK TÜFE 12 aylık ortalama"]}
       >
@@ -54,8 +56,6 @@ export default function KiraArtisHesaplamaPage() {
         Uyuşmazlık durumunda kesin karar için bir hukuk danışmanına
         başvurmanız önerilir.
       </AboutSection>
-      <RentIncreaseCalculator />
-      <Disclaimer />
       <Faq items={RENT_INCREASE_FAQ_ITEMS} />
       <RelatedContent
         title="İlgili Hesaplayıcılar"

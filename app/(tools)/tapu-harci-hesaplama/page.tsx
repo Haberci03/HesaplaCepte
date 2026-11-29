@@ -27,6 +27,8 @@ export default function TapuHarciHesaplamaPage() {
         )}
       />
       <PageHeading>Tapu Harcı Hesaplama</PageHeading>
+      <TitleDeedFeeCalculator />
+      <Disclaimer />
       <AboutSection
         sources={["492 sayılı Harçlar Kanunu"]}
       >
@@ -53,8 +55,6 @@ export default function TapuHarciHesaplamaPage() {
         Döner sermaye bedelinin kesin tutarını öğrenmek için işlemi
         yapacağınız tapu müdürlüğüne başvurmanızı öneririz.
       </AboutSection>
-      <TitleDeedFeeCalculator />
-      <Disclaimer />
       <Faq items={TITLE_DEED_FEE_FAQ_ITEMS} />
       <RelatedContent
         title="İlgili Hesaplayıcılar"

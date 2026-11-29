@@ -27,6 +27,8 @@ export default function YillikIzinHesaplamaPage() {
         )}
       />
       <PageHeading>Yıllık İzin Hesaplama</PageHeading>
+      <AnnualLeaveCalculator />
+      <Disclaimer />
       <AboutSection
         sources={["4857 sayılı İş Kanunu m.53"]}
       >
@@ -54,8 +56,6 @@ export default function YillikIzinHesaplamaPage() {
         hakkı ve personel yıllık izin süreleri için kanunda öngörülen
         asgari süreleri esas alır.
       </AboutSection>
-      <AnnualLeaveCalculator />
-      <Disclaimer />
       <Faq items={ANNUAL_LEAVE_FAQ_ITEMS} />
       <RelatedContent
         title="İlgili Hesaplayıcılar"

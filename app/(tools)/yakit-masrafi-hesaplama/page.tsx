@@ -27,6 +27,8 @@ export default function YakitMasrafiHesaplamaPage() {
         )}
       />
       <PageHeading>Yakıt Masrafı Hesaplama</PageHeading>
+      <FuelCostCalculator />
+      <Disclaimer />
       <AboutSection>
         Bir yolculuğun size araç yakıtı olarak ne kadara mal olacağını
         önceden bilmek, özellikle uzun yol öncesi bütçe planlaması
@@ -50,8 +52,6 @@ export default function YakitMasrafiHesaplamaPage() {
         verir. Sonuç, yaklaşık bir bütçe planlaması aracı olarak
         değerlendirilmelidir.
       </AboutSection>
-      <FuelCostCalculator />
-      <Disclaimer />
       <Faq items={FUEL_COST_FAQ_ITEMS} />
       <RelatedContent
         title="İlgili Hesaplayıcılar"

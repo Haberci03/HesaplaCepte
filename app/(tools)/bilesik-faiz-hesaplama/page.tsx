@@ -28,6 +28,8 @@ export default function BilesikFaizHesaplamaPage() {
         )}
       />
       <PageHeading>Bileşik Faiz Hesaplama</PageHeading>
+      <CompoundInterestCalculator />
+      <Disclaimer />
       <AboutSection>
         Bileşik faiz, kazanılan faizin de sonraki dönemlerde anaparaya
         eklenerek tekrar faiz kazanması anlamına gelir ve bu da uzun vadede
@@ -58,8 +60,6 @@ export default function BilesikFaizHesaplamaPage() {
         </Link>{" "}
         yazımızı okuyabilirsiniz.
       </AboutSection>
-      <CompoundInterestCalculator />
-      <Disclaimer />
       <Faq items={COMPOUND_INTEREST_FAQ_ITEMS} />
       <RelatedContent
         title="İlgili Hesaplayıcılar"

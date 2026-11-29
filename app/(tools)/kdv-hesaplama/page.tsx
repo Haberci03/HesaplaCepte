@@ -24,6 +24,8 @@ export default function KdvHesaplamaPage() {
         data={buildCalculatorPageSchemas("/kdv-hesaplama", VAT_FAQ_ITEMS)}
       />
       <PageHeading>KDV Hesaplama</PageHeading>
+      <VatCalculator />
+      <Disclaimer />
       <AboutSection
         sources={["3065 sayılı Katma Değer Vergisi Kanunu m.28"]}
       >
@@ -48,8 +50,6 @@ export default function KdvHesaplamaPage() {
         işlemlerinizde resmi mevzuattaki güncel oranı teyit etmeniz
         önerilir.
       </AboutSection>
-      <VatCalculator />
-      <Disclaimer />
       <Faq items={VAT_FAQ_ITEMS} />
       <RelatedContent
         title="İlgili Hesaplayıcılar"

@@ -27,6 +27,8 @@ export default function EnflasyonHesaplamaPage() {
         )}
       />
       <PageHeading>Enflasyon Hesaplama</PageHeading>
+      <InflationCalculator />
+      <Disclaimer />
       <AboutSection>
         Bu hesaplayıcı, geçmişte belirli bir yılda elinizde olan bir
         tutarın bugünkü satın alma gücü karşılığında ne kadar olduğunu,
@@ -49,8 +51,6 @@ export default function EnflasyonHesaplamaPage() {
         karşılaştırmalar için sonuçları yaklaşık değer olarak
         değerlendirmenizi öneririz.
       </AboutSection>
-      <InflationCalculator />
-      <Disclaimer />
       <Faq items={INFLATION_FAQ_ITEMS} />
       <RelatedContent
         title="İlgili Hesaplayıcılar"

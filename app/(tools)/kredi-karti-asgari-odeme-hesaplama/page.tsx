@@ -28,6 +28,8 @@ export default function KrediKartiAsgariOdemeHesaplamaPage() {
         )}
       />
       <PageHeading>Kredi Kartı Asgari Ödeme Hesaplama</PageHeading>
+      <CreditCardMinPaymentCalculator />
+      <Disclaimer />
       <AboutSection
         sources={["BDDK'nın 1 Ekim 2026 tarihli kararı"]}
       >
@@ -60,8 +62,6 @@ export default function KrediKartiAsgariOdemeHesaplamaPage() {
         </Link>{" "}
         yazımızı okuyabilirsiniz.
       </AboutSection>
-      <CreditCardMinPaymentCalculator />
-      <Disclaimer />
       <Faq items={CREDIT_CARD_MIN_PAYMENT_FAQ_ITEMS} />
       <RelatedContent
         title="İlgili Hesaplayıcılar"
