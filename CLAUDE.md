@@ -21,6 +21,7 @@ Hiçbir güncelleme gerekmiyorsa hatırlatma bölümünü hiç yazma, cevabı do
 - Eski değeri lib/, app/ ve content/ içinde grep ile ara, geçtiği her yeri tutarlı güncelle (hesaplayıcı metni, "Bu Hesaplayıcı Hakkında", SSS, blog).
 - Blog yazılarındaki sayısal örnekleri sitenin kendi hesaplama fonksiyonundan hesapla, elle yazma.
 - Kaynak göstermediğin yasal veya finansal iddia yazma; "bilgilendirme amaçlıdır" notunu koru.
+- Oran güncellemesinden önce `node scripts/regression-snapshot.mjs before`, sonra `after` ve `diff` çalıştır; yalnızca beklenen değerlerin değiştiğini doğrula.
 - Her işin sonunda npm run lint ve npm run build çalıştır, değişen dosyaları özetle, GitHub'a push et.
 
 ## 3. Yapısal istikrar
