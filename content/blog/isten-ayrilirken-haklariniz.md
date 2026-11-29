@@ -21,7 +21,7 @@ relatedCalculator: "/ihbar-tazminati-hesaplama"
 
 ## İhbar Tazminatı Ne Zaman Ödenir?
 
-Taraflardan biri bu bildirim süresine uymadan (haber vermeden) iş sözleşmesini feshederse, ihbar süresine denk gelen ücret tutarı karşı tarafa tazminat olarak ödenir. Bu, hem işverenin çalışanı aniden işten çıkarması hem de çalışanın habersizce istifa etmesi durumunda geçerlidir.
+Taraflardan biri bu bildirim süresine uymadan (haber vermeden) iş sözleşmesini feshederse, ihbar süresine denk gelen ücret tutarı karşı tarafa tazminat olarak ödenir. Bu, hem işverenin çalışanı aniden işten çıkarması hem de çalışanın habersizce istifa etmesi durumunda geçerlidir. Hesaplama yöntemi ve örnekler için [ihbar tazminatı nasıl hesaplanır](/blog/ihbar-tazminati-nasil-hesaplanir) yazımıza bakabilirsiniz.
 
 ## İhbar Tazminatı ile Kıdem Tazminatı Farkı
 

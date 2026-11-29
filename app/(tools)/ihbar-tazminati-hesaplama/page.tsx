@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import NoticePayCalculator from "@/app/components/NoticePayCalculator";
 import AboutSection from "@/app/components/AboutSection";
 import Faq from "@/app/components/Faq";
@@ -47,7 +48,14 @@ export default function IhbarTazminatiHesaplamaPage() {
         bu tutarın ödenmesi zorunludur; önel süresi kadar çalışılarak
         fesih yapılması durumunda ise ihbar tazminatı doğmaz. Kıdem
         tazminatı ile karıştırılmamalıdır, bu iki hak birbirinden bağımsız
-        ve farklı kurallara tabidir.
+        ve farklı kurallara tabidir. Formül ve örnek tablo için{" "}
+        <Link
+          href="/blog/ihbar-tazminati-nasil-hesaplanir"
+          className="underline hover:text-black dark:hover:text-white"
+        >
+          ihbar tazminatı nasıl hesaplanır
+        </Link>{" "}
+        yazımızı okuyabilirsiniz.
       </AboutSection>
       <NoticePayCalculator />
       <Disclaimer />
