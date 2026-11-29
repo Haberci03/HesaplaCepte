@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import InflationCalculator from "@/app/components/InflationCalculator";
 import AboutSection from "@/app/components/AboutSection";
+import PageHeading from "@/app/components/PageHeading";
 import Faq from "@/app/components/Faq";
 import Disclaimer from "@/app/components/Disclaimer";
 import JsonLd from "@/app/components/JsonLd";
@@ -25,6 +26,7 @@ export default function EnflasyonHesaplamaPage() {
           INFLATION_FAQ_ITEMS
         )}
       />
+      <PageHeading>Enflasyon Hesaplama</PageHeading>
       <AboutSection>
         Bu hesaplayıcı, geçmişte belirli bir yılda elinizde olan bir
         tutarın bugünkü satın alma gücü karşılığında ne kadar olduğunu,

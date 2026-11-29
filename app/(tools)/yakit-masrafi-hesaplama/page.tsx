@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import FuelCostCalculator from "@/app/components/FuelCostCalculator";
 import AboutSection from "@/app/components/AboutSection";
+import PageHeading from "@/app/components/PageHeading";
 import Faq from "@/app/components/Faq";
 import Disclaimer from "@/app/components/Disclaimer";
 import JsonLd from "@/app/components/JsonLd";
@@ -25,6 +26,7 @@ export default function YakitMasrafiHesaplamaPage() {
           FUEL_COST_FAQ_ITEMS
         )}
       />
+      <PageHeading>Yakıt Masrafı Hesaplama</PageHeading>
       <AboutSection>
         Bir yolculuğun size araç yakıtı olarak ne kadara mal olacağını
         önceden bilmek, özellikle uzun yol öncesi bütçe planlaması

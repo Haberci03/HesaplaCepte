@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import VatCalculator from "@/app/components/VatCalculator";
 import AboutSection from "@/app/components/AboutSection";
+import PageHeading from "@/app/components/PageHeading";
 import Faq from "@/app/components/Faq";
 import Disclaimer from "@/app/components/Disclaimer";
 import JsonLd from "@/app/components/JsonLd";
@@ -22,6 +23,7 @@ export default function KdvHesaplamaPage() {
       <JsonLd
         data={buildCalculatorPageSchemas("/kdv-hesaplama", VAT_FAQ_ITEMS)}
       />
+      <PageHeading>KDV Hesaplama</PageHeading>
       <AboutSection
         sources={["3065 sayılı Katma Değer Vergisi Kanunu m.28"]}
       >

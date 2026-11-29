@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import LatePaymentSurchargeCalculator from "@/app/components/LatePaymentSurchargeCalculator";
 import AboutSection from "@/app/components/AboutSection";
+import PageHeading from "@/app/components/PageHeading";
 import Faq from "@/app/components/Faq";
 import Disclaimer from "@/app/components/Disclaimer";
 import JsonLd from "@/app/components/JsonLd";
@@ -25,6 +26,7 @@ export default function GecikmeZammiHesaplamaPage() {
           LATE_PAYMENT_SURCHARGE_FAQ_ITEMS
         )}
       />
+      <PageHeading>Gecikme Zammı Hesaplama</PageHeading>
       <AboutSection
         sources={["6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun m.51"]}
       >

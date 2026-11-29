@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import NoticePayCalculator from "@/app/components/NoticePayCalculator";
 import AboutSection from "@/app/components/AboutSection";
+import PageHeading from "@/app/components/PageHeading";
 import Faq from "@/app/components/Faq";
 import Disclaimer from "@/app/components/Disclaimer";
 import JsonLd from "@/app/components/JsonLd";
@@ -26,6 +27,7 @@ export default function IhbarTazminatiHesaplamaPage() {
           NOTICE_PAY_FAQ_ITEMS
         )}
       />
+      <PageHeading>İhbar Tazminatı Hesaplama</PageHeading>
       <AboutSection
         sources={["4857 sayılı İş Kanunu m.17"]}
       >

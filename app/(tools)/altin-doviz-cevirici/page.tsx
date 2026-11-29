@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import CurrencyConverterCalculator from "@/app/components/CurrencyConverterCalculator";
 import AboutSection from "@/app/components/AboutSection";
+import PageHeading from "@/app/components/PageHeading";
 import Faq from "@/app/components/Faq";
 import Disclaimer from "@/app/components/Disclaimer";
 import JsonLd from "@/app/components/JsonLd";
@@ -25,6 +26,7 @@ export default function AltinDovizCeviriciPage() {
           CURRENCY_CONVERTER_FAQ_ITEMS
         )}
       />
+      <PageHeading>Gram Altın / Döviz Çevirici</PageHeading>
       <AboutSection>
         Elinizdeki dövizin veya gram altının bugünkü TL karşılığını, ya
         da elinizdeki bir TL tutarıyla kaç birim döviz veya altın

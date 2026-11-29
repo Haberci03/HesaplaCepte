@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import LoanCalculator from "@/app/components/LoanCalculator";
 import AboutSection from "@/app/components/AboutSection";
+import PageHeading from "@/app/components/PageHeading";
 import Faq from "@/app/components/Faq";
 import Disclaimer from "@/app/components/Disclaimer";
 import JsonLd from "@/app/components/JsonLd";
@@ -25,6 +26,7 @@ export default function KrediTaksitHesaplamaPage() {
           LOAN_FAQ_ITEMS
         )}
       />
+      <PageHeading>Kredi Taksit Hesaplama</PageHeading>
       <AboutSection>
         Bir kredi çekmeyi planlarken aylık ne kadar taksit ödeyeceğinizi
         ve toplamda ne kadar faiz maliyetine katlanacağınızı önceden

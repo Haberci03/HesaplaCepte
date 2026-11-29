@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import BmiCalculator from "@/app/components/BmiCalculator";
 import AboutSection from "@/app/components/AboutSection";
+import PageHeading from "@/app/components/PageHeading";
 import Faq from "@/app/components/Faq";
 import Disclaimer from "@/app/components/Disclaimer";
 import JsonLd from "@/app/components/JsonLd";
@@ -22,6 +23,7 @@ export default function VkiHesaplamaPage() {
       <JsonLd
         data={buildCalculatorPageSchemas("/vki-hesaplama", BMI_FAQ_ITEMS)}
       />
+      <PageHeading>VKİ Hesaplama</PageHeading>
       <AboutSection>
         Vücut kitle indeksi (VKİ/BMI), kilonuzun boy uzunluğunuza
         oranlanmasıyla elde edilen ve Dünya Sağlık Örgütü&apos;nün

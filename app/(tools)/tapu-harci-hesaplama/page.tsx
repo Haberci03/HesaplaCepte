@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import TitleDeedFeeCalculator from "@/app/components/TitleDeedFeeCalculator";
 import AboutSection from "@/app/components/AboutSection";
+import PageHeading from "@/app/components/PageHeading";
 import Faq from "@/app/components/Faq";
 import Disclaimer from "@/app/components/Disclaimer";
 import JsonLd from "@/app/components/JsonLd";
@@ -25,6 +26,7 @@ export default function TapuHarciHesaplamaPage() {
           TITLE_DEED_FEE_FAQ_ITEMS
         )}
       />
+      <PageHeading>Tapu Harcı Hesaplama</PageHeading>
       <AboutSection
         sources={["492 sayılı Harçlar Kanunu"]}
       >

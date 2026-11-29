@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import AnnualLeaveCalculator from "@/app/components/AnnualLeaveCalculator";
 import AboutSection from "@/app/components/AboutSection";
+import PageHeading from "@/app/components/PageHeading";
 import Faq from "@/app/components/Faq";
 import Disclaimer from "@/app/components/Disclaimer";
 import JsonLd from "@/app/components/JsonLd";
@@ -25,6 +26,7 @@ export default function YillikIzinHesaplamaPage() {
           ANNUAL_LEAVE_FAQ_ITEMS
         )}
       />
+      <PageHeading>Yıllık İzin Hesaplama</PageHeading>
       <AboutSection
         sources={["4857 sayılı İş Kanunu m.53"]}
       >

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import SeveranceCalculator from "@/app/components/SeveranceCalculator";
 import AboutSection from "@/app/components/AboutSection";
+import PageHeading from "@/app/components/PageHeading";
 import Faq from "@/app/components/Faq";
 import Disclaimer from "@/app/components/Disclaimer";
 import JsonLd from "@/app/components/JsonLd";
@@ -25,6 +26,7 @@ export default function KidemTazminatiHesaplamaPage() {
           SEVERANCE_FAQ_ITEMS
         )}
       />
+      <PageHeading>Kıdem Tazminatı Hesaplama</PageHeading>
       <AboutSection
         sources={["1475 sayılı İş Kanunu m.14"]}
       >

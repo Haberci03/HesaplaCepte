@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import PercentageCalculator from "@/app/components/PercentageCalculator";
 import AboutSection from "@/app/components/AboutSection";
+import PageHeading from "@/app/components/PageHeading";
 import Faq from "@/app/components/Faq";
 import Disclaimer from "@/app/components/Disclaimer";
 import JsonLd from "@/app/components/JsonLd";
@@ -25,6 +26,7 @@ export default function YuzdeHesaplamaPage() {
           PERCENTAGE_FAQ_ITEMS
         )}
       />
+      <PageHeading>Yüzde Hesaplama</PageHeading>
       <AboutSection>
         Yüzde hesaplama, günlük hayatın en sık karşılaşılan matematik
         işlemlerinden biridir: bir indirim tutarını bulmak, zam sonrası yeni

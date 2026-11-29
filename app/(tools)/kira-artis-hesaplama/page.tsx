@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import RentIncreaseCalculator from "@/app/components/RentIncreaseCalculator";
 import AboutSection from "@/app/components/AboutSection";
+import PageHeading from "@/app/components/PageHeading";
 import Faq from "@/app/components/Faq";
 import Disclaimer from "@/app/components/Disclaimer";
 import JsonLd from "@/app/components/JsonLd";
@@ -25,6 +26,7 @@ export default function KiraArtisHesaplamaPage() {
           RENT_INCREASE_FAQ_ITEMS
         )}
       />
+      <PageHeading>Kira Artış Oranı Hesaplama</PageHeading>
       <AboutSection
         sources={["6098 sayılı Türk Borçlar Kanunu m.344", "TÜİK TÜFE 12 aylık ortalama"]}
       >

@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import CompoundInterestCalculator from "@/app/components/CompoundInterestCalculator";
 import AboutSection from "@/app/components/AboutSection";
+import PageHeading from "@/app/components/PageHeading";
 import Faq from "@/app/components/Faq";
 import Disclaimer from "@/app/components/Disclaimer";
 import JsonLd from "@/app/components/JsonLd";
@@ -26,6 +27,7 @@ export default function BilesikFaizHesaplamaPage() {
           COMPOUND_INTEREST_FAQ_ITEMS
         )}
       />
+      <PageHeading>Bileşik Faiz Hesaplama</PageHeading>
       <AboutSection>
         Bileşik faiz, kazanılan faizin de sonraki dönemlerde anaparaya
         eklenerek tekrar faiz kazanması anlamına gelir ve bu da uzun vadede

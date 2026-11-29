@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import CreditCardMinPaymentCalculator from "@/app/components/CreditCardMinPaymentCalculator";
 import AboutSection from "@/app/components/AboutSection";
+import PageHeading from "@/app/components/PageHeading";
 import Faq from "@/app/components/Faq";
 import Disclaimer from "@/app/components/Disclaimer";
 import JsonLd from "@/app/components/JsonLd";
@@ -26,6 +27,7 @@ export default function KrediKartiAsgariOdemeHesaplamaPage() {
           CREDIT_CARD_MIN_PAYMENT_FAQ_ITEMS
         )}
       />
+      <PageHeading>Kredi Kartı Asgari Ödeme Hesaplama</PageHeading>
       <AboutSection
         sources={["BDDK'nın 1 Ekim 2026 tarihli kararı"]}
       >

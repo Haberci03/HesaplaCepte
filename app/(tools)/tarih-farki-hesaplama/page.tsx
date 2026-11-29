@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import DateDiffCalculator from "@/app/components/DateDiffCalculator";
 import AboutSection from "@/app/components/AboutSection";
+import PageHeading from "@/app/components/PageHeading";
 import Faq from "@/app/components/Faq";
 import Disclaimer from "@/app/components/Disclaimer";
 import JsonLd from "@/app/components/JsonLd";
@@ -25,6 +26,7 @@ export default function TarihFarkiHesaplamaPage() {
           DATE_DIFF_FAQ_ITEMS
         )}
       />
+      <PageHeading>Tarih Farkı Hesaplama</PageHeading>
       <AboutSection>
         İki tarih arasındaki süreyi gün, ay ve yıl olarak doğru şekilde
         hesaplamak, ayların farklı gün sayılarına sahip olması ve artık

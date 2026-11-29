@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import SalaryCalculator from "@/app/components/SalaryCalculator";
 import AboutSection from "@/app/components/AboutSection";
+import PageHeading from "@/app/components/PageHeading";
 import Faq from "@/app/components/Faq";
 import Disclaimer from "@/app/components/Disclaimer";
 import JsonLd from "@/app/components/JsonLd";
@@ -22,6 +23,7 @@ export default function MaasHesaplamaPage() {
       <JsonLd
         data={buildCalculatorPageSchemas("/maas-hesaplama", SALARY_FAQ_ITEMS)}
       />
+      <PageHeading>Maaş Hesaplama</PageHeading>
       <AboutSection
         sources={["193 sayılı Gelir Vergisi Kanunu m.103", "Gelir Vergisi Genel Tebliği (Seri No: 332, 31.12.2025 tarihli Resmî Gazete, 33124 (5. Mükerrer))"]}
       >
