@@ -78,7 +78,12 @@ export default function RentIncreaseCalculator() {
 
           <dl className="grid grid-cols-2 gap-x-6 gap-y-3 text-sm sm:grid-cols-3">
             <Row label="Mevcut Kira" value={formatTL(result.mevcutKira)} />
-            <Row label="Artış Oranı" value={`%${result.oran}`} />
+            <Row
+              label="Artış Oranı"
+              value={`%${result.oran.toLocaleString("tr-TR", {
+                maximumFractionDigits: 4,
+              })}`}
+            />
             <Row label="Artış Tutarı" value={formatTL(result.artisTutari)} />
             <Row label="Yeni Kira" value={formatTL(result.yeniKira)} />
           </dl>
