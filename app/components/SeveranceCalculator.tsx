@@ -94,7 +94,10 @@ export default function SeveranceCalculator() {
             />
             <Row
               label="Çalışma Süresi"
-              value={`${result.kidemYili.toFixed(2)} yıl`}
+              value={`${result.kidemYili.toLocaleString("tr-TR", {
+                minimumFractionDigits: 2,
+                maximumFractionDigits: 2,
+              })} yıl`}
             />
             <Row
               label="Brüt Kıdem Tazminatı"
