@@ -12,6 +12,12 @@ export const metadata: Metadata = {
 // En yeni kayıt en üstte olacak şekilde ekleyin.
 const CHANGELOG: { date: string; items: string[] }[] = [
   {
+    date: "4 Aralık 2026",
+    items: [
+      "Aralık 2026 kira artış oranı güncellendi: yasal üst sınır %31,13 (TÜİK Kasım 2026 TÜFE 12 aylık ortalaması).",
+    ],
+  },
+  {
     date: "13 Kasım 2026",
     items: [
       "Kira artışı varsayılan oranı Kasım 2026 için %31,23'e güncellendi (TÜİK, 3 Kasım 2026).",

@@ -9,6 +9,7 @@ import RelatedContent from "@/app/components/RelatedContent";
 import { buildCalculatorPageSchemas } from "@/lib/jsonLd";
 import { getRelatedCalculatorItems } from "@/lib/relatedContent";
 import { RENT_INCREASE_FAQ_ITEMS } from "@/app/data/faq";
+import { RENT_INCREASE_TUFE_RATE_DEFAULT } from "@/lib/constants";
 
 export const metadata: Metadata = {
   title: "Kira Artış Oranı Hesaplama - Güncel TÜFE Oranıyla Hesaplayıcı",
@@ -38,11 +39,11 @@ export default function KiraArtisHesaplamaPage() {
         tüketici fiyat endeksindeki on iki aylık ortalamalara göre
         değişim oranını geçemez. Bu hesaplayıcı, mevcut kira tutarınızı
         girip TÜFE oranını kullanarak yeni kira tutarınızı ve artış
-        miktarını hesaplamanızı sağlar; varsayılan olarak Ekim 2026
-        TÜİK verisine göre 3 Kasım 2026&apos;da açıklanan ve Kasım
-        2026&apos;da yenilenen sözleşmeler için üst sınır olan
-        %31,23&apos;lük on iki aylık
-        ortalama TÜFE değişim oranı önerilir, ancak bu oranı TÜİK&apos;in
+        miktarını hesaplamanızı sağlar; varsayılan olarak Kasım 2026
+        TÜİK verisine göre 3 Aralık 2026&apos;da açıklanan ve Aralık
+        2026&apos;da yenilenen sözleşmeler için üst sınır olan{" "}
+        %{RENT_INCREASE_TUFE_RATE_DEFAULT.toString().replace(".", ",")}
+        &apos;lük on iki aylık ortalama TÜFE değişim oranı önerilir, ancak bu oranı TÜİK&apos;in
         güncel aylık açıklamasına göre kendiniz de değiştirebilirsiniz.
         TÜİK bu oranı her ay yeniden açıkladığından, kira yenileme
         tarihinize en yakın ayın verisini kullanmanız kesin sonuç için

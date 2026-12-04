@@ -33,8 +33,9 @@ Taraflar yeni kira bedeli konusunda anlaşamazsa, ev sahibi "kira tespit davası
 | Eylül 2026 | %31,79 |
 | Ekim 2026 | %31,49 |
 | Kasım 2026 | %31,23 |
+| Aralık 2026 | %31,13 |
 
-Oran, TÜİK'in her ayın başında açıkladığı 12 aylık TÜFE ortalamasına göre belirlenir. Aralık 2026'da yenilenecek sözleşmeler için geçerli oran 3 Aralık 2026'da açıklanacaktır. Bu tablo her ay güncellenmektedir.
+Oran, TÜİK'in her ayın başında açıkladığı 12 aylık TÜFE ortalamasına göre belirlenir. Aralık 2026'da yenilenecek sözleşmeler için geçerli güncel oran %31,13'tür. Ocak 2027 yenilemeleri için oran Ocak ayında açıklanacak Aralık TÜFE'siyle belli olur. Bu tablo her ay güncellenmektedir.
 
 ## Kendi Hesabınızı Yapın
 

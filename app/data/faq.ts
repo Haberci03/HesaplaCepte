@@ -1,3 +1,7 @@
+import { RENT_INCREASE_TUFE_RATE_DEFAULT } from "@/lib/constants";
+
+const RENT_RATE_TEXT = RENT_INCREASE_TUFE_RATE_DEFAULT.toString().replace(".", ",");
+
 export interface FaqItem {
   question: string;
   answer: string;
@@ -291,9 +295,9 @@ export const RENT_INCREASE_FAQ_ITEMS: FaqItem[] = [
       "Yeni kira, mevcut kiranın (1 + oran ÷ 100) ile çarpılmasıyla bulunur: Yeni Kira = Mevcut Kira × (1 + Oran ÷ 100). Konut kiralarında bu oran, TÜFE'nin 12 aylık ortalamalara göre değişim oranını aşamaz.",
   },
   {
-    question: "Varsayılan %31,23 oranı neyi ifade ediyor?",
+    question: `Varsayılan %${RENT_RATE_TEXT} oranı neyi ifade ediyor?`,
     answer:
-      "Bu oran, Ekim 2026 dönemi için TÜİK tarafından 3 Kasım 2026'da açıklanan TÜFE 12 aylık ortalamalara göre değişim oranıdır ve Kasım 2026'da yenilenen konut kira sözleşmelerinde uygulanabilecek yasal üst sınırı belirler. Bir sonraki oran 3 Aralık 2026'da açıklanacaktır. TÜİK bu oranı her ay yeniden açıkladığından, farklı bir ayda yenilenen sözleşmeler için o ayın oranı geçerlidir.",
+      `Bu oran, Kasım 2026 dönemi için TÜİK tarafından 3 Aralık 2026'da açıklanan TÜFE 12 aylık ortalamalara göre değişim oranıdır ve Aralık 2026'da yenilenen konut kira sözleşmelerinde uygulanabilecek yasal üst sınırı belirler. Ocak 2027 yenilemeleri için oran Ocak ayında açıklanacak Aralık TÜFE'siyle belli olur. TÜİK bu oranı her ay yeniden açıkladığından, farklı bir ayda yenilenen sözleşmeler için o ayın oranı geçerlidir.`,
   },
   {
     question: "Bu oranı neden güncellemem gerekebilir?",
