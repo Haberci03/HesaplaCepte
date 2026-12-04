@@ -13,7 +13,7 @@ import { LATE_PAYMENT_SURCHARGE_FAQ_ITEMS } from "@/app/data/faq";
 export const metadata: Metadata = {
   title: "Gecikme Zammı Hesaplama - Güncel Oranla Hesaplayıcı",
   description:
-    "Borç aslı ve gecikme süresine göre 6183 sayılı Kanun'daki güncel aylık %3,7 oranıyla gecikme zammını ve ödenmesi gereken toplam tutarı ücretsiz hesaplayın.",
+    "Borç aslı ve gecikme süresine göre 6183 sayılı Kanun'daki güncel aylık %3,2 oranıyla gecikme zammını ve ödenmesi gereken toplam tutarı ücretsiz hesaplayın.",
   alternates: { canonical: "/gecikme-zammi-hesaplama" },
 };
 
@@ -34,8 +34,8 @@ export default function GecikmeZammiHesaplamaPage() {
       >
         Vadesinde ödenmeyen kamu alacaklarına (vergi, ceza, sigorta primi
         gibi) 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun
-        uyarınca gecikme zammı uygulanır. Bu hesaplayıcı, 13.11.2025
-        tarihinden itibaren geçerli olan aylık %3,7 gecikme zammı oranını
+        uyarınca gecikme zammı uygulanır. Bu hesaplayıcı, 27.11.2026
+        tarihinden itibaren geçerli olan aylık %3,2 gecikme zammı oranını
         kullanarak, borç aslınız ve gecikme süresine (tam ay sayısı ve
         artık gün sayısı) göre ödemeniz gereken toplam gecikme zammını ve
         buna bağlı toplam tutarı hesaplar. Ay kesirleri ve artık günler

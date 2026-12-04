@@ -6,6 +6,10 @@ export function formatTL(value: number): string {
   return `${numberFormatter.format(value)} ₺`;
 }
 
+export function formatRate(value: number): string {
+  return numberFormatter.format(value);
+}
+
 // Türkçe biçimde ("1.234,56") veya basit ondalıklı ("1234.56") girilen bir
 // tutarı sayıya çevirir. Virgül her zaman ondalık ayraç olarak kabul edilir.
 // Virgül yoksa, son "."ten sonra tam olarak 1-2 hane varsa bu nokta ondalık

@@ -1,6 +1,8 @@
 import {
-  MINIMUM_PAYMENT_LIMIT_THRESHOLD,
+  MINIMUM_PAYMENT_LIMIT_THRESHOLD_LOW,
+  MINIMUM_PAYMENT_LIMIT_THRESHOLD_HIGH,
   MINIMUM_PAYMENT_RATE_LOW,
+  MINIMUM_PAYMENT_RATE_MID,
   MINIMUM_PAYMENT_RATE_HIGH,
 } from "./constants";
 
@@ -17,9 +19,11 @@ export function calculateCreditCardMinPayment(
   donemBorcu: number
 ): CreditCardMinPaymentResult {
   const oran =
-    kartLimiti <= MINIMUM_PAYMENT_LIMIT_THRESHOLD
+    kartLimiti <= MINIMUM_PAYMENT_LIMIT_THRESHOLD_LOW
       ? MINIMUM_PAYMENT_RATE_LOW
-      : MINIMUM_PAYMENT_RATE_HIGH;
+      : kartLimiti <= MINIMUM_PAYMENT_LIMIT_THRESHOLD_HIGH
+        ? MINIMUM_PAYMENT_RATE_MID
+        : MINIMUM_PAYMENT_RATE_HIGH;
 
   const asgariOdeme = donemBorcu * oran;
   const kalanBakiye = donemBorcu - asgariOdeme;

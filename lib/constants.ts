@@ -7,7 +7,7 @@ export const LAST_UPDATED = "4 Aralık 2026";
 
 // Gizlilik Politikası, KVKK Aydınlatma Metni ve Kullanım Şartları sayfalarının son güncelleme tarihi.
 // Oran/tutar güncellemelerinde değil, yalnızca bu metinler değiştiğinde güncellenir.
-export const LEGAL_LAST_UPDATED = "13 Kasım 2026";
+export const LEGAL_LAST_UPDATED = "4 Aralık 2026";
 
 // Vergi ve asgari ücret sabitlerinin geçerli olduğu yıl. Sayfa title/description metinleri bu değerden üretilir.
 // Yıl değiştiğinde TAX_BRACKETS, MIN_GROSS_WAGE ve SEVERANCE_CEILING ile birlikte güncelleyin.
@@ -102,12 +102,13 @@ export const BMI_CATEGORIES = [
 // Dönem: Kasım 2026 TÜİK verisi, Aralık 2026 yenilemeleri
 export const RENT_INCREASE_TUFE_RATE_DEFAULT = 31.13;
 
-// Kredi kartı asgari ödeme tutarı için limit eşiği ve oranları
-// Kaynak: 1 Ekim 2026 tarihli BDDK kararı (limit eşiği 50.000 TL'den 100.000 TL'ye çıkarıldı, oranlar değişmedi)
-// Dönem: 01.10.2026 tarihinden itibaren geçerli
-export const MINIMUM_PAYMENT_LIMIT_THRESHOLD = 100_000; // TL
+// Kredi kartı asgari ödeme tutarı için kart toplam limitine göre 3 kademeli eşikler ve oranlar
+// Kaynak: BDDK 19 Kasım 2026 tarihli 11605 sayılı karar (duyuru: 20 Kasım 2026)
+export const MINIMUM_PAYMENT_LIMIT_THRESHOLD_LOW = 100_000; // TL
+export const MINIMUM_PAYMENT_LIMIT_THRESHOLD_HIGH = 200_000; // TL
 export const MINIMUM_PAYMENT_RATE_LOW = 0.2; // Limit 100.000 TL ve altı (100.000 dahil)
-export const MINIMUM_PAYMENT_RATE_HIGH = 0.4; // Limit 100.000 TL üzeri
+export const MINIMUM_PAYMENT_RATE_MID = 0.3; // Limit 100.000 TL üzeri, 200.000 TL dahil
+export const MINIMUM_PAYMENT_RATE_HIGH = 0.4; // Limit 200.000 TL üzeri
 
 // Tapu harcı oranı (satış bedeli üzerinden, alıcı ve satıcı payı ayrı ayrı)
 // Kaynak: 492 sayılı Harçlar Kanunu'na bağlı 4 sayılı tarife
@@ -125,5 +126,5 @@ export const TITLE_DEED_REVOLVING_FUND_FEE_MAX = 6_700; // TL, tahmini üst uç
 
 // Gecikme zammı aylık oranı (tam aylar için; ay kesirleri/artık günler için günlük oran = aylık oran / 30)
 // Kaynak: 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun, Cumhurbaşkanı kararı
-// Dönem: 13.11.2025 tarihinden itibaren geçerli oran - Cumhurbaşkanı kararıyla değişebilir
-export const LATE_PAYMENT_SURCHARGE_MONTHLY_RATE = 0.037;
+// Dönem: 27.11.2026'dan itibaren (12028 sayılı CK), önceki oran %3,7
+export const LATE_PAYMENT_SURCHARGE_MONTHLY_RATE = 0.032;

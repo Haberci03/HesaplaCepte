@@ -31,15 +31,17 @@ export default function KrediKartiAsgariOdemeHesaplamaPage() {
       <CreditCardMinPaymentCalculator />
       <Disclaimer />
       <AboutSection
-        sources={["BDDK'nın 1 Ekim 2026 tarihli kararı"]}
+        sources={["BDDK'nın 19 Kasım 2026 tarihli ve 11605 sayılı kararı"]}
       >
         Kredi kartı dönem borcunuzun tamamını ödeyemediğinizde, kart
         borcunuzu temerrüde düşürmeden ödeyebileceğiniz en düşük tutar
-        asgari ödeme tutarıdır. Bu hesaplayıcı, 1 Ekim 2026 tarihli BDDK
-        kararı uyarınca yürürlükte olan güncel oranları kullanır: kart
-        limitiniz 100.000 TL ve altındaysa dönem borcunuzun %20&apos;si,
-        100.000 TL&apos;nin üzerindeyse %40&apos;ı asgari ödeme tutarı
-        olarak hesaplanır. Kart limitiniz
+        asgari ödeme tutarıdır. Bu hesaplayıcı, BDDK&apos;nın 19 Kasım 2026
+        tarihli ve 11605 sayılı kararındaki üç kademeli oranları kullanır:
+        kartınızın toplam limiti 100.000 TL ve altındaysa dönem borcunuzun
+        %20&apos;si, 100.000 TL&apos;nin üzerinde ve 200.000 TL&apos;ye
+        kadar (200.000 TL dahil) ise %30&apos;u, 200.000 TL&apos;nin
+        üzerindeyse %40&apos;ı asgari ödeme tutarı olarak hesaplanır. Kart
+        limitiniz
         ve dönem borcunuzu girerek, ödemeniz gereken asgari tutarı ve bu
         ödeme sonrası kalan bakiyenizi anında görebilirsiniz. Kredi
         kartı borcunu yönetmekte zorlanan, asgari ödeme ile devam

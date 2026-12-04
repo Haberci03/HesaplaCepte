@@ -1,6 +1,11 @@
-import { RENT_INCREASE_TUFE_RATE_DEFAULT } from "@/lib/constants";
+import {
+  LATE_PAYMENT_SURCHARGE_MONTHLY_RATE,
+  RENT_INCREASE_TUFE_RATE_DEFAULT,
+} from "@/lib/constants";
+import { formatRate } from "@/lib/format";
 
 const RENT_RATE_TEXT = RENT_INCREASE_TUFE_RATE_DEFAULT.toString().replace(".", ",");
+const LATE_RATE_TEXT = formatRate(LATE_PAYMENT_SURCHARGE_MONTHLY_RATE * 100);
 
 export interface FaqItem {
   question: string;
@@ -315,7 +320,7 @@ export const CREDIT_CARD_MIN_PAYMENT_FAQ_ITEMS: FaqItem[] = [
   {
     question: "Kredi kartı asgari ödeme tutarı nasıl hesaplanır?",
     answer:
-      "1 Ekim 2026 tarihli BDDK kararına göre: kart limitiniz 100.000 TL ve altındaysa asgari ödeme, dönem borcunuzun %20'sidir; kart limitiniz 100.000 TL'nin üzerindeyse asgari ödeme dönem borcunuzun %40'ıdır.",
+      "BDDK'nın 19 Kasım 2026 tarihli ve 11605 sayılı kararına göre oran kartın toplam limitine bağlıdır: limit 100.000 TL ve altındaysa asgari ödeme dönem borcunun %20'si, 100.000 TL'nin üzerinde ve 200.000 TL'ye kadar (200.000 TL dahil) ise %30'u, 200.000 TL'nin üzerindeyse %40'ıdır.",
   },
   {
     question: "Sadece asgari ödeme yaparsam ne olur?",
@@ -402,12 +407,12 @@ export const LATE_PAYMENT_SURCHARGE_FAQ_ITEMS: FaqItem[] = [
   {
     question: "Gecikme zammı oranı nasıl uygulanır?",
     answer:
-      "Tam aylar için aylık %3,7 oranı doğrudan uygulanır. Bir aydan kısa süreler (artık günler) için ise bu aylık oranın 30'a bölünmesiyle bulunan günlük oran kullanılır.",
+      `Tam aylar için aylık %${LATE_RATE_TEXT} oranı doğrudan uygulanır. Bir aydan kısa süreler (artık günler) için ise bu aylık oranın 30'a bölünmesiyle bulunan günlük oran kullanılır.`,
   },
   {
     question: "Gecikme zammı oranı sabit midir?",
     answer:
-      "Hayır. Bu oran Cumhurbaşkanı kararıyla değiştirilebilir ve zaman içinde güncellenir. Bu hesaplayıcıda 13.11.2025 tarihinden itibaren geçerli olan %3,7 oranı kullanılmaktadır; işleminizin ait olduğu döneme göre farklı bir oran geçerli olabilir.",
+      `Hayır. Bu oran Cumhurbaşkanı kararıyla değiştirilebilir ve zaman içinde güncellenir. Bu hesaplayıcıda 27.11.2026 tarihinden itibaren geçerli olan %${LATE_RATE_TEXT} oranı (12028 sayılı Cumhurbaşkanı Kararı; önceki oran %3,7) kullanılmaktadır; işleminizin ait olduğu döneme göre farklı bir oran geçerli olabilir.`,
   },
   {
     question: "Bu hesaplayıcı kesin ve resmi bir tutar verir mi?",

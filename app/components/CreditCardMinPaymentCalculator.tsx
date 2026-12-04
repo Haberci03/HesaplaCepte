@@ -25,7 +25,7 @@ export default function CreditCardMinPaymentCalculator() {
       <div className="grid gap-4 sm:grid-cols-2">
         <label className="block">
           <span className="mb-1.5 block text-sm font-medium text-black/70 dark:text-white/70">
-            Kart Limiti
+            Kart Toplam Limiti
           </span>
           <div className="relative">
             <input
@@ -97,9 +97,11 @@ export default function CreditCardMinPaymentCalculator() {
           </div>
 
           <p className="text-xs leading-relaxed text-black/50 dark:text-white/50">
-            Hesaplama, 1 Ekim 2026 tarihli BDDK kararına göre yapılmıştır:
-            kart limiti 100.000 TL ve altındaysa asgari ödeme dönem borcunun
-            %20&apos;si, 100.000 TL üzerindeyse %40&apos;ıdır.
+            Hesaplama, BDDK&apos;nın 19 Kasım 2026 tarihli ve 11605 sayılı
+            kararına göre yapılmıştır: kartın toplam limiti 100.000 TL ve
+            altındaysa asgari ödeme dönem borcunun %20&apos;si, 100.000 TL
+            üzerinde ve 200.000 TL&apos;ye kadar (200.000 TL dahil) ise
+            %30&apos;u, 200.000 TL üzerindeyse %40&apos;ıdır.
           </p>
         </div>
       )}

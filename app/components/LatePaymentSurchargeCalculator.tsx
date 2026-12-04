@@ -3,7 +3,10 @@
 import { useMemo, useState } from "react";
 import { calculateDateDiff } from "@/lib/dateDiff";
 import { calculateLatePaymentSurcharge } from "@/lib/latePaymentSurcharge";
-import { formatTL, parseAmount } from "@/lib/format";
+import { LATE_PAYMENT_SURCHARGE_MONTHLY_RATE } from "@/lib/constants";
+import { formatRate, formatTL, parseAmount } from "@/lib/format";
+
+const RATE_TEXT = formatRate(LATE_PAYMENT_SURCHARGE_MONTHLY_RATE * 100);
 
 type Mode = "tarih" | "ay-gun";
 
@@ -163,7 +166,7 @@ export default function LatePaymentSurchargeCalculator() {
               label="Gecikme Süresi"
               value={`${result.aySayisi} ay ${result.gunSayisi} gün`}
             />
-            <Row label="Aylık Oran" value="%3,7" />
+            <Row label="Aylık Oran" value={`%${RATE_TEXT}`} />
             <Row
               label="Gecikme Zammı"
               value={formatTL(result.gecikmeZammi)}
@@ -176,11 +179,18 @@ export default function LatePaymentSurchargeCalculator() {
 
           <p className="text-xs leading-relaxed text-black/50 dark:text-white/50">
             Hesaplama, 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında
-            Kanun uyarınca tam aylar için %3,7 aylık gecikme zammı oranı, ay
+            Kanun uyarınca tam aylar için %{RATE_TEXT} aylık gecikme zammı oranı, ay
             kesirleri/artık günler için bu oranın 30&apos;a bölünmesiyle
             bulunan günlük oran üzerinden yapılmıştır. Bu oran Cumhurbaşkanı
             kararıyla değiştirilebilir; güncel oranı kontrol etmeniz
             önerilir.
+          </p>
+
+          <p className="text-xs leading-relaxed text-amber-700 dark:text-amber-400">
+            Gecikme zammı oranı 27 Kasım 2026&apos;da %3,7&apos;den
+            %3,2&apos;ye düşürülmüştür. Bu hesaplayıcı güncel oranı kullanır;
+            27 Kasım 2026 öncesi dönemleri kapsayan gecikmelerde sonuç
+            farklılık gösterebilir.
           </p>
         </div>
       )}

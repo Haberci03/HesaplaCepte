@@ -12,7 +12,7 @@ Kredi kartı ekstrenizde "asgari ödeme tutarı" seçeneğini görmek rahatlatı
 
 ## Asgari Ödeme Aslında Ne Anlama Gelir?
 
-Kredi kartı limitinize göre (1 Ekim 2026 tarihli BDDK kararına göre limiti 100.000 TL ve altı olan kartlarda %20, 100.000 TL üzerindeki kartlarda %40 oranı uygulanır), dönem borcunuzun sadece bir kısmını (%20 veya %40) ödemeniz istenir. Geri kalan bakiye, bir sonraki döneme **kredi kartı faiziyle birlikte** devreder.
+Kredi kartınızın toplam limitine göre (BDDK'nın 19 Kasım 2026 tarihli ve 11605 sayılı kararına göre limiti 100.000 TL ve altı olan kartlarda %20, 100.000 TL üzerinde ve 200.000 TL'ye kadar olan kartlarda %30, 200.000 TL üzerindeki kartlarda %40 oranı uygulanır), dönem borcunuzun sadece bir kısmını (%20, %30 veya %40) ödemeniz istenir. Geri kalan bakiye, bir sonraki döneme **kredi kartı faiziyle birlikte** devreder.
 
 ## Borç Sarmalı Nasıl Oluşur?
 
@@ -60,7 +60,7 @@ Asgari ödeme, dönem borcunuzun kart limitinize göre belirlenen ve son ödeme 
 
 Asgari tutar hiç ödenmezse neler olacağını merak ediyorsanız [Kredi Kartı Asgari Ödeme Ödenmezse Ne Olur?](/blog/kredi-karti-asgari-odeme-odenmezse-ne-olur) yazımızı okuyabilirsiniz.
 
-Asgari ödeme oranını belirleyen kart limiti eşiğinin nasıl değiştiğini [Kredi Kartı Asgari Ödeme Eşiği 100 Bin TL Oldu: Ne Değişti?](/blog/kredi-karti-asgari-odeme-esigi-100-bin-tl) yazımızda anlattık.
+Asgari ödeme oranını belirleyen kart limiti eşiklerinin nasıl değiştiğini [Kredi Kartı Asgari Ödeme Eşiği 100 Bin TL Oldu: Ne Değişti?](/blog/kredi-karti-asgari-odeme-esigi-100-bin-tl) yazımızda anlattık.
 
 ## Kendi Durumunuzu Hesaplayın
 
