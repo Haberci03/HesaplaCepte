@@ -3,7 +3,11 @@
 import { useMemo, useState } from "react";
 import { calculateTitleDeedFee } from "@/lib/titleDeedFee";
 import { formatTL, parseAmount } from "@/lib/format";
-import { TITLE_DEED_REVOLVING_FUND_BASE_FEE } from "@/lib/constants";
+import {
+  TITLE_DEED_LOCAL_COEFFICIENT_MAX,
+  TITLE_DEED_LOCAL_COEFFICIENT_MIN,
+  TITLE_DEED_REVOLVING_FUND_BASE_FEE,
+} from "@/lib/constants";
 
 export default function TitleDeedFeeCalculator() {
   const [amount, setAmount] = useState("2.000.000");
@@ -55,7 +59,7 @@ export default function TitleDeedFeeCalculator() {
             />
             <Row label="Toplam Harç (%4)" value={formatTL(result.toplamHarc)} />
             <Row
-              label="Döner Sermaye (tahmini)"
+              label="Döner Sermaye (müdürlüğe göre)"
               value={`${formatTL(result.donerSermayeMin)} - ${formatTL(
                 result.donerSermayeMax
               )}`}
@@ -63,14 +67,14 @@ export default function TitleDeedFeeCalculator() {
           </dl>
 
           <p className="text-xs leading-relaxed text-black/50 dark:text-white/50">
-            Döner sermaye bedeli, TKGM&apos;nin 2026 gösterge tutarı olan{" "}
-            {formatTL(TITLE_DEED_REVOLVING_FUND_BASE_FEE)} ile işlemin
-            yapıldığı tapu müdürlüğünün yöresel katsayısı çarpılarak bulunur. Bu nedenle müdürlüğe göre yaklaşık{" "}
-            {formatTL(result.donerSermayeMin)} ile{" "}
-            {formatTL(result.donerSermayeMax)} arasında değişir; büyük
-            şehirlerde üst uca yakındır. Döner sermaye toplam harca dahil
-            edilmemiştir. Kesin tutar için işlemi yapacağınız tapu
-            müdürlüğüne danışmanız önerilir.
+            Döner sermaye bedeli (tek taşınmaz satışında):{" "}
+            {formatTL(TITLE_DEED_REVOLVING_FUND_BASE_FEE)} × tapu müdürlüğünün
+            yöresel katsayısı ({TITLE_DEED_LOCAL_COEFFICIENT_MIN} ile{" "}
+            {TITLE_DEED_LOCAL_COEFFICIENT_MAX} arası; İstanbul&apos;da{" "}
+            {TITLE_DEED_LOCAL_COEFFICIENT_MAX}, yani{" "}
+            {formatTL(result.donerSermayeMax)}). Tutar KDV dahildir. Döner
+            sermaye toplam harca dahil edilmemiştir. Kesin tutar için işlemi
+            yapacağınız tapu müdürlüğüne danışmanız önerilir.
           </p>
 
           <div className="rounded-xl bg-amber-500/10 p-4 text-xs leading-relaxed text-amber-700 dark:text-amber-400 sm:text-sm">

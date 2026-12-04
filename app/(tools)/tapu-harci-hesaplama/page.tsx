@@ -9,6 +9,14 @@ import RelatedContent from "@/app/components/RelatedContent";
 import { buildCalculatorPageSchemas } from "@/lib/jsonLd";
 import { getRelatedCalculatorItems } from "@/lib/relatedContent";
 import { TITLE_DEED_FEE_FAQ_ITEMS } from "@/app/data/faq";
+import {
+  TITLE_DEED_LOCAL_COEFFICIENT_MAX,
+  TITLE_DEED_LOCAL_COEFFICIENT_MIN,
+  TITLE_DEED_REVOLVING_FUND_BASE_FEE,
+  TITLE_DEED_REVOLVING_FUND_FEE_MAX,
+  TITLE_DEED_REVOLVING_FUND_FEE_MIN,
+} from "@/lib/constants";
+import { formatRate } from "@/lib/format";
 
 export const metadata: Metadata = {
   title: "Tapu Harcı Hesaplama - Alıcı ve Satıcı Harcı Hesaplayıcı",
@@ -33,19 +41,23 @@ export default function TapuHarciHesaplamaPage() {
         sources={["492 sayılı Harçlar Kanunu"]}
       >
         Bir gayrimenkul alım satımında tapu devri sırasında, 492 sayılı
-        Harçlar Kanunu&apos;na bağlı 4 sayılı tarife uyarınca hem
-        alıcıdan hem satıcıdan tapu harcı tahsil edilir. Bu hesaplayıcı,
-        satış bedelini girerek alıcı payına düşen %2&apos;lik harç,
-        satıcı payına düşen %2&apos;lik harç ve bu ikisinin toplamı olan
-        %4&apos;lük toplam tapu harcı tutarını hesaplar; uygulamada
-        taraflar aksini kararlaştırmadıkça bu oran genellikle eşit
-        paylaşılır. Ayrıca tapu işlemleri sırasında ödenmesi gereken döner
-        sermaye bedelinin tahmini aralığını da gösterir: bu bedel,
-        TKGM&apos;nin 2026 gösterge tutarı olan 2.227 TL&apos;nin işlemin
-        yapıldığı tapu müdürlüğünün yöresel katsayısıyla çarpılmasıyla
-        bulunur ve yaklaşık 2.200 TL ile 6.700 TL arasında değişir; büyük
-        şehirlerde üst uca yakındır. Böylece toplam işlem maliyetine dair
-        daha gerçekçi bir fikir edinebilirsiniz. Ev almayı veya satmayı
+        Harçlar Kanunu&apos;na bağlı 4 sayılı tarife uyarınca tapu harcı
+        ödenir. Harç, alıcı için %2 ve satıcı için %2 olarak ayrı ayrı
+        hesaplanır. Ödemeyi kimin yapacağı konusunda taraflar aralarında
+        anlaşabilir; tutarın tamamını tek bir tarafa yüklemek de mümkündür.
+        Bu hesaplayıcı, satış bedelini girerek alıcı harcını, satıcı harcını
+        ve bu ikisinin toplamı olan %4&apos;lük toplam tapu harcı tutarını
+        hesaplar. Ayrıca tapu işlemleri sırasında ödenmesi gereken döner
+        sermaye bedelinin aralığını da gösterir: tek taşınmaz satışında bu
+        bedel {formatRate(TITLE_DEED_REVOLVING_FUND_BASE_FEE)} TL × tapu
+        müdürlüğünün yöresel katsayısıdır ({TITLE_DEED_LOCAL_COEFFICIENT_MIN}{" "}
+        ile {TITLE_DEED_LOCAL_COEFFICIENT_MAX} arası; İstanbul&apos;da{" "}
+        {TITLE_DEED_LOCAL_COEFFICIENT_MAX}, yani{" "}
+        {formatRate(TITLE_DEED_REVOLVING_FUND_FEE_MAX)} TL). Aralık{" "}
+        {formatRate(TITLE_DEED_REVOLVING_FUND_FEE_MIN)} TL –{" "}
+        {formatRate(TITLE_DEED_REVOLVING_FUND_FEE_MAX)} TL&apos;dir ve tutar
+        KDV dahildir. Böylece toplam işlem maliyetine dair daha gerçekçi bir
+        fikir edinebilirsiniz. Ev almayı veya satmayı
         planlayan, işlem öncesi bütçesini netleştirmek isteyen alıcı ve
         satıcılar, ya da bir emlak danışmanı adına hızlı bir ön hesap
         yapmak isteyenler bu aracı kullanabilir. Önemli bir nokta: tapu

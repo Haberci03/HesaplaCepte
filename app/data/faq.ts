@@ -1,11 +1,19 @@
 import {
   LATE_PAYMENT_SURCHARGE_MONTHLY_RATE,
+  TITLE_DEED_LOCAL_COEFFICIENT_MAX,
+  TITLE_DEED_LOCAL_COEFFICIENT_MIN,
+  TITLE_DEED_REVOLVING_FUND_BASE_FEE,
+  TITLE_DEED_REVOLVING_FUND_FEE_MAX,
+  TITLE_DEED_REVOLVING_FUND_FEE_MIN,
   RENT_INCREASE_TUFE_RATE_DEFAULT,
 } from "@/lib/constants";
 import { formatRate } from "@/lib/format";
 
 const RENT_RATE_TEXT = RENT_INCREASE_TUFE_RATE_DEFAULT.toString().replace(".", ",");
 const LATE_RATE_TEXT = formatRate(LATE_PAYMENT_SURCHARGE_MONTHLY_RATE * 100);
+const DEED_BASE_TEXT = formatRate(TITLE_DEED_REVOLVING_FUND_BASE_FEE);
+const DEED_MIN_TEXT = formatRate(TITLE_DEED_REVOLVING_FUND_FEE_MIN);
+const DEED_MAX_TEXT = formatRate(TITLE_DEED_REVOLVING_FUND_FEE_MAX);
 
 export interface FaqItem {
   question: string;
@@ -343,7 +351,7 @@ export const TITLE_DEED_FEE_FAQ_ITEMS: FaqItem[] = [
   {
     question: "Tapu harcı nasıl hesaplanır?",
     answer:
-      "Tapu harcı, satış bedelinin %4'ü olarak hesaplanır. Bu oranın yarısı (%2) alıcıdan, diğer yarısı (%2) satıcıdan tahsil edilir. Uygulamada taraflar aksini kararlaştırmadıkça harcın tamamının alıcı tarafından ödenmesi de yaygındır.",
+      "Toplam tapu harcı satış bedelinin %4'üdür. Harç, alıcı için %2 ve satıcı için %2 olarak ayrı ayrı hesaplanır. Ödemeyi kimin yapacağı konusunda taraflar aralarında anlaşabilir; tutarın tamamını tek bir tarafa yüklemek de mümkündür.",
   },
   {
     question: "Tapu harcı matrahı satış bedeli ile aynı mıdır?",
@@ -353,7 +361,7 @@ export const TITLE_DEED_FEE_FAQ_ITEMS: FaqItem[] = [
   {
     question: "Döner sermaye bedeli nedir?",
     answer:
-      "Döner sermaye bedeli, tapu işlemleri sırasında harç dışında ayrıca alınan bir hizmet bedelidir. TKGM'nin 2026 gösterge tutarı olan 2.227 TL'nin, işlemin yapıldığı tapu müdürlüğünün yöresel katsayısıyla çarpılmasıyla bulunur. Bu nedenle müdürlüğe göre yaklaşık 2.200 TL ile 6.700 TL arasında değişir; büyük şehirlerde üst uca yakındır. Kesin tutarı işlemi yapacağınız tapu müdürlüğünden öğrenebilirsiniz.",
+      `Döner sermaye bedeli, tapu işlemleri sırasında harç dışında ayrıca alınan bir hizmet bedelidir. Tek taşınmaz satışında ${DEED_BASE_TEXT} TL × tapu müdürlüğünün yöresel katsayısı olarak hesaplanır (${TITLE_DEED_LOCAL_COEFFICIENT_MIN} ile ${TITLE_DEED_LOCAL_COEFFICIENT_MAX} arası; İstanbul'da ${TITLE_DEED_LOCAL_COEFFICIENT_MAX}, yani ${DEED_MAX_TEXT} TL). Aralık ${DEED_MIN_TEXT} TL – ${DEED_MAX_TEXT} TL'dir ve tutar KDV dahildir. Kesin tutarı işlemi yapacağınız tapu müdürlüğünden öğrenebilirsiniz.`,
   },
   {
     question: "Bu hesaplayıcı kesin ve resmi bir tutar verir mi?",

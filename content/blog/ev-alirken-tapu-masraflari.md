@@ -1,6 +1,6 @@
 ---
 title: "Ev Alırken Tapu Masrafları Ne Kadar Tutar?"
-description: "Konut alım satımında ödenecek tapu harcı, döner sermaye bedeli ve diğer masraflar hakkında güncel rehber."
+description: "Konut alım satımında tapu harcı ve döner sermaye bedeli nasıl hesaplanır? Örnek senaryo, tablolar ve sık sorulan sorular."
 date: "2026-09-08"
 updated: "2026-12-04"
 slug: "ev-alirken-tapu-masraflari"
@@ -15,23 +15,21 @@ Bu yazı yalnızca tapu harcı ve döner sermaye bedelini kapsar; başka giderle
 
 ## Alıcı ve Satıcı Tarafında Neler Ödenir?
 
-- **Alıcı tarafında:** satış bedelinin %2'si oranında tapu harcı
-- **Satıcı tarafında:** satış bedelinin %2'si oranında tapu harcı
+- **Alıcı için hesaplanan:** satış bedelinin %2'si oranında tapu harcı
+- **Satıcı için hesaplanan:** satış bedelinin %2'si oranında tapu harcı
 - **Harçtan ayrı olarak:** tutarı tapu müdürlüğüne göre değişen döner sermaye bedeli
 
-**Tapu harcı**, gayrimenkulün devri sırasında satış bedeli üzerinden oranla hesaplanan harçtır. Dayanağı 492 sayılı Harçlar Kanunu'na bağlı 4 sayılı tarifedir. **Döner sermaye bedeli** ise tapu işlemleri sırasında harç dışında ayrıca alınan hizmet bedelidir; satış bedeline oranlanarak bulunmaz. Hesaplayıcımız döner sermaye bedelini taraflar arasında paylaştırmaz, yalnızca tahmini aralığını gösterir.
+**Tapu harcı**, gayrimenkulün devri sırasında satış bedeli üzerinden oranla hesaplanan harçtır. Dayanağı 492 sayılı Harçlar Kanunu'na bağlı 4 sayılı tarifedir. **Döner sermaye bedeli** ise tapu işlemleri sırasında harç dışında ayrıca alınan hizmet bedelidir; satış bedeline oranlanarak bulunmaz. Hesaplayıcımız döner sermaye bedelini taraflar arasında paylaştırmaz, yalnızca aralığını gösterir.
 
 ## Tapu Harcı Oranı
 
-Tapu harcı, satış bedelinin **%4**'ü olarak hesaplanır. Bu oran alıcı ve satıcı arasında eşit paylaştırılır: alıcı %2, satıcı %2 öder. Uygulamada bu harcı genellikle alıcı üstlenir, ancak yasal olarak her iki taraf da sorumludur.
+Toplam tapu harcı, satış bedelinin **%4**'üdür. Harç, alıcı için %2 ve satıcı için %2 olarak ayrı ayrı hesaplanır. Ödemeyi kimin yapacağı konusunda taraflar aralarında anlaşabilir; tutarın tamamını tek bir tarafa yüklemek de mümkündür.
 
 Hesap üç adımdan oluşur:
 
 - **Alıcı harcı** = Satış bedeli × %2
 - **Satıcı harcı** = Satış bedeli × %2
 - **Toplam tapu harcı** = Alıcı harcı + Satıcı harcı
-
-Harcın tamamını tek tarafın üstlenmesi konusunda anlaşacaksanız, bunu işlemden önce netleştirmeniz bütçe planınız açısından önemlidir. Çünkü toplam harç, tek tarafın eşit paylaşımda ödeyeceği tutarın iki katıdır.
 
 ## Matrah Nasıl Belirlenir?
 
@@ -41,9 +39,25 @@ Bu nedenle işleme başlamadan önce iki rakamı yan yana koymak gerekir: anlaş
 
 ## Döner Sermaye Bedeli
 
-Tapu harcına ek olarak, işlem sırasında bir de döner sermaye hizmet bedeli ödenir. Bu bedel, Tapu ve Kadastro Genel Müdürlüğü'nün (TKGM) 2026 için belirlediği 2.227 TL'lik gösterge tutarın, işlemin yapıldığı tapu müdürlüğünün yöresel katsayısıyla çarpılmasıyla bulunur. Bu yüzden müdürlüğe göre yaklaşık 2.200 TL ile 6.700 TL arasında değişir; büyük şehirlerde üst uca yakındır. Kesin tutarı işlemi yapacağınız tapu müdürlüğünden öğrenebilirsiniz.
+Tapu harcına ek olarak, işlem sırasında bir de döner sermaye hizmet bedeli ödenir. Tek taşınmazın satışında bu bedel 2.227 TL × tapu müdürlüğünün yöresel katsayısı (1 ile 3 arası; İstanbul'da 3, yani 6.681 TL). Tutar KDV dahildir. Aralık 2.227 TL – 6.681 TL'dir. Kesin tutarı işlemi yapacağınız tapu müdürlüğünden öğrenebilirsiniz.
 
-Gösterge tutarını doğrudan ödeyeceğiniz rakam gibi düşünmeyin: yöresel katsayı uygulanmadan önceki değerdir. Satış bedeli yükseldiğinde tapu harcı artar; döner sermaye bedelindeki farkı ise bu hesapta müdürlüğün katsayısı belirler.
+Tapu ve Kadastro Genel Müdürlüğü'nün (TKGM) 2026 tarife cetvelindeki gösterge tutarı 2.227 TL'dir. Satış bedeli yükseldiğinde tapu harcı artar; döner sermaye bedelini ise satış bedeli değil, müdürlüğün yöresel katsayısı değiştirir.
+
+| Yöresel katsayı | Döner sermaye bedeli (KDV dahil) |
+| --- | --- |
+| 1 | 2.227 TL |
+| 2 | 4.454 TL |
+| 3 | 6.681 TL |
+
+İstanbul'un tüm ilçelerinde yöresel katsayı 3'tür.
+
+## Tarife Cetvelinde Özel Durumlar
+
+TKGM 2026 döner sermaye tarife cetveline göre:
+
+- Satış ile ipotek tek talepte yapıldığında 2 işlem ücreti alınır.
+- Tarafların farklı tapu müdürlüklerinde imza atması halinde işlem ücretinin 4 katı alınır.
+- Yabancının taraf olduğu devirde işlem ücretine ek olarak taşınmaz başına maktuen 20.868 TL alınır.
 
 ## Örnek Senaryo
 
@@ -55,10 +69,10 @@ Aşağıdaki senaryo varsayımsaldır: emlak vergisi değeri bu tutarın altınd
 | Alıcı harcı (%2) | 55.000 TL |
 | Satıcı harcı (%2) | 55.000 TL |
 | **Toplam tapu harcı (%4)** | **110.000 TL** |
-| Döner sermaye bedeli (tahmini, ayrıca) | 2.200 TL - 6.700 TL |
-| Toplam harç ve döner sermaye (tahmini) | 112.200 TL - 116.700 TL |
+| Döner sermaye bedeli (ayrıca) | 2.227 TL - 6.681 TL |
+| Toplam harç ve döner sermaye | 112.227 TL - 116.681 TL |
 
-Taraflar harcı eşit paylaşırsa alıcı 55.000 TL, satıcı 55.000 TL harç öder. Alıcının harcın tamamını üstlenmesi kararlaştırılırsa alıcının ödeyeceği harç 110.000 TL olur. Döner sermaye bedeli iki durumda da harca dahil değildir.
+Her taraf kendi için hesaplanan tutarı öderse alıcı 55.000 TL, satıcı 55.000 TL harç öder. Taraflar tamamını tek bir tarafa yüklemek konusunda anlaşırsa o taraf 110.000 TL harç öder. Döner sermaye bedeli iki durumda da harca dahil değildir.
 
 **Beyan edilen bedel emlak vergisi değerinin altında kalırsa:** Aynı evin emlak vergisi değeri 2.750.000 TL iken satış bedeli 2.000.000 TL olarak beyan edilirse, harç 2.000.000 TL üzerinden değil 2.750.000 TL üzerinden hesaplanır. Yani toplam harç 80.000 TL değil, 110.000 TL olur; ayrıca düşük beyan cezai işleme yol açabilir.
 
@@ -82,14 +96,14 @@ Kendi işleminiz için tam hesaplamayı görmek üzere [tapu harcı hesaplayıc�
 | 4.000.000 TL | 160.000 TL | 80.000 TL | 80.000 TL |
 | 5.000.000 TL | 200.000 TL | 100.000 TL | 100.000 TL |
 
-Döner sermaye bedeli bu tutarlara dahil değildir; işlemi yapan tapu müdürlüğünün yöresel katsayısına göre yaklaşık 2.200 TL ile 6.700 TL arasında değişir ve ayrıca ödenir. Ayrıca tapuda beyan edilen satış bedeli, gayrimenkulün emlak vergisi değerinden düşük olamaz.
+Döner sermaye bedeli bu tutarlara dahil değildir; yöresel katsayıya göre 2.227 TL – 6.681 TL arasındadır ve ayrıca ödenir. Ayrıca tapuda beyan edilen satış bedeli, gayrimenkulün emlak vergisi değerinden düşük olamaz.
 
 ## Sık Yapılan Hatalar
 
 - **Toplam harcı yalnızca %2 sanmak.** %2 alıcı payıdır; toplam harç %4'tür.
-- **Harcın kimin tarafından ödeneceğini konuşmamak.** Uygulamada tamamını alıcının üstlenmesi yaygındır; anlaşmayı baştan netleştirin.
+- **Harcın kimin tarafından ödeneceğini konuşmamak.** Taraflar aralarında anlaşabilir; bunu işlemden önce netleştirin.
 - **Döner sermaye bedelini unutmak.** Harcın içinde değildir, ayrıca ödenir.
-- **Gösterge tutarını kesin bedel sanmak.** 2.227 TL yöresel katsayı uygulanmadan önceki tutardır.
+- **Gösterge tutarını her yerde geçerli bedel sanmak.** 2.227 TL, müdürlüğün yöresel katsayısıyla çarpılır.
 - **Emlak vergisi değerinin altında beyanda bulunmak.** Harç en az emlak vergisi değeri üzerinden hesaplanır ve cezai işlem uygulanabilir.
 - **Hesaplayıcı sonucunu resmi tutar saymak.** Sonuç ön bilgi içindir; kesin tutar tapu müdürlüğünde belli olur.
 
@@ -101,18 +115,18 @@ Ev alırken harç ve döner sermaye için ayıracağınız parayı satış bedel
 
 ### 3 milyon TL'lik evin tapu masrafı ne kadar?
 
-3.000.000 TL'lik bir evde toplam tapu harcı %4 oranıyla 120.000 TL'dir. Bu tutarın 60.000 TL'si alıcı, 60.000 TL'si satıcı payıdır. Bunlara ek olarak, müdürlüğe göre yaklaşık 2.200 TL ile 6.700 TL arasında değişen döner sermaye bedeli ödenir.
+3.000.000 TL'lik bir evde toplam tapu harcı %4 oranıyla 120.000 TL'dir. Bu tutarın 60.000 TL'si alıcı, 60.000 TL'si satıcı için hesaplanır. Buna ek olarak, yöresel katsayıya göre 2.227 TL – 6.681 TL arasında döner sermaye bedeli ödenir.
 
 ### Tapu harcını alıcı mı satıcı mı öder?
 
-Yasal olarak tapu harcı alıcı ve satıcı arasında eşit paylaştırılır: alıcı satış bedelinin %2'sini, satıcı da %2'sini öder. Uygulamada tarafların anlaşmasıyla harcın tamamını genellikle alıcı üstlenir, ancak yasal sorumluluk her iki taraftadır.
+Harç, alıcı için %2 ve satıcı için %2 olarak ayrı ayrı hesaplanır. Ödemeyi kimin yapacağı konusunda taraflar aralarında anlaşabilir; tutarın tamamını tek bir tarafa yüklemek de mümkündür.
 
 ### Tapu masrafına döner sermaye dahil mi?
 
-Hayır, %4'lük tapu harcı döner sermaye bedelini içermez. Döner sermaye bedeli ayrıca ödenir ve işlemi yapan tapu müdürlüğünün yöresel katsayısına göre yaklaşık 2.200 TL ile 6.700 TL arasında değişir. Toplam tapu masrafınızı hesaplarken bu tutarı da eklemelisiniz.
+Hayır, %4'lük tapu harcı döner sermaye bedelini içermez. Döner sermaye bedeli ayrıca ödenir: 2.227 TL × tapu müdürlüğünün yöresel katsayısı (1 ile 3 arası; İstanbul'da 3, yani 6.681 TL). Tutar KDV dahildir. Toplam tapu masrafınızı hesaplarken bu tutarı da eklemelisiniz.
 
 ## Kendi Durumunuzu Hesaplayın
 
-Satış bedelini girerek alıcı harcını, satıcı harcını, toplam tapu harcını ve döner sermaye bedelinin tahmini aralığını [tapu harcı hesaplayıcımızda](/tapu-harci-hesaplama) görebilirsiniz.
+Satış bedelini girerek alıcı harcını, satıcı harcını, toplam tapu harcını ve döner sermaye bedelinin aralığını [tapu harcı hesaplayıcımızda](/tapu-harci-hesaplama) görebilirsiniz.
 
 Bu yazı genel bilgilendirme amaçlıdır; kendi işleminiz için tapu müdürlüğüne veya bir uzmana danışın.

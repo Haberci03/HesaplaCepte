@@ -116,13 +116,19 @@ export const MINIMUM_PAYMENT_RATE_HIGH = 0.4; // Limit 200.000 TL üzeri
 export const TITLE_DEED_FEE_RATE_BUYER = 0.02; // Alıcı payı
 export const TITLE_DEED_FEE_RATE_SELLER = 0.02; // Satıcı payı
 
-// Tapu döner sermaye bedeli
-// Kaynak: TKGM 2026 gösterge tutarı; işlem yapılan tapu müdürlüğünün yöresel katsayısıyla çarpılır
-// Dönem: 2026 yılı - müdürlüğe göre yaklaşık 2.200 - 6.700 TL arasında değişir, büyük şehirlerde üst uca yakındır.
-// Kesin tutar için işlemin yapılacağı tapu müdürlüğüne bakılmalı.
-export const TITLE_DEED_REVOLVING_FUND_BASE_FEE = 2_227; // TL, yöresel katsayı uygulanmadan önce
-export const TITLE_DEED_REVOLVING_FUND_FEE_MIN = 2_200; // TL, tahmini alt uç
-export const TITLE_DEED_REVOLVING_FUND_FEE_MAX = 6_700; // TL, tahmini üst uç
+// Tapu döner sermaye bedeli (tek taşınmaz satışında 1 işlem ücreti = gösterge tutarı × yöresel katsayı, KDV dahil)
+// Kaynak: TKGM 2026 döner sermaye tarife cetveli
+// Dönem: 2026 yılı
+export const TITLE_DEED_REVOLVING_FUND_BASE_FEE = 2_227; // TL, gösterge tutarı
+// Kaynak: TKGM 2026 yöresel katsayılar listesi, yurt içi tapu işlemleri
+export const TITLE_DEED_LOCAL_COEFFICIENT_MIN = 1;
+export const TITLE_DEED_LOCAL_COEFFICIENT_MAX = 3; // İstanbul'un tüm ilçelerinde 3
+export const TITLE_DEED_REVOLVING_FUND_FEE_MIN = Math.round(
+  TITLE_DEED_REVOLVING_FUND_BASE_FEE * TITLE_DEED_LOCAL_COEFFICIENT_MIN
+); // TL
+export const TITLE_DEED_REVOLVING_FUND_FEE_MAX = Math.round(
+  TITLE_DEED_REVOLVING_FUND_BASE_FEE * TITLE_DEED_LOCAL_COEFFICIENT_MAX
+); // TL
 
 // Gecikme zammı aylık oranı (tam aylar için; ay kesirleri/artık günler için günlük oran = aylık oran / 30)
 // Kaynak: 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun, Cumhurbaşkanı kararı

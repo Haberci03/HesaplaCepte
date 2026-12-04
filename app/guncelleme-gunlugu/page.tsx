@@ -14,6 +14,7 @@ const CHANGELOG: { date: string; items: string[] }[] = [
   {
     date: "4 Aralık 2026",
     items: [
+      "Tapu döner sermaye bedeli aralığı TKGM 2026 tarife cetveline göre düzeltildi (2.227 - 6.681 TL); harç ödeme ifadesi tek tipe indirildi.",
       "Blog yazıları güncellendi: Ev alırken tapu masrafları, 2027 asgari ücret ne zaman açıklanır",
       "Blog yazısı genişletildi: Kıdem tazminatı ve yıllık izin ücreti birlikte hesaplama",
       "Gecikme zammı oranı aylık %3,2'ye güncellendi (12028 sayılı CK); kredi kartı asgari ödeme oranları BDDK'nın 11605 sayılı kararına göre 3 kademeli yapıya güncellendi.",

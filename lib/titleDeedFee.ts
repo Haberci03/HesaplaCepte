@@ -1,4 +1,5 @@
 import {
+  TITLE_DEED_REVOLVING_FUND_BASE_FEE,
   TITLE_DEED_FEE_RATE_BUYER,
   TITLE_DEED_FEE_RATE_SELLER,
   TITLE_DEED_REVOLVING_FUND_FEE_MIN,
@@ -12,6 +13,11 @@ export interface TitleDeedFeeResult {
   toplamHarc: number;
   donerSermayeMin: number;
   donerSermayeMax: number;
+}
+
+// Tek taşınmaz satışındaki döner sermaye bedeli: gösterge tutarı × yöresel katsayı.
+export function calculateRevolvingFundFee(yoreselKatsayi: number): number {
+  return Math.round(TITLE_DEED_REVOLVING_FUND_BASE_FEE * yoreselKatsayi);
 }
 
 export function calculateTitleDeedFee(satisBedeli: number): TitleDeedFeeResult {
