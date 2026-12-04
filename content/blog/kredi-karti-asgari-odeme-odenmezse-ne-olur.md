@@ -5,6 +5,7 @@ date: "2026-10-12"
 updated: "2026-12-04"
 slug: "kredi-karti-asgari-odeme-odenmezse-ne-olur"
 relatedCalculator: "/kredi-karti-asgari-odeme-hesaplama"
+related: ["kredi-karti-asgari-odeme-borc-sarmali", "kredi-karti-asgari-odeme-tutari-nasil-hesaplanir", "bilesik-faiz-nedir-nasil-hesaplanir"]
 ---
 
 Asgari ödeme tutarı, kredi kartı borcunuzda son ödeme tarihine kadar ödemeniz gereken en düşük tutardır. Bu tutarı ödediğinizde borcunuzun tamamı kapanmaz, ancak o dönem için gecikmeye düşmemiş olursunuz. Peki asgari tutar da ödenmezse ne olur?

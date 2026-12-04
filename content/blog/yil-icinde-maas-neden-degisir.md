@@ -4,6 +4,7 @@ description: "Brüt maaşınız sabit kalsa bile net maaşınızın yıl içinde
 date: "2026-09-10"
 slug: "yil-icinde-maas-neden-degisir"
 relatedCalculator: "/maas-hesaplama"
+related: ["2027-gelir-vergisi-dilimleri-tahmini", "2026-asgari-ucret", "kidem-tazminati-ve-yillik-izin-ucreti-hesaplama"]
 ---
 
 # Maaşınız Yıl İçinde Neden Değişir?

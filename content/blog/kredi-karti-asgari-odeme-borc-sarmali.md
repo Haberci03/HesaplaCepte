@@ -5,6 +5,7 @@ date: "2026-09-16"
 updated: "2026-12-04"
 slug: "kredi-karti-asgari-odeme-borc-sarmali"
 relatedCalculator: "/kredi-karti-asgari-odeme-hesaplama"
+related: ["kredi-karti-asgari-odeme-odenmezse-ne-olur", "kredi-karti-asgari-odeme-esigi-100-bin-tl", "bilesik-faiz-nedir-nasil-hesaplanir"]
 ---
 
 # Kredi Kartı Asgari Ödeme Neden Tehlikeli?

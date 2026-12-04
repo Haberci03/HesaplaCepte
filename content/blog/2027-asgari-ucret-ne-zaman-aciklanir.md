@@ -5,6 +5,7 @@ date: "2026-09-10"
 updated: "2026-12-04"
 slug: "2027-asgari-ucret-ne-zaman-aciklanir"
 relatedCalculator: "/maas-hesaplama"
+related: ["2026-asgari-ucret", "2027-gelir-vergisi-dilimleri-tahmini", "kira-artis-orani-ev-sahibi-kiraci"]
 ---
 
 # 2027 Asgari Ücret Ne Zaman Açıklanır?

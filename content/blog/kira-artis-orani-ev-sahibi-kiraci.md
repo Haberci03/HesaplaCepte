@@ -5,6 +5,7 @@ date: "2026-10-02"
 updated: "2026-12-04"
 slug: "kira-artis-orani-ev-sahibi-kiraci"
 relatedCalculator: "/kira-artis-hesaplama"
+related: ["ev-alirken-tapu-masraflari", "bilesik-faiz-nedir-nasil-hesaplanir", "2027-asgari-ucret-ne-zaman-aciklanir"]
 ---
 
 # Kira Artış Oranı Nasıl Hesaplanır?

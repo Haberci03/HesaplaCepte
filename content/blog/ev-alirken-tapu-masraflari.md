@@ -5,6 +5,7 @@ date: "2026-09-08"
 updated: "2026-12-04"
 slug: "ev-alirken-tapu-masraflari"
 relatedCalculator: "/tapu-harci-hesaplama"
+related: ["kira-artis-orani-ev-sahibi-kiraci", "kdv-dahil-fiyattan-kdv-nasil-ayrilir", "2027-gelir-vergisi-dilimleri-tahmini"]
 ---
 
 # Ev Alırken Tapu Masrafları Ne Kadar Tutar?

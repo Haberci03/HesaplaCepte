@@ -5,6 +5,7 @@ date: "2026-10-15"
 updated: "2026-12-04"
 slug: "kidem-tazminati-ve-yillik-izin-ucreti-hesaplama"
 relatedCalculator: "/kidem-tazminati-hesaplama"
+related: ["yillik-izin-kac-gun-nasil-hesaplanir", "kidem-tazminati-sartlari", "yil-icinde-maas-neden-degisir"]
 ---
 
 İşten ayrılan bir çalışan, şartları sağlıyorsa iki ayrı alacak kalemine hak kazanabilir: **kıdem tazminatı** ve **kullanılmamış yıllık izin ücreti**. Bu ikisi birbirinden ayrı haklardır; ayrı hesaplanır ve ayrı kesintilere tabidir. Bildirim süresine uyulmadan yapılan fesihlerde bunlara üçüncü bir kalem, **ihbar tazminatı**, eklenebilir.

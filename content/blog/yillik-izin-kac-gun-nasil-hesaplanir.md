@@ -4,6 +4,7 @@ description: "Yıllık izin hakkı kaç günde başlar, kıdeminize göre kaç g
 date: "2026-10-07"
 slug: "yillik-izin-kac-gun-nasil-hesaplanir"
 relatedCalculator: "/yillik-izin-hesaplama"
+related: ["kidem-tazminati-ve-yillik-izin-ucreti-hesaplama", "isten-ayrilirken-haklariniz", "2026-asgari-ucret"]
 ---
 
 # Yıllık İzin Kaç Gün? Hak Kazanma ve Hesaplama Rehberi

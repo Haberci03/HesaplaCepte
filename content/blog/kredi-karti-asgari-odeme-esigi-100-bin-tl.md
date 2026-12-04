@@ -5,6 +5,7 @@ date: "2026-10-21"
 updated: "2026-12-04"
 slug: "kredi-karti-asgari-odeme-esigi-100-bin-tl"
 relatedCalculator: "/kredi-karti-asgari-odeme-hesaplama"
+related: ["kredi-karti-asgari-odeme-tutari-nasil-hesaplanir", "kredi-karti-asgari-odeme-borc-sarmali", "bilesik-faiz-nedir-nasil-hesaplanir"]
 ---
 
 BDDK, 19 Kasım 2026 tarihli ve 11605 sayılı Kurul kararıyla (duyuru: 20 Kasım 2026) kredi kartı asgari ödeme tutarında **üç kademeli** yapıya geçti. Oran, kartın toplam limitine göre dönem borcunun **%20'si**, **%30'u** veya **%40'ı** olarak belirleniyor. Bundan önce, 1 Ekim 2026 tarihli BDDK kararıyla %20 oranının uygulandığı kart limiti eşiği 50 bin TL'den 100 bin TL'ye çıkarılmıştı.

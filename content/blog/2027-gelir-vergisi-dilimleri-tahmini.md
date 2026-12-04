@@ -5,6 +5,7 @@ date: "2026-11-13"
 updated: "2026-12-04"
 slug: "2027-gelir-vergisi-dilimleri-tahmini"
 relatedCalculator: "/maas-hesaplama"
+related: ["yil-icinde-maas-neden-degisir", "2027-asgari-ucret-ne-zaman-aciklanir", "kdv-dahil-fiyattan-kdv-nasil-ayrilir"]
 ---
 
 # 2027 Gelir Vergisi Dilimleri Ne Kadar Olacak?

@@ -4,6 +4,7 @@ description: "İhbar tazminatı, bildirim sürelerine uyulmadığında ödenir. 
 date: "2026-11-29"
 slug: "ihbar-tazminati-nasil-hesaplanir"
 relatedCalculator: "/ihbar-tazminati-hesaplama"
+related: ["isten-ayrilirken-haklariniz", "kidem-tazminati-sartlari", "yil-icinde-maas-neden-degisir"]
 ---
 
 İş sözleşmesini feshetmek isteyen taraf, karşı tarafa önceden haber vermek zorundadır. Bildirim süresine uyulmazsa ihbar tazminatı doğar.

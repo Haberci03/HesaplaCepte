@@ -4,6 +4,7 @@ description: "KDV dahil bir fiyattan KDV tutarı ve KDV hariç fiyat nasıl hesa
 date: "2026-10-13"
 slug: "kdv-dahil-fiyattan-kdv-nasil-ayrilir"
 relatedCalculator: "/kdv-hesaplama"
+related: ["ev-alirken-tapu-masraflari", "kira-artis-orani-ev-sahibi-kiraci", "2027-gelir-vergisi-dilimleri-tahmini"]
 ---
 
 Faturada ya da etiketteki fiyat çoğu zaman KDV dahil yazılır. Bu fiyatın içindeki KDV'yi ve KDV hariç tutarı bulmak için, fiyatı oranın eklenmiş haline bölmek gerekir. En yaygın hata, KDV dahil tutardan doğrudan %20 çıkarmaktır; bu yöntem yanlış sonuç verir.

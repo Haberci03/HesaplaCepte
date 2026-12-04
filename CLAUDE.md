@@ -22,6 +22,7 @@ Hiçbir güncelleme gerekmiyorsa hatırlatma bölümünü hiç yazma, cevabı do
 - Eski değeri lib/, app/ ve content/ içinde grep ile ara, geçtiği her yeri tutarlı güncelle (hesaplayıcı metni, "Bu Hesaplayıcı Hakkında", SSS, blog).
 - Bir hesaplayıcı sayfasının metni, SSS'si veya hesaplama mantığı (oran değişmese bile) güncellendiğinde lib/constants.ts'teki LAST_UPDATED de güncellenmeli; sitemap lastmod değeri buradan geliyor. Hukuki sayfalar (gizlilik, KVKK, kullanım şartları) değişirse LEGAL_LAST_UPDATED güncellenmeli.
 - Bir blog yazısının içeriği (rakam, mevzuat, metin) güncellendiğinde frontmatter'a updated: YYYY-MM-DD ekle/güncelle. Sadece yazım hatası düzeltmesi için gerekmez.
+- Yeni blog yazısı eklenirken frontmatter'a related alanı (3 slug, en az biri farklı konu grubundan) eklenmeli ve en az 2 mevcut yazının related listesine yeni yazı eklenmeli.
 - Blog yazılarındaki sayısal örnekleri sitenin kendi hesaplama fonksiyonundan hesapla, elle yazma.
 - Kaynak göstermediğin yasal veya finansal iddia yazma; "bilgilendirme amaçlıdır" notunu koru.
 - Oran güncellemesinden önce `node scripts/regression-snapshot.mjs before`, sonra `after` ve `diff` çalıştır; yalnızca beklenen değerlerin değiştiğini doğrula.
@@ -31,4 +32,4 @@ Hiçbir güncelleme gerekmiyorsa hatırlatma bölümünü hiç yazma, cevabı do
 Kullanıcı açıkça istemedikçe sayfa URL'lerini, menüyü (CalculatorNav) ve sayfa yapısını değiştirme. Google'ın değerlendirmesi için yapı sabit kalmalı.
 
 ## 4. Siteyi tanıyan bilgiler
-Hesaplayıcılar, blog (content/blog/*.md, frontmatter: title, description, date, slug, relatedCalculator; isteğe bağlı updated: YYYY-MM-DD) ve oran sabitleri bu yapıdadır. Yeni yazıda relatedCalculator değerinin lib/calculators.ts'deki gerçek href ile eşleştiğini kontrol et.
+Hesaplayıcılar, blog (content/blog/*.md, frontmatter: title, description, date, slug, relatedCalculator; isteğe bağlı updated: YYYY-MM-DD ve related: [slug, slug, slug]) ve oran sabitleri bu yapıdadır. Yeni yazıda relatedCalculator değerinin lib/calculators.ts'deki gerçek href ile eşleştiğini kontrol et.

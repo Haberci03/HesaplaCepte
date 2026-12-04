@@ -5,6 +5,7 @@ date: "2026-09-08"
 updated: "2026-12-04"
 slug: "kidem-tazminati-sartlari"
 relatedCalculator: "/kidem-tazminati-hesaplama"
+related: ["kidem-tazminati-ve-yillik-izin-ucreti-hesaplama", "ihbar-tazminati-nasil-hesaplanir", "2026-asgari-ucret"]
 ---
 
 # Kıdem Tazminatı Almak İçin Hangi Şartlar Gerekir?

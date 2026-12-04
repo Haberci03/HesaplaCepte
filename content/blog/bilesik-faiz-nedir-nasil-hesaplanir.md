@@ -5,6 +5,7 @@ date: "2026-11-13"
 updated: "2026-12-04"
 slug: "bilesik-faiz-nedir-nasil-hesaplanir"
 relatedCalculator: "/bilesik-faiz-hesaplama"
+related: ["kredi-karti-asgari-odeme-borc-sarmali", "kredi-karti-asgari-odeme-tutari-nasil-hesaplanir", "kira-artis-orani-ev-sahibi-kiraci"]
 ---
 
 Bileşik faiz, kazanılan faizin de ana paraya eklenip bir sonraki dönemde faiz getirmesidir. Basit faizde ise faiz yalnızca ilk anaparaya işler; kazanılan faiz yeniden faiz getirmez.

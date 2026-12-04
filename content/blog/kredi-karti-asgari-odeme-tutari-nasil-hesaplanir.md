@@ -5,6 +5,7 @@ date: "2026-11-19"
 updated: "2026-12-04"
 slug: "kredi-karti-asgari-odeme-tutari-nasil-hesaplanir"
 relatedCalculator: "/kredi-karti-asgari-odeme-hesaplama"
+related: ["kredi-karti-asgari-odeme-esigi-100-bin-tl", "kredi-karti-asgari-odeme-odenmezse-ne-olur", "bilesik-faiz-nedir-nasil-hesaplanir"]
 ---
 
 Asgari ödeme, kredi kartı dönem borcunun ekstrede belirtilen son ödeme tarihine kadar ödenmesi gereken en düşük kısmıdır. Bu tutar, kartınızın limitine göre belirlenen bir oranla hesaplanır.

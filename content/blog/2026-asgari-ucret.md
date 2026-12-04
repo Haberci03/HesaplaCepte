@@ -4,6 +4,7 @@ description: "2026 yılı asgari ücret brüt ve net tutarları, vergi istisnas�
 date: "2026-09-08"
 slug: "2026-asgari-ucret"
 relatedCalculator: "/maas-hesaplama"
+related: ["2027-asgari-ucret-ne-zaman-aciklanir", "yil-icinde-maas-neden-degisir", "kidem-tazminati-sartlari"]
 ---
 
 # 2026 Asgari Ücret Ne Kadar?

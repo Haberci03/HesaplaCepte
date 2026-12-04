@@ -11,6 +11,7 @@ export interface BlogPostMeta {
   date: string;
   updated?: string; // YYYY-MM-DD, içerik güncellendiyse
   relatedCalculator?: string;
+  related?: string[]; // "Diğer Yazılar" için elle seçilen yazı slug'ları
 }
 
 export interface BlogPost extends BlogPostMeta {
@@ -29,6 +30,11 @@ function toDateString(value: unknown): string | undefined {
   return typeof value === "string" && value ? value : undefined;
 }
 
+function toSlugList(value: unknown): string[] | undefined {
+  if (value === undefined || value === null) return undefined;
+  return (Array.isArray(value) ? value : [value]).map(String);
+}
+
 function readMeta(file: string): BlogPostMeta {
   const raw = fs.readFileSync(path.join(BLOG_DIR, file), "utf-8");
   const { data } = matter(raw);
@@ -40,6 +46,7 @@ function readMeta(file: string): BlogPostMeta {
     date: data.date,
     updated: toDateString(data.updated),
     relatedCalculator: data.relatedCalculator,
+    related: toSlugList(data.related),
   };
 }
 
@@ -62,6 +69,7 @@ function readPost(file: string): BlogPost {
     date: data.date,
     updated: toDateString(data.updated),
     relatedCalculator: data.relatedCalculator,
+    related: toSlugList(data.related),
     content: stripLeadingH1(content),
   };
 }

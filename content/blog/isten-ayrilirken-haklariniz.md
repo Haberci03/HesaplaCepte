@@ -4,6 +4,7 @@ description: "İşten ayrılırken ihbar süresi, ihbar tazminatı ve kıdem taz
 date: "2026-09-08"
 slug: "isten-ayrilirken-haklariniz"
 relatedCalculator: "/ihbar-tazminati-hesaplama"
+related: ["ihbar-tazminati-nasil-hesaplanir", "yillik-izin-kac-gun-nasil-hesaplanir", "yil-icinde-maas-neden-degisir"]
 ---
 
 # İş Yerinden Ayrılırken Haklarınız Nelerdir?
