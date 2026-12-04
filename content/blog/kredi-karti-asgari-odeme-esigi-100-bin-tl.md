@@ -38,7 +38,7 @@ Aşağıdaki rakamlar yalnızca kuralın nasıl işlediğini göstermek için se
 
 Hayır. Asgari ödeme tutarının düşmesi, o dönem gecikmeye düşmemek için ödemeniz gereken en düşük tutarın azaldığı anlamına gelir; toplam borcunuz azalmaz. Ödemediğiniz kalan bakiye, faiziyle birlikte bir sonraki döneme devreder. Asgari ödeme ne kadar düşükse sonraki döneme devreden bakiye de o kadar büyük olur.
 
-Sürekli asgari ödeme yapmanın borcu nasıl büyüttüğünü [Kredi Kartı Asgari Ödeme Neden Tehlikeli?](/blog/kredi-karti-asgari-odeme-borc-sarmali) yazımızda, asgari tutarın hiç ödenmemesi durumunda neler olacağını ise [Kredi Kartı Asgari Ödeme Ödenmezse Ne Olur?](/blog/kredi-karti-asgari-odeme-odenmezse-ne-olur) yazımızda anlattık.
+Sürekli asgari ödeme yapmanın borcu nasıl büyüttüğünü [Kredi Kartı Borç Sarmalı: Asgari Ödeme Neden Tehlikeli?](/blog/kredi-karti-asgari-odeme-borc-sarmali) yazımızda, asgari tutarın hiç ödenmemesi durumunda neler olacağını ise [Kredi Kartı Asgari Ödeme Ödenmezse Ne Olur?](/blog/kredi-karti-asgari-odeme-odenmezse-ne-olur) yazımızda anlattık.
 
 ## Ne Zaman Geçerli?
 

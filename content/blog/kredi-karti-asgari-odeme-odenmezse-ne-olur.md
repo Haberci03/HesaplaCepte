@@ -23,7 +23,7 @@ Asgari ödeme tutarını son ödeme tarihine kadar ödemediğinizde şu sonuçla
 
 ## Asgari Ödemeyi Yapıp Kalan Borcu Bırakırsanız
 
-Asgari tutarı son ödeme tarihine kadar öderseniz gecikmeye düşmezsiniz ve kartınızı kullanmaya devam edebilirsiniz. Ancak ödenmeyen kalan bakiye bir sonraki döneme faiziyle birlikte devreder. Bu durum alışkanlık haline gelirse borç giderek büyüyebilir; ayrıntılar için [Kredi Kartı Asgari Ödeme Neden Tehlikeli?](/blog/kredi-karti-asgari-odeme-borc-sarmali) yazımıza göz atabilirsiniz.
+Asgari tutarı son ödeme tarihine kadar öderseniz gecikmeye düşmezsiniz ve kartınızı kullanmaya devam edebilirsiniz. Ancak ödenmeyen kalan bakiye bir sonraki döneme faiziyle birlikte devreder. Bu durum alışkanlık haline gelirse borç giderek büyüyebilir; ayrıntılar için [Kredi Kartı Borç Sarmalı: Asgari Ödeme Neden Tehlikeli?](/blog/kredi-karti-asgari-odeme-borc-sarmali) yazımıza göz atabilirsiniz.
 
 ## Ödeyemeyecek Durumdaysanız Ne Yapmalısınız?
 
