@@ -17,7 +17,7 @@ Gelir vergisi dilimlerinin yıllık artışı, **Yeniden Değerleme Oranı (YDO)
 
 ## İlk Dilim İçin Tahmin
 
-%27,83'lük yeniden değerleme oranı (TÜİK'in 3 Kasım 2026'da açıkladığı Ekim 2026 Yİ-ÜFE 12 aylık ortalama değişimi) dilimlere tam olarak uygulanırsa, 2026 yılında **190.000 TL** olan ilk gelir vergisi dilimi 2027'de 190.000 × 1,2783 = yaklaşık **242.900 TL** olur.
+%27,83'lük yeniden değerleme oranı (TÜİK'in 3 Kasım 2026'da açıkladığı Ekim 2026 Yİ-ÜFE 12 aylık ortalama değişimi) dilimlere tam olarak uygulanırsa, 2026 yılında **190.000 TL** olan ilk gelir vergisi dilimi 2027'de 190.000 × 1,2783 = yaklaşık **242.900 TL** olur. Tarife dilimleri yeniden değerleme oranıyla otomatik artmaz; 2026'da ilk dilim 158.000 TL'den 190.000 TL'ye çıkarılmış, yani artış yeniden değerleme oranının altında kalmıştır.
 
 Ancak bu sonuç garanti değildir. 2026 için yeniden değerleme oranı %25,49 olmasına rağmen ilk dilim 158.000 TL'den 190.000 TL'ye, yani yaklaşık %20 artırıldı. Bu nedenle gerçek rakam tahminden düşük çıkabilir; kesin tutar tebliğle belli olacaktır.
 
