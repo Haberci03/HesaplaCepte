@@ -103,6 +103,13 @@ export default function CreditCardMinPaymentCalculator() {
             üzerinde ve 200.000 TL&apos;ye kadar (200.000 TL dahil) ise
             %30&apos;u, 200.000 TL üzerindeyse %40&apos;ıdır.
           </p>
+
+          <p className="text-xs leading-relaxed text-black/50 dark:text-white/50">
+            BDDK&apos;nın 19 Kasım 2026 tarihli 11605 sayılı kararında uygulama
+            başlangıç tarihi belirtilmemiştir. Ekstrenizdeki asgari ödeme
+            tutarı bankanıza göre farklılık gösterebilir; kesin tutar için
+            bankanıza danışın.
+          </p>
         </div>
       )}
     </div>

@@ -44,6 +44,8 @@ Sürekli asgari ödeme yapmanın borcu nasıl büyüttüğünü [Kredi Kartı As
 
 Üç kademeli yapı, BDDK'nın 19 Kasım 2026 tarihli ve 11605 sayılı kararıyla belirlendi ve 20 Kasım 2026'da duyuruldu. Kendi kartınızda yeni oranların hangi hesap kesim (ekstre) döneminden itibaren uygulandığını bankanızdan teyit etmenizi öneririz.
 
+BDDK'nın 19 Kasım 2026 tarihli 11605 sayılı kararında uygulama başlangıç tarihi belirtilmemiştir. Ekstrenizdeki asgari ödeme tutarı bankanıza göre farklılık gösterebilir; kesin tutar için bankanıza danışın.
+
 ## Sık Sorulan Sorular
 
 ### Kredi kartı asgari ödeme oranı değişti mi?
