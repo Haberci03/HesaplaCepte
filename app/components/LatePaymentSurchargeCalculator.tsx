@@ -13,8 +13,8 @@ type Mode = "tarih" | "ay-gun";
 export default function LatePaymentSurchargeCalculator() {
   const [debt, setDebt] = useState("10.000");
   const [mode, setMode] = useState<Mode>("tarih");
-  const [startDate, setStartDate] = useState("2025-01-01");
-  const [endDate, setEndDate] = useState("2026-01-01");
+  const [startDate, setStartDate] = useState("2026-12-01");
+  const [endDate, setEndDate] = useState("2027-03-01");
   const [months, setMonths] = useState("12");
   const [days, setDays] = useState("0");
 

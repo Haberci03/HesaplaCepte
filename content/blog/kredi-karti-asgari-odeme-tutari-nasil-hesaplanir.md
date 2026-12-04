@@ -20,7 +20,7 @@ Oran, kartın toplam limitine göre değişir:
 - **Kart limiti 100.000 TL'nin üzerinde ve 200.000 TL'ye kadarsa (200.000 TL dahil):** dönem borcunun **%30**'u
 - **Kart limiti 200.000 TL'nin üzerindeyse:** dönem borcunun **%40**'ı
 
-Üç kademeli bu yapı, BDDK'nın 19 Kasım 2026 tarihli ve 11605 sayılı kararıyla belirlendi (duyuru: 20 Kasım 2026). Değişikliğin ayrıntıları için [kredi kartı asgari ödeme eşiği 100 bin TL](/blog/kredi-karti-asgari-odeme-esigi-100-bin-tl) yazımızı okuyabilirsiniz.
+Üç kademeli bu yapı, BDDK'nın 19 Kasım 2026 tarihli ve 11605 sayılı kararıyla belirlendi (duyuru: 20 Kasım 2026). Değişikliğin ayrıntıları için [Kredi Kartı Asgari Ödeme Oranları 2026: 100 Bin ve 200 Bin TL Sınırları](/blog/kredi-karti-asgari-odeme-esigi-100-bin-tl) yazımızı okuyabilirsiniz.
 
 ## Örnek Hesaplamalar
 

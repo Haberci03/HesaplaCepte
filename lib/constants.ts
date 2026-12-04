@@ -7,7 +7,7 @@ export const LAST_UPDATED = "4 Aralık 2026";
 
 // Gizlilik Politikası, KVKK Aydınlatma Metni ve Kullanım Şartları sayfalarının son güncelleme tarihi.
 // Oran/tutar güncellemelerinde değil, yalnızca bu metinler değiştiğinde güncellenir.
-export const LEGAL_LAST_UPDATED = "4 Aralık 2026";
+export const LEGAL_LAST_UPDATED = "13 Kasım 2026";
 
 // Vergi ve asgari ücret sabitlerinin geçerli olduğu yıl. Sayfa title/description metinleri bu değerden üretilir.
 // Yıl değiştiğinde TAX_BRACKETS, MIN_GROSS_WAGE ve SEVERANCE_CEILING ile birlikte güncelleyin.

@@ -60,7 +60,7 @@ Asgari ödeme, dönem borcunuzun kart limitinize göre belirlenen ve son ödeme 
 
 Asgari tutar hiç ödenmezse neler olacağını merak ediyorsanız [Kredi Kartı Asgari Ödeme Ödenmezse Ne Olur?](/blog/kredi-karti-asgari-odeme-odenmezse-ne-olur) yazımızı okuyabilirsiniz.
 
-Asgari ödeme oranını belirleyen kart limiti eşiklerinin nasıl değiştiğini [Kredi Kartı Asgari Ödeme Eşiği 100 Bin TL Oldu: Ne Değişti?](/blog/kredi-karti-asgari-odeme-esigi-100-bin-tl) yazımızda anlattık.
+Asgari ödeme oranını belirleyen kart limiti eşiklerinin nasıl değiştiğini [Kredi Kartı Asgari Ödeme Oranları 2026: 100 Bin ve 200 Bin TL Sınırları](/blog/kredi-karti-asgari-odeme-esigi-100-bin-tl) yazımızda anlattık.
 
 ## Kendi Durumunuzu Hesaplayın
 
