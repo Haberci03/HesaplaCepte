@@ -53,6 +53,7 @@ export function buildBlogPostingSchema(post: {
   title: string;
   description: string;
   date: string;
+  updated?: string;
   slug: string;
 }) {
   return {
@@ -61,6 +62,7 @@ export function buildBlogPostingSchema(post: {
     headline: post.title,
     description: post.description,
     datePublished: post.date,
+    dateModified: post.updated ?? post.date,
     url: `${SITE_URL}/blog/${post.slug}`,
     author: {
       "@type": "Organization",
@@ -100,6 +102,7 @@ export function buildBlogPostPageSchemas(post: {
   title: string;
   description: string;
   date: string;
+  updated?: string;
   slug: string;
 }) {
   const breadcrumb = buildBreadcrumbSchema([

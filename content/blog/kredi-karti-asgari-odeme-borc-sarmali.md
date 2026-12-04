@@ -2,6 +2,7 @@
 title: "Kredi Kartı Asgari Ödeme Neden Tehlikeli? Borç Sarmalından Nasıl Kaçınılır"
 description: "Sadece asgari ödeme yapmanın kredi kartı borcunuzu nasıl katlanarak artırdığını ve borç sarmalından kaçınma yollarını öğrenin."
 date: "2026-09-16"
+updated: "2026-12-04"
 slug: "kredi-karti-asgari-odeme-borc-sarmali"
 relatedCalculator: "/kredi-karti-asgari-odeme-hesaplama"
 ---

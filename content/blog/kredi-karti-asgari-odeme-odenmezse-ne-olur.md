@@ -2,6 +2,7 @@
 title: "Kredi Kartı Asgari Ödeme Ödenmezse Ne Olur?"
 description: "Kredi kartı asgari ödeme tutarını son ödeme tarihine kadar ödemezseniz ne olur? Gecikme faizi, kart kullanımı ve kredi notuna etkisi, ödeyemiyorsanız yapmanız gerekenler."
 date: "2026-10-12"
+updated: "2026-12-04"
 slug: "kredi-karti-asgari-odeme-odenmezse-ne-olur"
 relatedCalculator: "/kredi-karti-asgari-odeme-hesaplama"
 ---

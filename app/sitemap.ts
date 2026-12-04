@@ -34,12 +34,18 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/iletisim", priority: 0.3 },
   ];
 
+  // Blog yazılarında lastModified build anı değil, yazının güncellenme (yoksa
+  // yayın) tarihidir.
   const blogRoutes = getAllPosts().map((post) => ({
     path: `/blog/${post.slug}`,
     priority: 0.6,
+    lastModified: post.updated ?? post.date,
   }));
 
-  return [...routes, ...blogRoutes].map(({ path, priority }) => ({
+  return [
+    ...routes.map((route) => ({ ...route, lastModified })),
+    ...blogRoutes,
+  ].map(({ path, priority, lastModified }) => ({
     url: `${SITE_URL}${path}`,
     lastModified,
     changeFrequency: "monthly" as const,

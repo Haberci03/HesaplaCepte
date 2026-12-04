@@ -2,6 +2,7 @@
 title: "Kıdem Tazminatı Almak İçin Hangi Şartlar Gerekir?"
 description: "Kıdem tazminatı almaya hak kazanmak için gereken çalışma süresi, işten ayrılma nedenleri ve yasal şartlar hakkında bilgi edinin."
 date: "2026-09-08"
+updated: "2026-12-04"
 slug: "kidem-tazminati-sartlari"
 relatedCalculator: "/kidem-tazminati-hesaplama"
 ---

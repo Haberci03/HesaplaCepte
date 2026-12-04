@@ -2,6 +2,7 @@
 title: "Kıdem Tazminatı ve Yıllık İzin Ücreti Birlikte Nasıl Hesaplanır?"
 description: "İşten ayrılırken kıdem tazminatı ve kullanılmayan yıllık izin ücreti nasıl hesaplanır? İkisinin farkı, kesintiler ve örnek hesaplama."
 date: "2026-10-15"
+updated: "2026-12-04"
 slug: "kidem-tazminati-ve-yillik-izin-ucreti-hesaplama"
 relatedCalculator: "/kidem-tazminati-hesaplama"
 ---

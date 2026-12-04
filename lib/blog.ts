@@ -9,6 +9,7 @@ export interface BlogPostMeta {
   title: string;
   description: string;
   date: string;
+  updated?: string; // YYYY-MM-DD, içerik güncellendiyse
   relatedCalculator?: string;
 }
 
@@ -21,6 +22,13 @@ function getMarkdownFiles(): string[] {
   return fs.readdirSync(BLOG_DIR).filter((file) => file.endsWith(".md"));
 }
 
+// YAML tırnaksız YYYY-MM-DD değerini Date nesnesine çevirir; her iki yazımı da
+// aynı biçimde metne döndürür.
+function toDateString(value: unknown): string | undefined {
+  if (value instanceof Date) return value.toISOString().slice(0, 10);
+  return typeof value === "string" && value ? value : undefined;
+}
+
 function readMeta(file: string): BlogPostMeta {
   const raw = fs.readFileSync(path.join(BLOG_DIR, file), "utf-8");
   const { data } = matter(raw);
@@ -30,6 +38,7 @@ function readMeta(file: string): BlogPostMeta {
     title: data.title,
     description: data.description,
     date: data.date,
+    updated: toDateString(data.updated),
     relatedCalculator: data.relatedCalculator,
   };
 }
@@ -51,6 +60,7 @@ function readPost(file: string): BlogPost {
     title: data.title,
     description: data.description,
     date: data.date,
+    updated: toDateString(data.updated),
     relatedCalculator: data.relatedCalculator,
     content: stripLeadingH1(content),
   };

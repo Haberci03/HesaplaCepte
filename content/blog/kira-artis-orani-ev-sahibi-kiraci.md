@@ -2,6 +2,7 @@
 title: "Kira Artış Oranı Nasıl Hesaplanır? Ev Sahipleri ve Kiracılar İçin Rehber"
 description: "Kira artışında yasal üst sınır nasıl belirlenir, TÜFE 12 aylık ortalaması ne anlama gelir ve anlaşmazlık durumunda haklarınız nelerdir?"
 date: "2026-10-02"
+updated: "2026-12-04"
 slug: "kira-artis-orani-ev-sahibi-kiraci"
 relatedCalculator: "/kira-artis-hesaplama"
 ---

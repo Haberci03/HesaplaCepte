@@ -57,6 +57,9 @@ export default async function BlogPostPage(props: PageProps<"/blog/[slug]">) {
 
       <p className="mt-4 text-xs text-black/40 dark:text-white/40">
         {dateFormatter.format(new Date(post.date))}
+        {post.updated && post.updated !== post.date && (
+          <> · Güncellenme: {dateFormatter.format(new Date(post.updated))}</>
+        )}
       </p>
       <h1 className="mt-1 text-2xl font-bold tracking-tight sm:text-3xl">
         {post.title}

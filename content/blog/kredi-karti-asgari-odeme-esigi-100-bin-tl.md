@@ -2,6 +2,7 @@
 title: "Kredi Kartı Asgari Ödeme Oranları 2026: 100 Bin ve 200 Bin TL Sınırları"
 description: "100 bin TL'lik kart limiti eşiğinin ardından BDDK 19 Kasım 2026 kararıyla üç kademeli yapıya geçti: %20, %30 ve %40. Kimin asgari ödemesi düşüyor, örnek hesaplamalar."
 date: "2026-10-21"
+updated: "2026-12-04"
 slug: "kredi-karti-asgari-odeme-esigi-100-bin-tl"
 relatedCalculator: "/kredi-karti-asgari-odeme-hesaplama"
 ---

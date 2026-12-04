@@ -2,6 +2,7 @@
 title: "Kredi Kartı Asgari Ödeme Tutarı Nasıl Hesaplanır? Tablo ve Örnekler"
 description: "Kredi kartı asgari ödeme tutarı limite göre dönem borcunun %20'si, %30'u veya %40'ı olarak hesaplanır. Formül, örnek hesaplamalar ve kalan borçla ilgili dikkat edilecekler."
 date: "2026-11-19"
+updated: "2026-12-04"
 slug: "kredi-karti-asgari-odeme-tutari-nasil-hesaplanir"
 relatedCalculator: "/kredi-karti-asgari-odeme-hesaplama"
 ---
