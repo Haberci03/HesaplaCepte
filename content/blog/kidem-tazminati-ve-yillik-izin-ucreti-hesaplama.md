@@ -24,16 +24,16 @@ Hayır. Kıdem tazminatı, belirli bir çalışma süresinin doldurulmasına ve 
 
 ## Kıdem Tazminatı: Kısaca Şartlar ve Tavan
 
-Temel şart, aynı işverene bağlı olarak en az 1 yıl çalışmış olmaktır. Buna ek olarak ayrılma nedeninin hak doğurması gerekir. Başlıca durumlar şunlardır:
+Kıdem tazminatı için genel olarak en az 1 yıl çalışmış olmak ve iş sözleşmesinin şu hâllerden biriyle sona ermesi gerekir:
 
-- İşveren tarafından işten çıkarılma (ahlaki veya disiplin sorunları gibi haklı bir nedenle çıkarılma hariç)
-- Çalışanın haklı nedenle istifa etmesi
-- Emeklilik
-- Askerlik
-- Kadın çalışanın evlilik tarihinden itibaren 1 yıl içinde evlilik nedeniyle ayrılması
-- Çalışanın vefatı (mirasçılarına ödenir)
+- İşveren tarafından haklı bir neden olmaksızın feshedilmesi
+- İşçinin kendisinin haklı bir nedenle feshetmesi
+- Askerlik hizmeti
+- Emeklilik için gereken şartların sağlanması
+- Kadın işçinin evlilik tarihinden itibaren bir yıl içinde sözleşmeyi feshetmesi
+- İşçinin ölümü (tazminat mirasçılara ödenir)
 
-Geçerli bir neden göstermeden istifa edilmesi durumunda kıdem tazminatı hakkı doğmaz. Ayrıntılar için [Kıdem Tazminatı Almak İçin Hangi Şartlar Gerekir?](/blog/kidem-tazminati-sartlari) yazımıza göz atabilirsiniz.
+İşçinin haklı neden olmaksızın kendi isteğiyle ayrılması ve işverenin işçiyi haklı nedenle (ahlak ve iyi niyet kurallarına aykırı davranış gibi) çıkarması durumunda genellikle hak doğmaz. Her durumun şartları farklıdır; kendi durumunuz için bir iş hukuku uzmanına danışın. Ayrıntılar için [Kıdem Tazminatı Almak İçin Hangi Şartlar Gerekir?](/blog/kidem-tazminati-sartlari) yazımıza göz atabilirsiniz.
 
 Tutar, her tam yıl için son brüt maaş üzerinden hesaplanır; yıldan artan aylar oranlanır. Ancak bir tavan vardır: 2026 yılının 2. döneminde (01.07.2026 - 31.12.2026) kıdem tazminatı tavanı **73.729,87 ₺** brüttür. Brüt maaşınız bu tutarı aşıyorsa hesap tavan üzerinden yapılır. Tavan dönemsel olarak güncellendiği için ayrılış tarihinize ait tutarı kontrol edin.
 
@@ -69,7 +69,7 @@ Aşağıdaki senaryo varsayımsaldır:
 - Aylık çıplak brüt ücret: 80.000 ₺
 - Çalışma süresi: 6 yıl 6 ay (6,50 yıl)
 - Kullanılmamış yıllık izin: 24 gün (varsayım)
-- İşveren, çalışanı kıdem tazminatına hak kazandıracak şekilde işten çıkarıyor
+- İşveren, iş sözleşmesini haklı bir neden olmaksızın feshediyor
 
 Bu kıdemdeki bir çalışanın yıllık izin hakkı en az 20 gündür; 24 gün ise geçmişten kalanlarla birlikte henüz kullanılmamış toplam izin olarak varsayılmıştır.
 
@@ -110,7 +110,7 @@ Kıdem tazminatında ise ayrı bir kesinti düzeni vardır: gelir vergisinden is
 
 ## İstifa Edersem Yıllık İzin Ücretimi Alır mıyım?
 
-Evet. Hak kazandığınız ve kullanmadığınız izin günleri için ücret alma hakkınız, iş sözleşmesi hangi şekilde sona ererse ersin saklıdır. Kıdem tazminatı ise istifa halinde genel kural olarak ödenmez; haklı nedenle istifa bunun istisnasıdır.
+Evet. Hak kazandığınız ve kullanmadığınız izin günleri için ücret alma hakkınız, iş sözleşmesi hangi şekilde sona ererse ersin saklıdır. Kıdem tazminatında ise haklı neden olmaksızın kendi isteğiyle ayrılan işçi için genellikle hak doğmaz; haklı nedenle fesih, askerlik, emeklilik ve evlilik gibi hâller ayrıca değerlendirilir.
 
 İşten ayrılırken sahip olduğunuz diğer haklar için [İş Yerinden Ayrılırken Haklarınız Nelerdir?](/blog/isten-ayrilirken-haklariniz) yazımızı okuyabilirsiniz.
 

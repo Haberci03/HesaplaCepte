@@ -12,22 +12,22 @@ Kıdem tazminatı, İş Kanunu kapsamında belirli şartları sağlayan çalış
 
 ## 1. En Az 1 Yıl Çalışmış Olmak
 
-Aynı işverene bağlı olarak en az 1 yıl (365 gün) kesintisiz çalışmış olmak temel şarttır. 1 yıldan kısa süre çalışanlar kıdem tazminatına hak kazanamaz.
+Temel şart, aynı işverene bağlı olarak en az 1 yıl çalışmış olmaktır. 1 yıldan kısa süre çalışanlar kıdem tazminatına hak kazanamaz.
 
-## 2. İşten Ayrılma Nedeni
+## 2. Sözleşmenin Sona Erme Şekli
 
-Kıdem tazminatı, her türlü işten ayrılışta ödenmez. Hak kazandıran başlıca durumlar:
+Kıdem tazminatı için genel olarak en az 1 yıl çalışmış olmak ve iş sözleşmesinin şu hâllerden biriyle sona ermesi gerekir:
 
-- **İşveren tarafından, geçerli bir sebep olmaksızın işten çıkarılma**
-- **Çalışanın haklı nedenle istifa etmesi** (örneğin: ücretin ödenmemesi, sağlık sorunları, iş yerinde kötü muamele)
-- **Emeklilik** (yaş veya prim gün sayısı şartlarını sağlayarak)
-- **Askerlik** nedeniyle işten ayrılma
-- **Kadın çalışanın evlilik nedeniyle** işten ayrılması (evlilik tarihinden itibaren 1 yıl içinde)
-- **Çalışanın vefatı** (mirasçılarına ödenir)
+- İşveren tarafından haklı bir neden olmaksızın feshedilmesi
+- İşçinin kendisinin haklı bir nedenle feshetmesi
+- Askerlik hizmeti
+- Emeklilik için gereken şartların sağlanması
+- Kadın işçinin evlilik tarihinden itibaren bir yıl içinde sözleşmeyi feshetmesi
+- İşçinin ölümü (tazminat mirasçılara ödenir)
 
-## Hangi Durumda Kıdem Tazminatı Alınamaz?
+## Hangi Durumda Genellikle Hak Doğmaz?
 
-Çalışanın kendi isteğiyle, geçerli bir neden göstermeden istifa etmesi durumunda kıdem tazminatı hakkı doğmaz. Ayrıca işveren tarafından haklı bir nedenle (örneğin ahlaki veya disiplin sorunları) işten çıkarılma durumunda da kıdem tazminatı ödenmez.
+İşçinin haklı neden olmaksızın kendi isteğiyle ayrılması ve işverenin işçiyi haklı nedenle (ahlak ve iyi niyet kurallarına aykırı davranış gibi) çıkarması durumunda genellikle hak doğmaz. Her durumun şartları farklıdır; kendi durumunuz için bir iş hukuku uzmanına danışın.
 
 ## Kıdem Tazminatı Nasıl Hesaplanır?
 
@@ -39,15 +39,15 @@ Kendi durumunuza göre ne kadar kıdem tazminatı alacağınızı öğrenmek iç
 
 ### Kıdem tazminatı alma şartları nelerdir?
 
-Aynı işverene bağlı olarak en az 1 yıl kesintisiz çalışmış olmak ve işten ayrılma nedeninin kıdem tazminatı hakkı doğurması gerekir. Hak doğuran durumlar şunlardır: işverenin geçerli bir sebep olmaksızın çalışanı işten çıkarması, çalışanın haklı nedenle istifa etmesi, emeklilik, askerlik, kadın çalışanın evlilik nedeniyle ayrılması ve çalışanın vefatı.
+Genel olarak en az 1 yıl çalışmış olmak ve iş sözleşmesinin şu hâllerden biriyle sona ermesi gerekir: işveren tarafından haklı bir neden olmaksızın feshedilmesi, işçinin kendisinin haklı bir nedenle feshetmesi, askerlik hizmeti, emeklilik için gereken şartların sağlanması, kadın işçinin evlilik tarihinden itibaren bir yıl içinde sözleşmeyi feshetmesi veya işçinin ölümü (tazminat mirasçılara ödenir). Her durumun şartları farklıdır; kendi durumunuz için bir iş hukuku uzmanına danışın.
 
 ### 1 yıldan az çalışana kıdem tazminatı ödenir mi?
 
-Hayır, ödenmez. Kıdem tazminatı için aynı işverene bağlı olarak en az 1 yıl (365 gün) kesintisiz çalışmış olmak gerekir; 1 yıldan kısa süre çalışanlar bu hakka kavuşamaz.
+Hayır, ödenmez. Kıdem tazminatı için aynı işverene bağlı olarak en az 1 yıl çalışmış olmak gerekir.
 
 ### İstifa eden kıdem tazminatı alabilir mi?
 
-Çalışan kendi isteğiyle, geçerli bir neden göstermeden istifa ederse kıdem tazminatı hakkı doğmaz. Ancak ücretin ödenmemesi, sağlık sorunları veya iş yerinde kötü muamele gibi haklı bir nedenle istifa edilmesi ayrıca değerlendirilir ve kıdem tazminatı hakkı doğurabilir.
+İşçi haklı neden olmaksızın kendi isteğiyle ayrılırsa genellikle hak doğmaz. İşçinin haklı bir nedenle feshetmesi, askerlik, emeklilik şartlarının sağlanması veya kadın işçinin evlilik tarihinden itibaren bir yıl içinde ayrılması gibi hâllerde ise hak doğabilir. Her durumun şartları farklıdır; kendi durumunuz için bir iş hukuku uzmanına danışın.
 
 ### Kıdem tazminatı ne kadar tutar?
 

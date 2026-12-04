@@ -6,8 +6,8 @@
 Oturumun ilk mesajında `date` komutuyla bugünün tarihine bak. Aşağıdaki takvime göre yapılması gereken bir güncelleme yaklaşmış veya geçmişse, cevabın en başında "Takvim hatırlatması:" başlığıyla 1-3 satırda söyle. Rakam bilmiyorsan uydurma, sadece hatırlat ve hangi dosyaların değişeceğini yaz; yeni rakamı kullanıcı verene kadar değerleri değiştirme.
 - Her ayın 3'ünden sonra (TÜİK TÜFE açıklaması; hafta sonuna denk gelirse sonraki iş günü): kira artışı oranı. Değişecek yerler: lib/constants.ts varsayılan oran, kira hesaplayıcı metni ve SSS, content/blog/kira-artis-orani-ev-sahibi-kiraci.md tablosu, /guncelleme-gunlugu.
 - Aralık sonu: 2027 asgari ücret (MIN_GROSS_WAGE), gelir vergisi tarifesi (TAX_BRACKETS), asgari ücret gelir ve damga vergisi istisnaları, tapu döner sermaye gösterge tutarı (TITLE_DEED_REVOLVING_FUND_BASE_FEE); yıl değişince TAX_YEAR da güncellenir (maaş, kıdem, ihbar title/description ve ana sayfa kartı buradan üretilir); "2026" geçen sayfa title/description/H1 metinleri, blog başlıkları, content/blog/2026-asgari-ucret.md ve 2027 yazıları.
-- Ocak başı: kıdem tazminatı tavanı (yeni dönem), yıl bağlı diğer sabitler.
-- Temmuz başı: kıdem tazminatı tavanı (ikinci dönem); asgari ücrette ara zam olup olmadığını kontrol et.
+- Ocak başı: kıdem tazminatı tavanı (yeni dönem), yıl bağlı diğer sabitler. Tavanla birlikte content/blog/kidem-tazminati-ve-yillik-izin-ucreti-hesaplama.md içindeki sabit metin tavan rakamı, dönemi ve örnek senaryo tablosundaki tutarlar da güncellenir.
+- Temmuz başı: kıdem tazminatı tavanı (ikinci dönem); asgari ücrette ara zam olup olmadığını kontrol et. Tavanla birlikte content/blog/kidem-tazminati-ve-yillik-izin-ucreti-hesaplama.md içindeki tavan rakamı, dönemi ve örnek senaryo tablosundaki tutarlar da güncellenir.
 - Olay bazlı: BDDK asgari ödeme kararları, gecikme zammı oranı, KDV oranları (değiştiğini kullanıcı bildirirse).
 
 Hatırlatma vermeden önce lib/constants.ts'deki ilgili sabitin dönem yorumuna bak ve güncel olanı tekrar hatırlatma.

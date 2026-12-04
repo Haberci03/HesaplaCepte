@@ -33,9 +33,17 @@ export default function KidemTazminatiHesaplamaPage() {
       <AboutSection
         sources={["1475 sayılı İş Kanunu m.14"]}
       >
-        Kıdem tazminatı, en az bir yıl çalışmış ve iş sözleşmesi kanunda
-        sayılan haklı nedenlerle sona ermiş bir çalışana, her tam yıl için
-        işvereni tarafından ödenmesi gereken bir tazminattır. Bu
+        Kıdem tazminatı için genel olarak en az 1 yıl çalışmış olmak ve iş
+        sözleşmesinin şu hâllerden biriyle sona ermesi gerekir: işveren
+        tarafından haklı bir neden olmaksızın feshedilmesi; işçinin
+        kendisinin haklı bir nedenle feshetmesi; askerlik hizmeti;
+        emeklilik için gereken şartların sağlanması; kadın işçinin evlilik
+        tarihinden itibaren bir yıl içinde sözleşmeyi feshetmesi; işçinin
+        ölümü (tazminat mirasçılara ödenir). İşçinin haklı neden
+        olmaksızın kendi isteğiyle ayrılması ve işverenin işçiyi haklı
+        nedenle (ahlak ve iyi niyet kurallarına aykırı davranış gibi)
+        çıkarması durumunda genellikle hak doğmaz. Her durumun şartları
+        farklıdır; kendi durumunuz için bir iş hukuku uzmanına danışın. Bu
         hesaplayıcı, brüt maaşınız ve çalışma sürenize (yıl ve ay) göre
         kıdem tazminatı tutarınızı hesaplar. Hesaplamada, 2026
         yılının ikinci döneminde (01.07.2026-31.12.2026) geçerli olan
@@ -45,8 +53,7 @@ export default function KidemTazminatiHesaplamaPage() {
         brüt kıdem tazminatı tutarından yalnızca binde 7,59 oranındaki
         damga vergisi kesilir; gelir vergisi kesintisi uygulanmaz, bu da
         kıdem tazminatını net maaş hesaplamasından ayıran önemli bir
-        noktadır. İşten çıkarılan veya emeklilik, askerlik, evlilik gibi
-        kanunda sayılan nedenlerle işten ayrılan çalışanlar, alacakları
+        noktadır. İşten ayrılan veya ayrılmayı planlayan çalışanlar, alacakları
         tutarı önceden tahmin etmek için; işverenler ise fesih maliyetini
         planlamak için bu aracı kullanabilir. Kıdem tazminatı tavanı
         yılda iki kez (Ocak ve Temmuz aylarında) memur maaş
