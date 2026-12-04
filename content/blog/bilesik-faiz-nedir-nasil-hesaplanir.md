@@ -1,7 +1,8 @@
 ---
 title: "Bileşik Faiz Nedir, Nasıl Hesaplanır? Formül ve Örnekler"
-description: "Bileşik faiz ile basit faiz arasındaki fark, hesaplama formülü, aylık ve günlük bileşikleme örnekleri ve aylık düzenli yatırımın etkisi. Örnekler varsayımsaldır."
+description: "Bileşik faiz ile basit faiz farkı, hesaplama formülü, aylık ve günlük bileşikleme örnekleri, düzenli yatırımın etkisi. Örnekler varsayımsaldır."
 date: "2026-11-13"
+updated: "2026-12-04"
 slug: "bilesik-faiz-nedir-nasil-hesaplanir"
 relatedCalculator: "/bilesik-faiz-hesaplama"
 ---
@@ -73,6 +74,8 @@ Hesaplayıcının gösterdiği tutar brüt ve nominal bir sonuçtur. Elinize ge�
 
 Paranızın satın alma gücünün zaman içinde nasıl değiştiğini görmek için [enflasyon hesaplayıcımızı](/enflasyon-hesaplama) kullanabilirsiniz.
 
+Faiz borç tarafında da önemlidir; kredi kartında yalnızca asgari ödeme yapmanın sonuçlarını [kredi kartı asgari ödeme ve borç sarmalı](/blog/kredi-karti-asgari-odeme-borc-sarmali) yazımızda anlattık.
+
 ## Sık Sorulan Sorular
 
 ### Bileşik faiz nedir?
@@ -93,6 +96,6 @@ Basit faizde faiz yalnızca ilk anaparaya işler; bileşik faizde ise önceki d�
 
 ## Kendi Hesabınızı Yapın
 
-Kendi senaryonuzu denemek için bileşik faiz hesaplayıcımızı kullanabilirsiniz. Anapara, yıllık faiz oranı, vade ve isteğe bağlı aylık ek yatırım tutarını girerek vade sonu tutarınızı, toplam yatırdığınız parayı ve toplam faiz kazancınızı görebilirsiniz.
+Kendi senaryonuzu denemek için [bileşik faiz hesaplayıcımızı](/bilesik-faiz-hesaplama) kullanabilirsiniz. Anapara, yıllık faiz oranı, vade ve isteğe bağlı aylık ek yatırım tutarını girerek vade sonu tutarınızı, toplam yatırdığınız parayı ve toplam faiz kazancınızı görebilirsiniz.
 
 Bu yazı genel bilgilendirme amaçlıdır, yatırım tavsiyesi değildir.

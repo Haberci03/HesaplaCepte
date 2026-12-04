@@ -14,6 +14,7 @@ const CHANGELOG: { date: string; items: string[] }[] = [
   {
     date: "4 Aralık 2026",
     items: [
+      "Kredi kartı asgari ödeme ve bileşik faiz yazılarında iç bağlantılar, başlık ve açıklamalar düzenlendi.",
       "Kredi kartı asgari ödeme sayfasına ve ilgili yazıya BDDK kararının uygulama başlangıç tarihinin belirtilmediğine dair uyarı eklendi.",
       "Blog yazısı güncellendi: 2027 gelir vergisi dilimleri tahmini; enflasyon hesaplama sayfasına veri dönemi notu eklendi.",
       "Tapu döner sermaye bedeli aralığı TKGM 2026 tarife cetveline göre düzeltildi (2.227 - 6.681 TL); harç ödeme ifadesi tek tipe indirildi.",

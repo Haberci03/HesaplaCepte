@@ -1,6 +1,6 @@
 ---
-title: "Kredi Kartı Asgari Ödeme Tutarı Nasıl Hesaplanır? Tablo ve Örnekler"
-description: "Kredi kartı asgari ödeme tutarı limite göre dönem borcunun %20'si, %30'u veya %40'ı olarak hesaplanır. Formül, örnek hesaplamalar ve kalan borçla ilgili dikkat edilecekler."
+title: "Kredi Kartı Asgari Ödeme Tutarı Nasıl Hesaplanır?"
+description: "Kredi kartı asgari ödeme tutarı limite göre dönem borcunun %20'si, %30'u veya %40'ıdır. Formül, örnekler ve kalan borçta dikkat edilecekler."
 date: "2026-11-19"
 updated: "2026-12-04"
 slug: "kredi-karti-asgari-odeme-tutari-nasil-hesaplanir"
@@ -21,7 +21,9 @@ Oran, kartın toplam limitine göre değişir:
 - **Kart limiti 100.000 TL'nin üzerinde ve 200.000 TL'ye kadarsa (200.000 TL dahil):** dönem borcunun **%30**'u
 - **Kart limiti 200.000 TL'nin üzerindeyse:** dönem borcunun **%40**'ı
 
-Üç kademeli bu yapı, BDDK'nın 19 Kasım 2026 tarihli ve 11605 sayılı kararıyla belirlendi (duyuru: 20 Kasım 2026). Değişikliğin ayrıntıları için [Kredi Kartı Asgari Ödeme Oranları 2026: 100 Bin ve 200 Bin TL Sınırları](/blog/kredi-karti-asgari-odeme-esigi-100-bin-tl) yazımızı okuyabilirsiniz.
+Üç kademeli bu yapı, BDDK'nın 19 Kasım 2026 tarihli ve 11605 sayılı kararıyla belirlendi (duyuru: 20 Kasım 2026). Değişikliğin ayrıntıları için [Kredi Kartı Asgari Ödeme Oranları 2026: 100 ve 200 Bin TL](/blog/kredi-karti-asgari-odeme-esigi-100-bin-tl) yazımızı okuyabilirsiniz.
+
+BDDK'nın 19 Kasım 2026 tarihli 11605 sayılı kararında uygulama başlangıç tarihi belirtilmemiştir. Ekstrenizdeki asgari ödeme tutarı bankanıza göre farklılık gösterebilir; kesin tutar için bankanıza danışın.
 
 ## Örnek Hesaplamalar
 
@@ -41,6 +43,8 @@ Limiti tam 100.000 TL olan bir kart %20 grubunda, limiti tam 200.000 TL olan bir
 ## Asgari Ödeme Yaptıktan Sonra Kalan Borç Ne Olur?
 
 Asgari ödemeyi yaptığınızda kartınız gecikmeye düşmez, ancak borcun kalan kısmı ortadan kalkmaz. Kalan bakiye faiziyle birlikte bir sonraki döneme devreder. Uygulanan faiz oranı bankaya ve karta göre değişir; güncel oranı ekstrenizde görebilirsiniz.
+
+Faizin faiz getirmesi kavramının genel mantığı için [bileşik faiz nedir, nasıl hesaplanır](/blog/bilesik-faiz-nedir-nasil-hesaplanir) yazımıza bakabilirsiniz.
 
 Yalnızca asgari ödemeyle devam etmenin toplam borcu nasıl büyütebileceğini [kredi kartı asgari ödeme borç sarmalı](/blog/kredi-karti-asgari-odeme-borc-sarmali) yazımızda, asgari ödemenin hiç yapılmaması durumunda neler olacağını ise [kredi kartı asgari ödeme ödenmezse ne olur](/blog/kredi-karti-asgari-odeme-odenmezse-ne-olur) yazımızda bulabilirsiniz.
 
@@ -64,7 +68,7 @@ Limiti tam 100.000 TL olan bir kartta asgari ödeme dönem borcunun %20'sidir, �
 
 ### Asgari ödeme hesaplama aracı var mı?
 
-Evet. [Kredi kartı asgari ödeme hesaplayıcımıza](/kredi-karti-asgari-odeme-hesaplama) kart limitinizi ve dönem borcunuzu girerek asgari ödeme tutarınızı ve kalan bakiyenizi hemen görebilirsiniz. Hesaplayıcı, 100.000 TL ve 200.000 TL eşikli üç kademeli güncel yapıyla çalışır.
+Evet. Kredi kartı asgari ödeme hesaplayıcımıza kart limitinizi ve dönem borcunuzu girerek asgari ödeme tutarınızı ve kalan bakiyenizi hemen görebilirsiniz. Hesaplayıcı, 100.000 TL ve 200.000 TL eşikli üç kademeli güncel yapıyla çalışır.
 
 ## Kendi Durumunuzu Hesaplayın
 

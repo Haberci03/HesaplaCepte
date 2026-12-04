@@ -1,6 +1,6 @@
 ---
 title: "Kredi Kartı Asgari Ödeme Ödenmezse Ne Olur?"
-description: "Kredi kartı asgari ödeme tutarını son ödeme tarihine kadar ödemezseniz ne olur? Gecikme faizi, kart kullanımı ve kredi notuna etkisi, ödeyemiyorsanız yapmanız gerekenler."
+description: "Kredi kartı asgari ödemesi zamanında yapılmazsa ne olur? Gecikme faizi, kart kullanımı, kredi notuna etkisi ve ödeyemiyorsanız yapılacaklar."
 date: "2026-10-12"
 updated: "2026-12-04"
 slug: "kredi-karti-asgari-odeme-odenmezse-ne-olur"
@@ -8,6 +8,8 @@ relatedCalculator: "/kredi-karti-asgari-odeme-hesaplama"
 ---
 
 Asgari ödeme tutarı, kredi kartı borcunuzda son ödeme tarihine kadar ödemeniz gereken en düşük tutardır. Bu tutarı ödediğinizde borcunuzun tamamı kapanmaz, ancak o dönem için gecikmeye düşmemiş olursunuz. Peki asgari tutar da ödenmezse ne olur?
+
+Bu tutarın limite göre nasıl bulunduğunu [kredi kartı asgari ödeme tutarı nasıl hesaplanır](/blog/kredi-karti-asgari-odeme-tutari-nasil-hesaplanir) yazımızda anlattık.
 
 ## Asgari Tutar Son Ödeme Tarihine Kadar Ödenmezse
 
@@ -43,10 +45,10 @@ Asgari tutarı son ödeme tarihine kadar ödemezseniz bankanız kartınızı yen
 
 Evet, gecikmeler kredi kayıtlarınıza yansıyabilir ve kredi notunuzu olumsuz etkileyebilir. Bu da ileride kredi veya kart başvurularınızın değerlendirilmesinde dezavantaj oluşturabilir. Ödemelerinizi zamanında yapmak, kredi geçmişinizi korumanın en etkili yoludur.
 
-Asgari ödeme oranını belirleyen kart limiti eşiklerinin nasıl değiştiğini [Kredi Kartı Asgari Ödeme Oranları 2026: 100 Bin ve 200 Bin TL Sınırları](/blog/kredi-karti-asgari-odeme-esigi-100-bin-tl) yazımızda anlattık.
+Asgari ödeme oranını belirleyen kart limiti eşiklerinin nasıl değiştiğini [Kredi Kartı Asgari Ödeme Oranları 2026: 100 ve 200 Bin TL](/blog/kredi-karti-asgari-odeme-esigi-100-bin-tl) yazımızda anlattık.
 
 ## Kendi Durumunuzu Hesaplayın
 
-Kart limitinize ve dönem borcunuza göre ödemeniz gereken asgari tutarı öğrenmek için kredi kartı asgari ödeme hesaplayıcımızı kullanabilirsiniz.
+Kart limitinize ve dönem borcunuza göre ödemeniz gereken asgari tutarı öğrenmek için [kredi kartı asgari ödeme hesaplayıcımızı](/kredi-karti-asgari-odeme-hesaplama) kullanabilirsiniz.
 
 Bu yazı genel bilgilendirme amaçlıdır; kişisel durumunuz için bankanıza danışın.
