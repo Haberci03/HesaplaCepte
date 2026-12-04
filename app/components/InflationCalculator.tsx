@@ -4,6 +4,8 @@ import { useMemo, useState } from "react";
 import { calculateInflation, TUFE_YEARS } from "@/lib/inflation";
 import { formatTL, parseAmount } from "@/lib/format";
 
+const LAST_DATA_YEAR = TUFE_YEARS[TUFE_YEARS.length - 1];
+
 const percentFormatter = new Intl.NumberFormat("tr-TR", {
   maximumFractionDigits: 2,
 });
@@ -107,6 +109,13 @@ export default function InflationCalculator() {
             (Aralık ayı) TÜFE endeksleri oranlanarak yapılan yaklaşık bir
             hesaplamadır. Yıl içindeki (ay bazlı) hassas hesaplama için
             TÜİK&apos;in güncel enflasyon verilerine bakmanız önerilir.
+          </p>
+
+          <p className="text-xs leading-relaxed text-amber-700 dark:text-amber-400">
+            Veriler yıl sonu TÜFE endekslerine dayanır ve {LAST_DATA_YEAR}{" "}
+            sonuna kadar kapsar. {LAST_DATA_YEAR + 1} yıl sonu verisi, Aralık
+            ayı TÜFE&apos;si Ocak {LAST_DATA_YEAR + 2}&apos;de açıklandıktan
+            sonra eklenecektir.
           </p>
         </div>
       )}
