@@ -1,10 +1,16 @@
 import type { MetadataRoute } from "next";
 import { SITE_URL } from "@/lib/site";
 import { getAllPosts } from "@/lib/blog";
+import { LAST_UPDATED, LEGAL_LAST_UPDATED } from "@/lib/constants";
+import { parseTurkishDate } from "@/lib/turkishDate";
+
+const LEGAL_PATHS = new Set([
+  "/gizlilik-politikasi",
+  "/kvkk-aydinlatma-metni",
+  "/kullanim-sartlari",
+]);
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const lastModified = new Date();
-
   const routes = [
     { path: "", priority: 1 },
     { path: "/maas-hesaplama", priority: 0.9 },
@@ -34,16 +40,33 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/iletisim", priority: 0.3 },
   ];
 
+  const posts = getAllPosts();
+  const lastUpdated = parseTurkishDate(LAST_UPDATED);
+  const legalLastUpdated = parseTurkishDate(LEGAL_LAST_UPDATED);
+  // YYYY-MM-DD metinleri alfabetik sıralandığında tarih sırası da korunur.
+  const newestPostDate = posts
+    .map((post) => post.updated ?? post.date)
+    .sort()
+    .at(-1);
+
+  function staticLastModified(path: string) {
+    if (path === "/blog") return newestPostDate;
+    return LEGAL_PATHS.has(path) ? legalLastUpdated : lastUpdated;
+  }
+
   // Blog yazılarında lastModified build anı değil, yazının güncellenme (yoksa
   // yayın) tarihidir.
-  const blogRoutes = getAllPosts().map((post) => ({
+  const blogRoutes = posts.map((post) => ({
     path: `/blog/${post.slug}`,
     priority: 0.6,
     lastModified: post.updated ?? post.date,
   }));
 
   return [
-    ...routes.map((route) => ({ ...route, lastModified })),
+    ...routes.map((route) => ({
+      ...route,
+      lastModified: staticLastModified(route.path),
+    })),
     ...blogRoutes,
   ].map(({ path, priority, lastModified }) => ({
     url: `${SITE_URL}${path}`,
