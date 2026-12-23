@@ -12,6 +12,12 @@ export const metadata: Metadata = {
 // En yeni kayıt en üstte olacak şekilde ekleyin.
 const CHANGELOG: { date: string; items: string[] }[] = [
   {
+    date: "23 Aralık 2026",
+    items: [
+      "2027 asgari ücret yazısı, açıklanan net asgari ücrete göre güncellendi.",
+    ],
+  },
+  {
     date: "4 Aralık 2026",
     items: [
       "Blog yazılarındaki 'Diğer Yazılar' bölümü konuya göre düzenlendi.",

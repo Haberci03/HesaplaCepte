@@ -1,28 +1,28 @@
 ---
-title: "2027 Asgari Ücret Ne Zaman Açıklanır?"
-description: "2027 yılı asgari ücret zammının açıklanma süreci, geçmiş yıllardaki takvim ve zammı etkileyen faktörler hakkında güncel bilgiler."
+title: "2027 Asgari Ücret Açıklandı: Net 36.521 TL"
+description: "2027 asgari ücreti açıklandı: 1 Ocak 2027'den itibaren net 36.521 TL, artış yaklaşık %30. Brüt tutar, süreç ve komisyonun nasıl çalıştığı."
 date: "2026-09-10"
-updated: "2026-12-04"
+updated: "2026-12-23"
 slug: "2027-asgari-ucret-ne-zaman-aciklanir"
 relatedCalculator: "/maas-hesaplama"
 related: ["2026-asgari-ucret", "2027-gelir-vergisi-dilimleri-tahmini", "kira-artis-orani-ev-sahibi-kiraci"]
 ---
 
-# 2027 Asgari Ücret Ne Zaman Açıklanır?
+# 2027 Asgari Ücret Açıklandı
 
-2027 yılında geçerli olacak asgari ücret henüz belirlenmedi. Aşağıdaki bilgiler **4 Aralık 2026 itibarıyla** günceldir.
+2027 asgari ücreti, Asgari Ücret Tespit Komisyonunun üçüncü toplantısının ardından Aralık 2026'da açıklandı.
 
-## 2027 İçin Takvim
+## 2027 Asgari Ücreti Ne Kadar?
 
-Çalışma Bakanı Işıkhan, 3 Kasım 2026'da Plan ve Bütçe Komisyonu'nda Asgari Ücret Tespit Komisyonu'nun Aralık 2026'da toplanacağını açıkladı. Hedef, yeni ücretin 31 Aralık'a kadar belirlenmesi ve 1 Ocak 2027'de yürürlüğe girmesi.
+1 Ocak 2027'den itibaren **net asgari ücret 36.521 TL** olacak. Artış yaklaşık %30'dur (resmî hesapta %30,08). Brüt tutar yaklaşık 42.966 TL'dir.
 
-Aralık ayında dört toplantı bekleniyor. İlk toplantının resmî tarihi 4 Aralık 2026 itibarıyla henüz duyurulmadı.
+Kuruşlu kesin brüt tutar ve işveren maliyeti rakamları Resmî Gazete'de yayımlanınca bu yazı güncellenecektir.
 
 ## Asgari Ücret Nasıl Belirlenir?
 
 Asgari ücret, Asgari Ücret Tespit Komisyonu tarafından belirlenir. Komisyon 15 üyelidir: hükümet, işçi konfederasyonu TÜRK-İŞ ve işveren konfederasyonu TİSK 5'er üyeyle temsil edilir. Komisyon genellikle birden fazla toplantı yaparak enflasyon verilerini, ekonomik göstergeleri ve tarafların taleplerini değerlendirir.
 
-## Geçen Yıl Süreç Nasıl İşledi?
+## 2026 İçin Süreç Nasıl İşledi?
 
 | Adım | Tarih |
 | --- | --- |
@@ -47,24 +47,32 @@ Karşılaştırma yapabilmeniz için, 2026 yılında geçerli olan tutarları ha
 - Brüt asgari ücret: 33.030 TL
 - Net asgari ücret: 28.075,50 TL
 
-Günlük ve saatlik tutarlar ile kesintilerin açıklaması [2026 Asgari Ücret Ne Kadar?](/blog/2026-asgari-ucret) yazımızda. Kendi maaşınızın net karşılığını [maaş hesaplayıcımızla](/maas-hesaplama) görebilirsiniz; hesaplayıcı şu an 2026 rakamlarıyla çalışır.
+Günlük ve saatlik tutarlar ile kesintilerin açıklaması [2026 Asgari Ücret Ne Kadar?](/blog/2026-asgari-ucret) yazımızda. Sitedeki maaş hesaplayıcı 1 Ocak 2027'ye kadar 2026 rakamlarıyla çalışır; yeni yıl asgari ücreti ve vergi tarifesi yürürlüğe girince güncellenecektir. Mevcut 2026 rakamlarıyla net maaşınızı [maaş hesaplayıcımızla](/maas-hesaplama) görebilirsiniz.
 
 ## Sık Sorulan Sorular
 
-### 2027 asgari ücreti ne zaman açıklanacak?
+### 2027 asgari ücreti ne kadar?
 
-Kesin bir açıklama günü henüz duyurulmadı. Hedef, yeni ücretin 31 Aralık 2026'ya kadar belirlenmesi. Geçen yıl 2026 asgari ücreti 23 Aralık 2025'te açıklanmıştı; bu, 2027 için kesin bir tarih anlamına gelmez.
+1 Ocak 2027'den itibaren net asgari ücret 36.521 TL'dir. Brüt tutar yaklaşık 42.966 TL'dir; kuruşlu kesin brüt tutar Resmî Gazete'de yayımlanınca yazı güncellenecektir.
 
-### Yeni asgari ücret ne zaman geçerli olacak?
+### 2027 asgari ücreti ne zaman açıklandı?
 
-Yeni ücretin 1 Ocak 2027'de yürürlüğe girmesi hedefleniyor.
+Asgari Ücret Tespit Komisyonunun üçüncü toplantısının ardından Aralık 2026'da açıklandı.
 
-### Asgari Ücret Tespit Komisyonu ne zaman toplanacak?
+### Yeni asgari ücret ne zaman geçerli?
 
-Komisyonun Aralık 2026'da toplanacağı açıklandı ve ay içinde dört toplantı bekleniyor. İlk toplantının resmî tarihi 4 Aralık 2026 itibarıyla duyurulmadı.
+Yeni asgari ücret 1 Ocak 2027'den itibaren geçerlidir.
 
-## Bu Yazı Güncellenecek
+### Asgari ücrete ne kadar zam yapıldı?
 
-2027 asgari ücreti resmî olarak açıklandığında bu yazıyı yeni rakamlarla güncelleyeceğiz. Bu sayfada tahmini bir tutar veya zam oranı yer almaz.
+Artış yaklaşık %30'dur; resmî hesapta %30,08.
+
+### Maaş hesaplayıcı 2027 rakamlarıyla çalışıyor mu?
+
+Sitedeki maaş hesaplayıcı 1 Ocak 2027'ye kadar 2026 rakamlarıyla çalışır; yeni yıl asgari ücreti ve vergi tarifesi yürürlüğe girince güncellenecektir.
+
+## Bu Yazı Ne Zaman Güncellenecek?
+
+Kuruşlu kesin brüt tutar ve işveren maliyeti rakamları Resmî Gazete'de yayımlanınca bu yazıyı güncelleyeceğiz. Bu sayfada tahmini bir tutar yer almaz.
 
 Bu yazı genel bilgilendirme amaçlıdır; güncel ve kesin bilgi için resmî açıklamaları takip edin.
