@@ -14,6 +14,7 @@ const CHANGELOG: { date: string; items: string[] }[] = [
   {
     date: "23 Aralık 2026",
     items: [
+      "Gram altın / döviz çevirici: eski varsayılan fiyat kaldırıldı, fiyat kullanıcı tarafından girilir.",
       "Maaş hesaplayıcıya SGK prim tavanı eklendi; asgari ücretin 9 katını aşan maaşlarda SGK ve işsizlik primi artık tavan üzerinden hesaplanıyor.",
       "2027 asgari ücret yazısı, açıklanan net asgari ücrete göre güncellendi.",
     ],
