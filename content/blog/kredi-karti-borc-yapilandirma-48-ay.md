@@ -2,6 +2,7 @@
 title: "Kredi Kartı ve İhtiyaç Kredisi Yapılandırma: 48 Ay Vade"
 description: "BDDK'nın 17 Aralık 2026 tarihli 11619 sayılı kararı kredi kartı, ihtiyaç kredisi ve KMH borçları için en fazla 48 ay yapılandırma düzenliyor."
 date: "2026-12-23"
+updated: "2026-12-23"
 slug: "kredi-karti-borc-yapilandirma-48-ay"
 relatedCalculator: "/kredi-karti-asgari-odeme-hesaplama"
 related: ["kredi-karti-asgari-odeme-odenmezse-ne-olur", "kredi-karti-asgari-odeme-borc-sarmali", "kredi-karti-asgari-odeme-esigi-100-bin-tl"]
@@ -50,7 +51,7 @@ Azami vade yine 48 aydır. Talep borçlu tarafından yapılır ve ek kredi kulla
 
 ## Faiz Oranı Ne Olacak?
 
-TCMB tebliğine göre 11619 uyarınca yapılandırılan kredi kartı borçlarında uygulanacak aylık akdi faiz oranı, ilgili ayın aylık referans oranını aşamaz. 1-31 Aralık 2026 için bu referans oran yüzde 2,94'tür. Referans oran TCMB tarafından ilan edilir; sonraki aylar için TCMB duyurusuna bakılmalıdır.
+TCMB tebliğine göre 11619 uyarınca yapılandırılan kredi kartı borçlarında uygulanacak aylık akdi faiz oranı, 1-31 Aralık 2026 tarihleri arasında geçerli olan aylık referans oranını aşamaz. Bu referans oran yüzde 2,94'tür. Yani tebliğde esas alınan oran Aralık 2026 referans oranıdır.
 
 Bu sınır "en fazla" anlamına gelir: banka, referans oranın altında bir oran uygulayabilir. Gecikme faizi için tebliğin 5. maddesindeki en yüksek azami gecikme faiz oranı geçerlidir. Katılım bankalarında bu oranlar kâr payı oranı ve gecikme cezası oranı olarak uygulanır.
 
@@ -60,7 +61,7 @@ Faizin borç üzerindeki genel etkisini [Kredi Kartı Borç Sarmalı: Asgari Öd
 
 Karara göre başvuru, karar tarihinden itibaren 3 ay içinde yapılmalıdır. Takvim hesabıyla bu süre 17 Mart 2027'de dolar. Bu, karar metninde yazan bir tarih değil, takvim hesabıdır; kesin son gün için bankanıza danışmanız gerekir.
 
-Talep, kredi kartında kart hamili, kredilerde borçlu tarafından yapılır. Başvuru için bankanıza başvurun.
+Talep, kredi kartında kart hamili, kredilerde borçlu tarafından yapılır; başvuru için bankanıza ulaşabilirsiniz.
 
 ## Taksit Asgari Ödemeye Nasıl Eklenir?
 
@@ -100,7 +101,7 @@ Başvuru, karar tarihinden itibaren 3 ay içinde yapılmalıdır. Takvim hesabı
 
 ### Yapılandırılan kart borcunda faiz en fazla ne kadar olabilir?
 
-Aylık akdi faiz oranı, ilgili ayın aylık referans oranını aşamaz. 1-31 Aralık 2026 için referans oran yüzde 2,94'tür; sonraki aylar için TCMB duyurusuna bakılmalıdır. Banka bu sınırın altında bir oran uygulayabilir.
+Aylık akdi faiz oranı, 1-31 Aralık 2026 tarihleri arasında geçerli olan aylık referans oranını aşamaz; bu oran yüzde 2,94'tür. Banka bu sınırın altında bir oran uygulayabilir.
 
 ### 48 ay vade yeni kredilerde de geçerli mi?
 
