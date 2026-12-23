@@ -30,22 +30,29 @@ if (!["before", "after", "diff"].includes(mode)) {
 const RUNNER = `
 import * as C from "./lib/constants.ts";
 import { calculateFromGross } from "./lib/salary.ts";
+import { AVAILABLE_TAX_YEARS, DEFAULT_TAX_YEAR, getTaxYearData } from "./lib/taxYears.ts";
 import { calculateSeverance } from "./lib/severance.ts";
 import { calculateNoticePay } from "./lib/noticePay.ts";
 import { calculateTitleDeedFee } from "./lib/titleDeedFee.ts";
 import { calculateAnnualLeavePay } from "./lib/annualLeavePay.ts";
 
 const out: Record<string, unknown> = { consts: { ...C } };
-out.salary150k = Array.from({ length: 12 }, (_, i) => calculateFromGross(150000, i + 1));
-out.salaryMinWage = [1, 12].map((m) => calculateFromGross(33030, m));
-out.salary60k = [1, 6, 12].map((m) => calculateFromGross(60000, m));
-out.salary400k = [1, 6, 12].map((m) => calculateFromGross(400000, m));
-out.severance = [[33030, 1, 0], [80000, 5, 6], [73729.87, 10, 3], [150000, 2, 11], [40000, 0, 8]]
+// Maaş örnekleri tanımlı her vergi yılı için çalışır; varsayılan yılın anahtarları ek almaz,
+// diğer yıllar "@YIL" eki alır.
+for (const y of AVAILABLE_TAX_YEARS) {
+  const k = y === DEFAULT_TAX_YEAR ? "" : "@" + y;
+  const minWage = getTaxYearData(y).minGrossWage;
+  out["salary150k" + k] = Array.from({ length: 12 }, (_, i) => calculateFromGross(150000, i + 1, y));
+  out["salaryMinWage" + k] = [1, 12].map((m) => calculateFromGross(minWage, m, y));
+  out["salary60k" + k] = [1, 6, 12].map((m) => calculateFromGross(60000, m, y));
+  out["salary400k" + k] = [1, 6, 12].map((m) => calculateFromGross(400000, m, y));
+}
+out.severance = [[C.MIN_GROSS_WAGE, 1, 0], [80000, 5, 6], [73729.87, 10, 3], [150000, 2, 11], [40000, 0, 8]]
   .map(([b, y, a]) => calculateSeverance(b, y, a));
 out.notice = [[30000, 0.25], [30000, 1], [30000, 3], [30000, 3.01], [75000, 5]]
   .map(([b, y]) => calculateNoticePay(b, y));
 out.titleDeed = [300000, 3000000, 5000000].map((b) => calculateTitleDeedFee(b));
-out.annualLeavePay = [[33030, 10], [90000, 7]].map(([b, d]) => calculateAnnualLeavePay(b, d));
+out.annualLeavePay = [[C.MIN_GROSS_WAGE, 10], [90000, 7]].map(([b, d]) => calculateAnnualLeavePay(b, d));
 console.log(JSON.stringify(out, (_k, v) => (v === Infinity ? "Infinity" : v), 1));
 `;
 

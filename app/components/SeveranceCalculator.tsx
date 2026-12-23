@@ -2,15 +2,19 @@
 
 import { useMemo, useState } from "react";
 import { calculateSeverance } from "@/lib/severance";
-import { SEVERANCE_CEILING, STAMP_TAX_RATE } from "@/lib/constants";
-import { formatTL, parseAmount } from "@/lib/format";
+import {
+  MIN_GROSS_WAGE,
+  SEVERANCE_CEILING,
+  STAMP_TAX_RATE,
+} from "@/lib/constants";
+import { formatNumber, formatTL, parseAmount } from "@/lib/format";
 
 const stampRatePercentLabel = new Intl.NumberFormat("tr-TR", {
   maximumFractionDigits: 3,
 }).format(STAMP_TAX_RATE * 100);
 
 export default function SeveranceCalculator() {
-  const [amount, setAmount] = useState("33.030");
+  const [amount, setAmount] = useState(formatNumber(MIN_GROSS_WAGE));
   const [yil, setYil] = useState("5");
   const [ay, setAy] = useState("0");
 

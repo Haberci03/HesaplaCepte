@@ -2,10 +2,11 @@
 
 import { useMemo, useState } from "react";
 import { calculateNoticePay } from "@/lib/noticePay";
-import { formatTL, parseAmount } from "@/lib/format";
+import { formatNumber, formatTL, parseAmount } from "@/lib/format";
+import { MIN_GROSS_WAGE } from "@/lib/constants";
 
 export default function NoticePayCalculator() {
-  const [amount, setAmount] = useState("33.030");
+  const [amount, setAmount] = useState(formatNumber(MIN_GROSS_WAGE));
   const [yil, setYil] = useState("2");
   const [ay, setAy] = useState("0");
 

@@ -6,6 +6,10 @@ export function formatTL(value: number): string {
   return `${numberFormatter.format(value)} ₺`;
 }
 
+export function formatNumber(value: number): string {
+  return numberFormatter.format(value);
+}
+
 export function formatRate(value: number): string {
   return numberFormatter.format(value);
 }

@@ -1,4 +1,8 @@
+import { DEFAULT_TAX_YEAR, getTaxYearData } from "./taxYears";
+
 // HesaplaCepte vergi ve SGK sabitleri
+// Yıla bağlı değerler (asgari ücret, tarife, oranlar) lib/taxYears.ts içindeki TAX_YEAR_DATA'dadır;
+// aşağıdaki aynı adlı dışa aktarımlar DEFAULT_TAX_YEAR satırından türetilen takma adlardır.
 // Tüm hesaplayıcılar (maaş, KDV, kıdem tazminatı) değerlerini bu dosyadan alır.
 // Bir değer güncellendiğinde ilgili yorum satırındaki dönemi ve LAST_UPDATED'ı da güncelleyin.
 
@@ -11,37 +15,33 @@ export const LEGAL_LAST_UPDATED = "13 Kasım 2026";
 
 // Vergi ve asgari ücret sabitlerinin geçerli olduğu yıl. Sayfa title/description metinleri bu değerden üretilir.
 // Yıl değiştiğinde TAX_BRACKETS, MIN_GROSS_WAGE ve SEVERANCE_CEILING ile birlikte güncelleyin.
-export const TAX_YEAR = 2026;
+export const TAX_YEAR = DEFAULT_TAX_YEAR;
+
+const DEFAULT_YEAR_DATA = getTaxYearData(DEFAULT_TAX_YEAR);
 
 // Gelir vergisi dilimleri, ücret gelirleri tarifesi (yıllık kümülatif matrah üzerinden)
 // Dönem: 2026 tam yılı, 01.01.2026 - 31.12.2026
-export const TAX_BRACKETS = [
-  { limit: 190_000, rate: 0.15 },
-  { limit: 400_000, rate: 0.2 },
-  { limit: 1_500_000, rate: 0.27 },
-  { limit: 5_300_000, rate: 0.35 },
-  { limit: Infinity, rate: 0.4 },
-] as const;
+export const TAX_BRACKETS = DEFAULT_YEAR_DATA.brackets;
 
 // SGK primi oranı (çalışan payı)
 // Dönem: 2026 tam yılı, 01.01.2026 - 31.12.2026
-export const SGK_RATE = 0.14;
+export const SGK_RATE = DEFAULT_YEAR_DATA.sgkRate;
 
 // SGK ve işsizlik primi tavanı: asgari ücretin 9 katı (2026'da 297.270 TL). Prim matrahı min(brüt, tavan).
 // Dönem: tavan MIN_GROSS_WAGE'den türetilir, asgari ücret değişince kendiliğinden güncellenir.
-export const SGK_CEILING_MULTIPLIER = 9;
+export const SGK_CEILING_MULTIPLIER = DEFAULT_YEAR_DATA.sgkCeilingMultiplier;
 
 // İşsizlik sigortası primi oranı (çalışan payı)
 // Dönem: 2026 tam yılı, 01.01.2026 - 31.12.2026
-export const UNEMPLOYMENT_RATE = 0.01;
+export const UNEMPLOYMENT_RATE = DEFAULT_YEAR_DATA.unemploymentRate;
 
 // Damga vergisi oranı (binde 7,59)
 // Dönem: 2026 tam yılı, 01.01.2026 - 31.12.2026
-export const STAMP_TAX_RATE = 0.00759;
+export const STAMP_TAX_RATE = DEFAULT_YEAR_DATA.stampTaxRate;
 
 // Brüt asgari ücret
 // Dönem: 2026 tüm yıl geçerli (Temmuz'da ara zam yapılmadı), 01.01.2026 - 31.12.2026
-export const MIN_GROSS_WAGE = 33_030;
+export const MIN_GROSS_WAGE = DEFAULT_YEAR_DATA.minGrossWage;
 
 // SGK ve işsizlik primi hesabında esas alınan brüt kazanç tavanı (TL)
 export const SGK_CEILING = MIN_GROSS_WAGE * SGK_CEILING_MULTIPLIER;

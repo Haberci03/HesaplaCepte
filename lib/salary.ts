@@ -1,21 +1,18 @@
 import {
-  TAX_BRACKETS,
-  SGK_RATE,
-  UNEMPLOYMENT_RATE,
-  STAMP_TAX_RATE,
-  MIN_GROSS_WAGE,
-  SGK_CEILING,
-} from "./constants";
-
-const MIN_WAGE_TAX_BASE =
-  MIN_GROSS_WAGE * (1 - SGK_RATE - UNEMPLOYMENT_RATE);
+  DEFAULT_TAX_YEAR,
+  getTaxYearData,
+  type TaxBracket,
+} from "./taxYears";
 
 // Kümülatif matrah üzerinden dilim usulüyle toplam vergiyi hesaplar.
-function progressiveTax(matrah: number): number {
+function progressiveTax(
+  matrah: number,
+  brackets: readonly TaxBracket[]
+): number {
   if (matrah <= 0) return 0;
   let tax = 0;
   let prevLimit = 0;
-  for (const bracket of TAX_BRACKETS) {
+  for (const bracket of brackets) {
     if (matrah <= prevLimit) break;
     const taxableInBracket = Math.min(matrah, bracket.limit) - prevLimit;
     tax += taxableInBracket * bracket.rate;
@@ -25,16 +22,26 @@ function progressiveTax(matrah: number): number {
 }
 
 // [prevCum, prevCum + delta] aralığına isabet eden vergiyi hesaplar.
-function taxOnSlice(prevCum: number, delta: number): number {
-  return progressiveTax(prevCum + delta) - progressiveTax(prevCum);
+function taxOnSlice(
+  prevCum: number,
+  delta: number,
+  brackets: readonly TaxBracket[]
+): number {
+  return (
+    progressiveTax(prevCum + delta, brackets) - progressiveTax(prevCum, brackets)
+  );
 }
 
 // Verilen kümülatif matrahın içinde bulunduğu dilimin oranını döner.
-export function getBracketRate(kumulatifMatrah: number): number {
-  for (const bracket of TAX_BRACKETS) {
+export function getBracketRate(
+  kumulatifMatrah: number,
+  year: number = DEFAULT_TAX_YEAR
+): number {
+  const { brackets } = getTaxYearData(year);
+  for (const bracket of brackets) {
     if (kumulatifMatrah <= bracket.limit) return bracket.rate;
   }
-  return TAX_BRACKETS[TAX_BRACKETS.length - 1].rate;
+  return brackets[brackets.length - 1].rate;
 }
 
 export interface SalaryResult {
@@ -55,31 +62,52 @@ export interface SalaryResult {
   net: number;
 }
 
+// year verilmezse DEFAULT_TAX_YEAR kullanılır.
 // Aynı brüt maaşın yıl boyunca değişmeden alındığı varsayılır; ayIndex (1-12)
 // önceki ayların kümülatif matrahını hesaba katar (Ocak = 1).
 export function calculateFromGross(
   brut: number,
-  ayIndex: number = 1
+  ayIndex: number = 1,
+  year: number = DEFAULT_TAX_YEAR
 ): SalaryResult {
+  const {
+    minGrossWage,
+    brackets,
+    sgkRate,
+    unemploymentRate,
+    stampTaxRate,
+    sgkCeilingMultiplier,
+  } = getTaxYearData(year);
+  const sgkCeiling = minGrossWage * sgkCeilingMultiplier;
+  const minWageTaxBase = minGrossWage * (1 - sgkRate - unemploymentRate);
+
   // SGK ve işsizlik primi, asgari ücretin 9 katı olan tavana kadar olan kazanç üzerinden hesaplanır.
-  const primMatrahi = Math.min(brut, SGK_CEILING);
-  const sgkPrimi = primMatrahi * SGK_RATE;
-  const issizlikPrimi = primMatrahi * UNEMPLOYMENT_RATE;
+  const primMatrahi = Math.min(brut, sgkCeiling);
+  const sgkPrimi = primMatrahi * sgkRate;
+  const issizlikPrimi = primMatrahi * unemploymentRate;
   const gelirVergisiMatrahi = brut - sgkPrimi - issizlikPrimi;
 
   const gecenAy = Math.min(Math.max(ayIndex, 1), 12) - 1;
   const prevCumEmployee = gecenAy * gelirVergisiMatrahi;
-  const prevCumMinWage = gecenAy * MIN_WAGE_TAX_BASE;
+  const prevCumMinWage = gecenAy * minWageTaxBase;
   const kumulatifMatrah = prevCumEmployee + gelirVergisiMatrahi;
-  const dilimOrani = getBracketRate(kumulatifMatrah);
+  const dilimOrani = getBracketRate(kumulatifMatrah, year);
 
-  const gelirVergisiBrut = taxOnSlice(prevCumEmployee, gelirVergisiMatrahi);
-  const gelirVergisiIstisnasi = taxOnSlice(prevCumMinWage, MIN_WAGE_TAX_BASE);
+  const gelirVergisiBrut = taxOnSlice(
+    prevCumEmployee,
+    gelirVergisiMatrahi,
+    brackets
+  );
+  const gelirVergisiIstisnasi = taxOnSlice(
+    prevCumMinWage,
+    minWageTaxBase,
+    brackets
+  );
   const gelirVergisi = Math.max(0, gelirVergisiBrut - gelirVergisiIstisnasi);
 
-  const damgaVergisiBrut = brut * STAMP_TAX_RATE;
+  const damgaVergisiBrut = brut * stampTaxRate;
   const damgaVergisiIstisnasi =
-    Math.min(brut, MIN_GROSS_WAGE) * STAMP_TAX_RATE;
+    Math.min(brut, minGrossWage) * stampTaxRate;
   const damgaVergisi = Math.max(0, damgaVergisiBrut - damgaVergisiIstisnasi);
 
   const toplamKesinti =

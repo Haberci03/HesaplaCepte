@@ -22,6 +22,7 @@ Hiçbir güncelleme gerekmiyorsa hatırlatma bölümünü hiç yazma, cevabı do
 - Eski değeri lib/, app/ ve content/ içinde grep ile ara, geçtiği her yeri tutarlı güncelle (hesaplayıcı metni, "Bu Hesaplayıcı Hakkında", SSS, blog).
 - Bir hesaplayıcı sayfasının metni, SSS'si veya hesaplama mantığı (oran değişmese bile) güncellendiğinde lib/constants.ts'teki LAST_UPDATED de güncellenmeli; sitemap lastmod değeri buradan geliyor. Hukuki sayfalar (gizlilik, KVKK, kullanım şartları) değişirse LEGAL_LAST_UPDATED güncellenmeli.
 - Bir blog yazısının içeriği (rakam, mevzuat, metin) güncellendiğinde frontmatter'a updated: YYYY-MM-DD ekle/güncelle. Sadece yazım hatası düzeltmesi için gerekmez.
+- Yeni vergi yılı: tebliğler ve asgari ücret kesinleşince TAX_YEAR_DATA'ya (lib/taxYears.ts) yeni yıl satırı eklenir (asgari ücret, tarife, oranlar); DEFAULT_TAX_YEAR yalnızca 1 Ocak'ta değiştirilir; yıl seçimi kutusu iki yıl olunca kendiliğinden görünür.
 - Yeni blog yazısı eklenirken frontmatter'a related alanı (3 slug, en az biri farklı konu grubundan) eklenmeli ve en az 2 mevcut yazının related listesine yeni yazı eklenmeli.
 - Blog yazılarındaki sayısal örnekleri sitenin kendi hesaplama fonksiyonundan hesapla, elle yazma.
 - Kaynak göstermediğin yasal veya finansal iddia yazma; "bilgilendirme amaçlıdır" notunu koru.
