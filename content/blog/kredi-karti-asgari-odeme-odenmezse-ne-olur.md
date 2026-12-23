@@ -2,10 +2,10 @@
 title: "Kredi Kartı Asgari Ödeme Ödenmezse Ne Olur?"
 description: "Kredi kartı asgari ödemesi zamanında yapılmazsa ne olur? Gecikme faizi, kart kullanımı, kredi notuna etkisi ve ödeyemiyorsanız yapılacaklar."
 date: "2026-10-12"
-updated: "2026-12-04"
+updated: "2026-12-23"
 slug: "kredi-karti-asgari-odeme-odenmezse-ne-olur"
 relatedCalculator: "/kredi-karti-asgari-odeme-hesaplama"
-related: ["kredi-karti-asgari-odeme-borc-sarmali", "kredi-karti-asgari-odeme-tutari-nasil-hesaplanir", "bilesik-faiz-nedir-nasil-hesaplanir"]
+related: ["kredi-karti-asgari-odeme-borc-sarmali", "kredi-karti-asgari-odeme-tutari-nasil-hesaplanir", "kredi-karti-borc-yapilandirma-48-ay"]
 ---
 
 Asgari ödeme tutarı, kredi kartı borcunuzda son ödeme tarihine kadar ödemeniz gereken en düşük tutardır. Bu tutarı ödediğinizde borcunuzun tamamı kapanmaz, ancak o dönem için gecikmeye düşmemiş olursunuz. Peki asgari tutar da ödenmezse ne olur?
@@ -31,6 +31,8 @@ Asgari tutarı son ödeme tarihine kadar öderseniz gecikmeye düşmezsiniz ve k
 - **Son ödeme tarihinden önce bankanızla görüşün.** Borcunuzu ödemekte zorlanacağınızı fark ettiğiniz anda bankanızı arayarak yapılandırma veya taksitlendirme seçeneklerini sorun. Erken iletişim, gecikmeye düşmeden çözüm bulmanızı kolaylaştırır.
 - **Yeni harcama yapmayın.** Borcunuz devam ederken karta yeni harcama eklemek, toplam borcunuzu ve ödemenizi daha da zorlaştırır.
 - **Gerekirse uzman desteği alın.** Borçlarınız yönetilemez hale geldiyse bir finans danışmanından veya hukuki konularda bir avukattan destek almanız faydalı olabilir.
+
+BDDK'nın 17 Aralık 2026 tarihli kararıyla kredi kartı, ihtiyaç kredisi ve KMH borçları için yapılandırma düzenlendi; ayrıntılar için [Kredi Kartı ve İhtiyaç Kredisi Yapılandırma: 48 Ay Vade](/blog/kredi-karti-borc-yapilandirma-48-ay) yazımıza bakabilirsiniz.
 
 ## Sık Sorulan Sorular
 

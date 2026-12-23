@@ -2,10 +2,10 @@
 title: "Kredi Kartı Borç Sarmalı: Asgari Ödeme Neden Tehlikeli?"
 description: "Sadece asgari ödeme yapmanın kredi kartı borcunuzu nasıl katlanarak artırdığını ve borç sarmalından kaçınma yollarını öğrenin."
 date: "2026-09-16"
-updated: "2026-12-04"
+updated: "2026-12-23"
 slug: "kredi-karti-asgari-odeme-borc-sarmali"
 relatedCalculator: "/kredi-karti-asgari-odeme-hesaplama"
-related: ["kredi-karti-asgari-odeme-odenmezse-ne-olur", "kredi-karti-asgari-odeme-esigi-100-bin-tl", "bilesik-faiz-nedir-nasil-hesaplanir"]
+related: ["kredi-karti-asgari-odeme-odenmezse-ne-olur", "kredi-karti-asgari-odeme-esigi-100-bin-tl", "kredi-karti-borc-yapilandirma-48-ay"]
 ---
 
 # Kredi Kartı Asgari Ödeme Neden Tehlikeli?
@@ -37,6 +37,8 @@ Faizin faiz getirmesi kavramının genel mantığını merak ediyorsanız [bile�
 - **Harcamalarınızı ödeme gücünüzle sınırlı tutun.** Kartınızı, aylık bütçenizin karşılayabileceği miktarda kullanın.
 - **Birden fazla ay üst üste asgari ödeme yapıyorsanız, bunu bir uyarı sinyali olarak görün** ve harcama alışkanlıklarınızı gözden geçirin.
 - **Yüksek faizli kart borcunu, daha düşük faizli bir ihtiyaç kredisiyle kapatmayı (borç yapılandırma) değerlendirin** — bazı durumlarda toplam maliyeti azaltabilir.
+
+Kredi kartı borçları için yapılandırma seçeneği BDDK'nın 17 Aralık 2026 tarihli kararıyla düzenlendi; kararın şartlarını [Kredi Kartı ve İhtiyaç Kredisi Yapılandırma: 48 Ay Vade](/blog/kredi-karti-borc-yapilandirma-48-ay) yazımızda anlattık.
 
 ## Sık Sorulan Sorular
 
