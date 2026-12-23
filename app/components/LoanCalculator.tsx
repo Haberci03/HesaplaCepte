@@ -2,26 +2,46 @@
 
 import { useMemo, useState } from "react";
 import { calculateLoan } from "@/lib/loan";
-import { formatTL, parseAmount } from "@/lib/format";
+import { classifyAmount, formatTL, parseAmount } from "@/lib/format";
 
 export default function LoanCalculator() {
   const [amount, setAmount] = useState("100.000");
-  const [rate, setRate] = useState("3,5");
+  const [rate, setRate] = useState("");
   const [term, setTerm] = useState("12");
 
-  const result = useMemo(() => {
+  const { result, message } = useMemo(() => {
+    const rateState = classifyAmount(rate);
+    if (rateState === "empty" || rateState === "invalid")
+      return { result: null, message: "Hesaplamak için bankanızın faiz oranını girin" };
+    if (rateState === "negative")
+      return { result: null, message: "Faiz oranı negatif olamaz" };
+
     const anaPara = parseAmount(amount);
     const yillikFaizOrani = parseAmount(rate);
     // Aşırı büyük vade değerleri (1+r)^vade'yi taşırıp NaN/Infinity üretebilir;
     // 600 ay (50 yıl) hiçbir gerçek krediyi karşılamayacak kadar yüksek bir sınır.
     const vade = Math.min(600, Math.round(Number(term) || 0));
-    if (!anaPara || anaPara <= 0 || vade <= 0 || yillikFaizOrani < 0)
-      return null;
-    return calculateLoan(anaPara, yillikFaizOrani, vade);
+    if (!anaPara || anaPara <= 0 || vade <= 0)
+      return { result: null, message: null };
+
+    // Faiz oranı 0 geçerlidir (faizsiz kredi): taksit = anapara / vade.
+    const hesap = calculateLoan(anaPara, yillikFaizOrani, vade);
+    if (!Number.isFinite(hesap.aylikTaksit) || !Number.isFinite(hesap.toplamOdeme))
+      return {
+        result: null,
+        message: "Girilen değerlerle hesaplanamıyor; daha küçük değerler deneyin",
+      };
+    return { result: hesap, message: null };
   }, [amount, rate, term]);
 
   return (
     <div className="w-full max-w-2xl rounded-2xl border border-black/10 bg-white/70 p-6 shadow-sm backdrop-blur dark:border-white/10 dark:bg-white/5 sm:p-8">
+      <p className="mb-4 text-xs leading-relaxed text-black/50 dark:text-white/50">
+        Faiz oranı bankanıza ve kredi türüne göre değişir; sizin girmeniz
+        gereken bir değerdir. Girdiğiniz değer bizim tarafımızdan doğrulanmaz.
+        Güncel oranı bankanızdan teyit etmeniz önerilir.
+      </p>
+
       <div className="grid gap-4 sm:grid-cols-3">
         <label className="block">
           <span className="mb-1.5 block text-sm font-medium text-black/70 dark:text-white/70">
@@ -53,7 +73,7 @@ export default function LoanCalculator() {
               value={rate}
               onChange={(e) => setRate(e.target.value)}
               className="w-full rounded-xl border border-black/10 bg-white px-4 py-3 pr-8 text-sm outline-none focus:border-black/30 dark:border-white/15 dark:bg-black/30 dark:focus:border-white/40"
-              placeholder="0"
+              placeholder="Bankanızın faiz oranını girin"
             />
             <span className="pointer-events-none absolute right-4 top-1/2 -translate-y-1/2 text-black/40 dark:text-white/40">
               %
@@ -75,6 +95,14 @@ export default function LoanCalculator() {
           />
         </label>
       </div>
+
+      {message && (
+        <div className="mt-6 rounded-xl bg-black/[0.03] p-5 text-center dark:bg-white/[0.06]">
+          <p className="text-sm text-black/60 dark:text-white/60">
+            {message}
+          </p>
+        </div>
+      )}
 
       {result && (
         <div className="mt-6 space-y-4">

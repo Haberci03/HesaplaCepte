@@ -14,6 +14,7 @@ const CHANGELOG: { date: string; items: string[] }[] = [
   {
     date: "23 Aralık 2026",
     items: [
+      "Yakıt, kredi ve bileşik faiz hesaplayıcıları: piyasaya bağlı varsayılan değerler kaldırıldı.",
       "Yeni yazı: Kredi kartı ve ihtiyaç kredisi borç yapılandırma (BDDK 11619, 11618, 11620). 'Asgari ödeme ödenmezse' ve 'borç sarmalı' yazılarına bağlantı eklendi.",
       "Gram altın / döviz çevirici: eski varsayılan fiyat kaldırıldı, fiyat kullanıcı tarafından girilir.",
       "Maaş hesaplayıcıya SGK prim tavanı eklendi; asgari ücretin 9 katını aşan maaşlarda SGK ve işsizlik primi artık tavan üzerinden hesaplanıyor.",

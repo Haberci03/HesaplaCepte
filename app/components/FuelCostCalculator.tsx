@@ -2,23 +2,44 @@
 
 import { useMemo, useState } from "react";
 import { calculateFuelCost } from "@/lib/fuelCost";
-import { formatTL, parseAmount } from "@/lib/format";
+import { classifyAmount, formatTL, parseAmount } from "@/lib/format";
 
 export default function FuelCostCalculator() {
   const [distance, setDistance] = useState("500");
   const [consumption, setConsumption] = useState("7,5");
-  const [price, setPrice] = useState("45");
+  const [price, setPrice] = useState("");
 
-  const result = useMemo(() => {
+  const { result, message } = useMemo(() => {
+    const priceState = classifyAmount(price);
+    if (priceState === "empty" || priceState === "invalid")
+      return { result: null, message: "Hesaplamak için güncel yakıt fiyatını girin" };
+    if (priceState !== "positive")
+      return { result: null, message: "Yakıt fiyatı sıfırdan büyük olmalıdır" };
+
     const mesafe = parseAmount(distance);
     const tuketim = parseAmount(consumption);
     const fiyat = parseAmount(price);
-    if (!mesafe || mesafe <= 0 || tuketim <= 0 || fiyat <= 0) return null;
-    return calculateFuelCost(mesafe, tuketim, fiyat);
+    if (!mesafe || mesafe <= 0 || tuketim <= 0)
+      return { result: null, message: null };
+
+    const hesap = calculateFuelCost(mesafe, tuketim, fiyat);
+    if (!Number.isFinite(hesap.toplamMaliyet))
+      return {
+        result: null,
+        message: "Girilen değerlerle hesaplanamıyor; daha küçük değerler deneyin",
+      };
+    return { result: hesap, message: null };
   }, [distance, consumption, price]);
 
   return (
     <div className="w-full max-w-2xl rounded-2xl border border-black/10 bg-white/70 p-6 shadow-sm backdrop-blur dark:border-white/10 dark:bg-white/5 sm:p-8">
+      <p className="mb-4 text-xs leading-relaxed text-black/50 dark:text-white/50">
+        Yakıt fiyatı, güncel piyasa değerini yansıtan ve sizin girmeniz gereken
+        bir değerdir. Girdiğiniz değer bizim tarafımızdan doğrulanmaz. Güncel
+        fiyatı istasyonunuzdan veya güvenilir bir kaynaktan teyit etmeniz
+        önerilir.
+      </p>
+
       <div className="grid gap-4 sm:grid-cols-3">
         <label className="block">
           <span className="mb-1.5 block text-sm font-medium text-black/70 dark:text-white/70">
@@ -58,10 +79,18 @@ export default function FuelCostCalculator() {
             value={price}
             onChange={(e) => setPrice(e.target.value)}
             className="w-full rounded-xl border border-black/10 bg-white px-4 py-3 text-sm outline-none focus:border-black/30 dark:border-white/15 dark:bg-black/30 dark:focus:border-white/40"
-            placeholder="0"
+            placeholder="Güncel fiyatı kendiniz girin"
           />
         </label>
       </div>
+
+      {message && (
+        <div className="mt-6 rounded-xl bg-black/[0.03] p-5 text-center dark:bg-white/[0.06]">
+          <p className="text-sm text-black/60 dark:text-white/60">
+            {message}
+          </p>
+        </div>
+      )}
 
       {result && (
         <div className="mt-6 space-y-4">

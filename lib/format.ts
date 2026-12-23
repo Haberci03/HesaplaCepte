@@ -6,6 +6,21 @@ export function formatTL(value: number): string {
   return `${numberFormatter.format(value)} ₺`;
 }
 
+export type AmountState = "empty" | "invalid" | "negative" | "zero" | "positive";
+
+// Girdinin boş mu, sayı olmayan bir metin mi, negatif, sıfır ya da pozitif mi olduğunu söyler.
+// Boş girdi ile 0 girdisini ayrı ele almak için kullanılır.
+export function classifyAmount(raw: string): AmountState {
+  const t = raw.trim();
+  if (!t) return "empty";
+  if (!/[0-9]/.test(t)) return "invalid";
+  const v = parseAmount(t);
+  if (!Number.isFinite(v)) return "invalid";
+  if (v < 0) return "negative";
+  if (v === 0) return "zero";
+  return "positive";
+}
+
 export function formatNumber(value: number): string {
   return numberFormatter.format(value);
 }
