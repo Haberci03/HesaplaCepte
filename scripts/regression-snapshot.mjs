@@ -35,6 +35,7 @@ import { calculateSeverance } from "./lib/severance.ts";
 import { calculateNoticePay } from "./lib/noticePay.ts";
 import { calculateTitleDeedFee } from "./lib/titleDeedFee.ts";
 import { calculateAnnualLeavePay } from "./lib/annualLeavePay.ts";
+import { calculateLoan } from "./lib/loan.ts";
 
 const out: Record<string, unknown> = { consts: { ...C } };
 // Maaş örnekleri tanımlı her vergi yılı için çalışır; varsayılan yılın anahtarları ek almaz,
@@ -52,6 +53,7 @@ out.severance = [[C.MIN_GROSS_WAGE, 1, 0], [80000, 5, 6], [73729.87, 10, 3], [15
 out.notice = [[30000, 0.25], [30000, 1], [30000, 3], [30000, 3.01], [75000, 5]]
   .map(([b, y]) => calculateNoticePay(b, y));
 out.titleDeed = [300000, 3000000, 5000000].map((b) => calculateTitleDeedFee(b));
+out.loan = [[100000, 3.5, 12], [100000, 0, 12], [250000, 40, 36]].map(([p, r, n]) => calculateLoan(p, r, n));
 out.annualLeavePay = [[C.MIN_GROSS_WAGE, 10], [90000, 7]].map(([b, d]) => calculateAnnualLeavePay(b, d));
 console.log(JSON.stringify(out, (_k, v) => (v === Infinity ? "Infinity" : v), 1));
 `;

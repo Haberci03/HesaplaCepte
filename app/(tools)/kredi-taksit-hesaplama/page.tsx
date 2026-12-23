@@ -13,7 +13,7 @@ import { LOAN_FAQ_ITEMS } from "@/app/data/faq";
 export const metadata: Metadata = {
   title: "Kredi Taksit Hesaplama - Aylık Taksit ve Faiz Hesaplayıcı",
   description:
-    "Anapara, yıllık faiz oranı ve vadeye göre aylık kredi taksitinizi, toplam ödeme ve toplam faiz tutarınızı ücretsiz hesaplayın.",
+    "Anapara, aylık faiz oranı ve vadeye göre aylık kredi taksitinizi, toplam ödeme ve toplam faiz tutarınızı ücretsiz hesaplayın.",
   alternates: { canonical: "/kredi-taksit-hesaplama" },
 };
 
@@ -33,7 +33,7 @@ export default function KrediTaksitHesaplamaPage() {
         Bir kredi çekmeyi planlarken aylık ne kadar taksit ödeyeceğinizi
         ve toplamda ne kadar faiz maliyetine katlanacağınızı önceden
         bilmek, bütçenizi doğru planlamanız için kritik önem taşır. Bu
-        hesaplayıcı, anapara tutarınız, bankanın size sunduğu yıllık
+        hesaplayıcı, anapara tutarınız, bankanın size sunduğu aylık
         faiz oranı ve vade süresine (ay sayısı) göre standart eşit
         taksitli (anüite) kredi ödeme formülünü kullanarak aylık taksit
         tutarınızı, kredi süresi boyunca ödeyeceğiniz toplam tutarı ve

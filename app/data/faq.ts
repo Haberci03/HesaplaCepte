@@ -108,7 +108,7 @@ export const LOAN_FAQ_ITEMS: FaqItem[] = [
   {
     question: "Aylık kredi taksiti nasıl hesaplanır?",
     answer:
-      "Aylık taksit, eşit taksitli (anüite) kredi formülüyle hesaplanır: Taksit = Anapara × r × (1+r)ⁿ ÷ ((1+r)ⁿ - 1). Burada r aylık faiz oranını (yıllık faiz oranı ÷ 12 ÷ 100), n ise vade ay sayısını ifade eder.",
+      "Aylık taksit, eşit taksitli (anüite) kredi formülüyle hesaplanır: Taksit = Anapara × r × (1+r)ⁿ ÷ ((1+r)ⁿ - 1). Burada r aylık faiz oranını (aylık faiz oranı ÷ 100), n ise vade ay sayısını ifade eder.",
   },
   {
     question: "Toplam faiz tutarı neyi gösterir?",

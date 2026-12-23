@@ -6,18 +6,18 @@ export interface LoanResult {
   toplamFaiz: number;
 }
 
-// yillikFaizOrani yüzde olarak (ör. 3.5), vade ay cinsinden gönderilir.
+// aylikFaizOrani yüzde olarak (ör. 3.5 = aylık %3,5), vade ay cinsinden gönderilir.
 export function calculateLoan(
   anaPara: number,
-  yillikFaizOrani: number,
+  aylikFaizOrani: number,
   vade: number
 ): LoanResult {
-  const r = yillikFaizOrani / 12 / 100;
+  const r = aylikFaizOrani / 100;
 
   const aylikTaksit =
     r === 0
       ? anaPara / vade
-      : (anaPara * r * Math.pow(1 + r, vade)) / (Math.pow(1 + r, vade) - 1);
+      : (anaPara * r) / (1 - Math.pow(1 + r, -vade));
 
   const toplamOdeme = aylikTaksit * vade;
   const toplamFaiz = toplamOdeme - anaPara;

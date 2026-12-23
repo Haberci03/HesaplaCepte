@@ -17,7 +17,7 @@ export default function LoanCalculator() {
       return { result: null, message: "Faiz oranı negatif olamaz" };
 
     const anaPara = parseAmount(amount);
-    const yillikFaizOrani = parseAmount(rate);
+    const aylikFaizOrani = parseAmount(rate);
     // Aşırı büyük vade değerleri (1+r)^vade'yi taşırıp NaN/Infinity üretebilir;
     // 600 ay (50 yıl) hiçbir gerçek krediyi karşılamayacak kadar yüksek bir sınır.
     const vade = Math.min(600, Math.round(Number(term) || 0));
@@ -25,7 +25,7 @@ export default function LoanCalculator() {
       return { result: null, message: null };
 
     // Faiz oranı 0 geçerlidir (faizsiz kredi): taksit = anapara / vade.
-    const hesap = calculateLoan(anaPara, yillikFaizOrani, vade);
+    const hesap = calculateLoan(anaPara, aylikFaizOrani, vade);
     if (!Number.isFinite(hesap.aylikTaksit) || !Number.isFinite(hesap.toplamOdeme))
       return {
         result: null,
@@ -64,7 +64,7 @@ export default function LoanCalculator() {
 
         <label className="block">
           <span className="mb-1.5 block text-sm font-medium text-black/70 dark:text-white/70">
-            Yıllık Faiz Oranı
+            Aylık Faiz Oranı (%)
           </span>
           <div className="relative">
             <input
@@ -73,7 +73,7 @@ export default function LoanCalculator() {
               value={rate}
               onChange={(e) => setRate(e.target.value)}
               className="w-full rounded-xl border border-black/10 bg-white px-4 py-3 pr-8 text-sm outline-none focus:border-black/30 dark:border-white/15 dark:bg-black/30 dark:focus:border-white/40"
-              placeholder="Bankanızın faiz oranını girin"
+              placeholder="Bankanızın teklif ettiği aylık faiz oranını girin"
             />
             <span className="pointer-events-none absolute right-4 top-1/2 -translate-y-1/2 text-black/40 dark:text-white/40">
               %
