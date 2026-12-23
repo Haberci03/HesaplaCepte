@@ -29,7 +29,7 @@ export const SALARY_FAQ_ITEMS: FaqItem[] = [
   {
     question: "SGK ve işsizlik sigortası kesintisi nasıl hesaplanır?",
     answer:
-      "Çalışan payı olarak brüt maaş üzerinden %14 SGK primi ve %1 işsizlik sigortası primi kesilir. Bu iki kesinti toplamı (%15), gelir vergisi matrahının hesaplanmasında brüt maaştan düşülür.",
+      "Çalışan payı olarak brüt maaş üzerinden %14 SGK primi ve %1 işsizlik sigortası primi kesilir. SGK ve işsizlik primi, asgari ücretin 9 katı olan prim tavanına kadar olan kazanç üzerinden hesaplanır. Bu iki kesinti toplamı (%15), gelir vergisi matrahının hesaplanmasında brüt maaştan düşülür.",
   },
   {
     question: "Damga vergisi nedir, nasıl hesaplanır?",

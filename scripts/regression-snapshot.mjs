@@ -39,6 +39,7 @@ const out: Record<string, unknown> = { consts: { ...C } };
 out.salary150k = Array.from({ length: 12 }, (_, i) => calculateFromGross(150000, i + 1));
 out.salaryMinWage = [1, 12].map((m) => calculateFromGross(33030, m));
 out.salary60k = [1, 6, 12].map((m) => calculateFromGross(60000, m));
+out.salary400k = [1, 6, 12].map((m) => calculateFromGross(400000, m));
 out.severance = [[33030, 1, 0], [80000, 5, 6], [73729.87, 10, 3], [150000, 2, 11], [40000, 0, 8]]
   .map(([b, y, a]) => calculateSeverance(b, y, a));
 out.notice = [[30000, 0.25], [30000, 1], [30000, 3], [30000, 3.01], [75000, 5]]

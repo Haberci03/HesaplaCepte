@@ -3,7 +3,7 @@
 // Bir değer güncellendiğinde ilgili yorum satırındaki dönemi ve LAST_UPDATED'ı da güncelleyin.
 
 // Bu sabitlerin en son kontrol edildiği/güncellendiği tarih (hesaplayıcı sayfalarındaki "Son kontrol" satırları).
-export const LAST_UPDATED = "4 Aralık 2026";
+export const LAST_UPDATED = "23 Aralık 2026";
 
 // Gizlilik Politikası, KVKK Aydınlatma Metni ve Kullanım Şartları sayfalarının son güncelleme tarihi.
 // Oran/tutar güncellemelerinde değil, yalnızca bu metinler değiştiğinde güncellenir.
@@ -27,6 +27,10 @@ export const TAX_BRACKETS = [
 // Dönem: 2026 tam yılı, 01.01.2026 - 31.12.2026
 export const SGK_RATE = 0.14;
 
+// SGK ve işsizlik primi tavanı: asgari ücretin 9 katı (2026'da 297.270 TL). Prim matrahı min(brüt, tavan).
+// Dönem: tavan MIN_GROSS_WAGE'den türetilir, asgari ücret değişince kendiliğinden güncellenir.
+export const SGK_CEILING_MULTIPLIER = 9;
+
 // İşsizlik sigortası primi oranı (çalışan payı)
 // Dönem: 2026 tam yılı, 01.01.2026 - 31.12.2026
 export const UNEMPLOYMENT_RATE = 0.01;
@@ -38,6 +42,9 @@ export const STAMP_TAX_RATE = 0.00759;
 // Brüt asgari ücret
 // Dönem: 2026 tüm yıl geçerli (Temmuz'da ara zam yapılmadı), 01.01.2026 - 31.12.2026
 export const MIN_GROSS_WAGE = 33_030;
+
+// SGK ve işsizlik primi hesabında esas alınan brüt kazanç tavanı (TL)
+export const SGK_CEILING = MIN_GROSS_WAGE * SGK_CEILING_MULTIPLIER;
 
 // Kıdem tazminatı tavanı (brüt)
 // Dönem: 2026 2. dönem, 01.07.2026 - 31.12.2026

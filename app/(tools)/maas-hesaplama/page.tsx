@@ -35,7 +35,8 @@ export default function MaasHesaplamaPage() {
         SGK kesintileriyle tam bir döküm sunar. Hesaplama; %14 SGK işçi
         primi, %1 işsizlik sigortası primi, binde 7,59 damga vergisi ve
         kümülatif matrah esasına göre işleyen gelir vergisi dilimlerini bir
-        arada uygular. Türkiye&apos;de gelir vergisi kümülatif matrah
+        arada uygular. SGK ve işsizlik primi, asgari ücretin 9 katı olan prim
+        tavanına kadar olan kazanç üzerinden hesaplanır. Türkiye&apos;de gelir vergisi kümülatif matrah
         esasına göre hesaplandığı için, aynı brüt maaşla çalışan biri yılın
         farklı aylarında farklı net maaş alabilir; matrahınız bir üst
         dilime geçtiğinde net maaşınız da küçük bir miktar düşer. Bu

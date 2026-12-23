@@ -4,6 +4,7 @@ import {
   UNEMPLOYMENT_RATE,
   STAMP_TAX_RATE,
   MIN_GROSS_WAGE,
+  SGK_CEILING,
 } from "./constants";
 
 const MIN_WAGE_TAX_BASE =
@@ -60,8 +61,10 @@ export function calculateFromGross(
   brut: number,
   ayIndex: number = 1
 ): SalaryResult {
-  const sgkPrimi = brut * SGK_RATE;
-  const issizlikPrimi = brut * UNEMPLOYMENT_RATE;
+  // SGK ve işsizlik primi, asgari ücretin 9 katı olan tavana kadar olan kazanç üzerinden hesaplanır.
+  const primMatrahi = Math.min(brut, SGK_CEILING);
+  const sgkPrimi = primMatrahi * SGK_RATE;
+  const issizlikPrimi = primMatrahi * UNEMPLOYMENT_RATE;
   const gelirVergisiMatrahi = brut - sgkPrimi - issizlikPrimi;
 
   const gecenAy = Math.min(Math.max(ayIndex, 1), 12) - 1;
